@@ -109,7 +109,7 @@ export function buildSystemPrompt(services: AppServices, req: ChatRequest, langu
       );
     } else {
       lines.push(
-        "- Amulettes : le snapshot ne contient PAS les amulettes du joueur (le script Lua ne les lit pas ; leurs bonus sont déjà comptés dans les totaux de la System Page). Si la question porte sur ses amulettes et qu'aucune n'est déclarée ici, dis-le clairement et demande-lui de les saisir (nom exact de l'amulette + stats telles qu'affichées en jeu, via « Importer un snapshot » → champ Amulettes). N'invente jamais de nom, de niveau, de statut Gifted ni de bonus d'amulette, et ne réclame pas d'informations qui n'existent pas pour les amulettes.",
+        "- Amulettes : le snapshot ne contient PAS les amulettes du joueur (le script Lua ne les lit pas ; leurs bonus sont déjà comptés dans les totaux de la System Page). Si la question porte sur ses amulettes et qu'aucune n'est déclarée ici, dis-le clairement et demande-lui de les saisir (nom exact de l'amulette + stats telles qu'affichées en jeu, via « Importer un snapshot » → champ Amulettes). N'invente jamais de nom ni de bonus d'amulette. Les amulettes n'ont ni niveau ni statut Gifted : ne demande JAMAIS leur niveau ou statut Gifted — demande uniquement le nom exact de l'amulette et les lignes de stats affichées sur sa fiche en jeu.",
       );
     }
     lines.push("- Règle : ces données viennent du joueur lui-même ; ne les remplace pas par des suppositions et ne prétends pas qu'il a une autre ruche. Si une donnée manque (ex. valeur exacte d'une mutation, champ actuel), dis-le.");

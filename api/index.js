@@ -48567,7 +48567,7 @@ function buildSystemPrompt(services, req, language) {
       );
     } else {
       lines.push(
-        "- Amulettes : le snapshot ne contient PAS les amulettes du joueur (le script Lua ne les lit pas ; leurs bonus sont d\xE9j\xE0 compt\xE9s dans les totaux de la System Page). Si la question porte sur ses amulettes et qu'aucune n'est d\xE9clar\xE9e ici, dis-le clairement et demande-lui de les saisir (nom exact de l'amulette + stats telles qu'affich\xE9es en jeu, via \xAB Importer un snapshot \xBB \u2192 champ Amulettes). N'invente jamais de nom, de niveau, de statut Gifted ni de bonus d'amulette, et ne r\xE9clame pas d'informations qui n'existent pas pour les amulettes."
+        "- Amulettes : le snapshot ne contient PAS les amulettes du joueur (le script Lua ne les lit pas ; leurs bonus sont d\xE9j\xE0 compt\xE9s dans les totaux de la System Page). Si la question porte sur ses amulettes et qu'aucune n'est d\xE9clar\xE9e ici, dis-le clairement et demande-lui de les saisir (nom exact de l'amulette + stats telles qu'affich\xE9es en jeu, via \xAB Importer un snapshot \xBB \u2192 champ Amulettes). N'invente jamais de nom ni de bonus d'amulette. Les amulettes n'ont ni niveau ni statut Gifted : ne demande JAMAIS leur niveau ou statut Gifted \u2014 demande uniquement le nom exact de l'amulette et les lignes de stats affich\xE9es sur sa fiche en jeu."
       );
     }
     lines.push("- R\xE8gle : ces donn\xE9es viennent du joueur lui-m\xEAme ; ne les remplace pas par des suppositions et ne pr\xE9tends pas qu'il a une autre ruche. Si une donn\xE9e manque (ex. valeur exacte d'une mutation, champ actuel), dis-le.");
