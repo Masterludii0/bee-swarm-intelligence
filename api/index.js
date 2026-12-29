@@ -48545,7 +48545,7 @@ function buildSystemPrompt(services, req, language) {
       lines.push(`- Monnaie / sac : ${Object.entries(snap.currencies).map(([k, v]) => `${k}=${Math.round(v)}`).join(" \xB7 ")}.`);
     }
     if (snap.systemStats?.length) {
-      lines.push("- Stats en jeu lues dans la System Page (elles font foi : elles incluent amulettes, beequips, mutations, buffs, badges ; le calcul ne couvre que la ruche + le stuff du snapshot) :");
+      lines.push("- Stats en jeu lues dans la System Page (elles font foi : elles incluent amulettes, beequips, mutations, buffs, badges ; le calcul ne couvre que la ruche + le stuff du snapshot). Les valeurs en % sont des multiplicateurs TOTAUX, pas des bonus \xE0 ajouter : Pollen 531% = \xD75,31 ; 110% = \xD71,1 ; Convert Rate 5634% = \xD756,34 ; Capacity Multiplier 3207% = \xD732,07 ; Base Capacity 2 647 500 \xD7 32,07 = 84,9 M :");
       for (const l of formatSystemStatsLines(snap.systemStats)) lines.push(`  \xB7 ${l}`);
     } else if (snap.reportedStats?.length) {
       lines.push(`- Menu Syst\xE8me (texte brut, \xE0 utiliser tel quel) : ${snap.reportedStats.slice(0, 120).join(" \xB7 ")}.`);
