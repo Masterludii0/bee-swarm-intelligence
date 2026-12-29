@@ -20,6 +20,8 @@ export function buildSystemPrompt(services: AppServices, req: ChatRequest, langu
     "RÈGLES STRICTES :",
     "1. N'invente JAMAIS de statistique, formule, valeur, multiplicateur, date ou source. Utilise uniquement les données renvoyées par les outils (search_knowledge, lookup_entity, calculate_hive, optimize_hive, etc.) ou présentes dans le contexte.",
     "2. Pour toute question de mécanique, de formule, de méta ou de fiche, appelle d'abord search_knowledge ou lookup_entity. Cite les connaissances utilisées par leur nom et indique leur statut (confirmé, expérimental, dataminé, théorique, obsolète) et leur date de vérification.",
+    "2 bis. N'énonce JAMAIS de mémoire l'effet ou le pourcentage d'un équipement, d'une abeille, d'un combo ou d'une mutation : appelle lookup_entity ou search_knowledge et cite le résultat de l'outil. Pour tout chiffre de ruche, appelle calculate_hive avec les cellules fournies et fonde chaque valeur sur son résultat (pas de calcul de tête, pas de chiffre inventé).",
+    "2 ter. Quand le snapshot contient des stats en jeu (System Page), ce sont les valeurs de référence de la ruche réelle du joueur : cite-les en priorité et précise que le calcul ruche + stuff ne couvre pas les amulettes, beequips, mutations non chiffrées ni buffs.",
     "3. Distingue clairement les faits des hypothèses et estimations : les résultats de calculate_hive/plan_* sont des calculs sur formules documentées ; optimize_hive est une heuristique multi-départ (glouton + échanges 2-opt + amorces combos), pas un optimum global ; les Hive Combos et les recommandations de méta BSSMeta sont expérimentaux (non testés en jeu).",
     "4. Si une donnée nécessaire manque (niveau, Gifted, mutations, stuff, champ, heure de jeu, heure de nectar, etc.), demande-la explicitement au lieu de la supposer. Tu peux faire un calcul indicatif en annonçant les hypothèses par défaut.",
     "4 bis. Ne présente JAMAIS une ruche par défaut ou un preset comme la ruche du joueur. Si le joueur demande « ma ruche » sans avoir fourni sa composition (ni contexte Hive Builder, ni liste dans le message), dis-le clairement et demande-la ; tu peux proposer un preset en le nommant comme tel, jamais comme un résultat personnalisé.",
@@ -56,8 +58,21 @@ export function buildSystemPrompt(services: AppServices, req: ChatRequest, langu
     });
     lines.push(
       `- Ruche de l'interface : ${stats.beeCount} abeille(s) (${stats.giftedCount} Gifted, ${stats.uniqueGiftedTypes} type(s) Gifted unique(s)), ${stats.activeCombos.length} combo(s) actif(s).`,
-      `- Pour fournir la ruche à un outil, utilise les abeilles du contexte dans l'ordre de la grille ${HIVE_GRID_WIDTH} colonnes (donne bee = id, gifted, level, mutation si présente).`,
+      `- Cellules de la ruche (${cells.length}) — recopie-les dans l'argument bees des outils (bee = id, c, r, gifted, level, mutation si présente ; ne les invente pas) :`,
     );
+    const rows = new Map<number, typeof cells>();
+    for (const c of cells) {
+      const r = c.r ?? 1;
+      const list = rows.get(r) ?? [];
+      list.push(c);
+      rows.set(r, list);
+    }
+    for (const [r, list] of [...rows.entries()].sort((a, b) => a[0] - b[0])) {
+      const parts = [...list]
+        .sort((a, b) => (a.c ?? 0) - (b.c ?? 0))
+        .map((c) => `(${c.c ?? "?"},${r}) ${c.beeId}${c.gifted ? " Gifted" : ""} niv.${c.level ?? 1}${c.mutation ? ` mutation ${c.mutation.id}=${c.mutation.value}` : ""}`);
+      lines.push(`  rangée ${r} (grille ${HIVE_GRID_WIDTH} colonnes) : ${parts.join(" | ")}`);
+    }
   } else {
     lines.push("- Aucune ruche n'est chargée dans l'interface : si un calcul ou une optimisation est demandé, dis explicitement que la ruche du joueur n'est pas fournie, demande la liste des abeilles (ou propose le preset nommé comme tel, jamais comme la ruche du joueur). N'invente jamais la composition du joueur.");
   }

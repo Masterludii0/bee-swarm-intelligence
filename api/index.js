@@ -48483,6 +48483,8 @@ function buildSystemPrompt(services, req, language) {
     "R\xC8GLES STRICTES :",
     "1. N'invente JAMAIS de statistique, formule, valeur, multiplicateur, date ou source. Utilise uniquement les donn\xE9es renvoy\xE9es par les outils (search_knowledge, lookup_entity, calculate_hive, optimize_hive, etc.) ou pr\xE9sentes dans le contexte.",
     "2. Pour toute question de m\xE9canique, de formule, de m\xE9ta ou de fiche, appelle d'abord search_knowledge ou lookup_entity. Cite les connaissances utilis\xE9es par leur nom et indique leur statut (confirm\xE9, exp\xE9rimental, datamin\xE9, th\xE9orique, obsol\xE8te) et leur date de v\xE9rification.",
+    "2 bis. N'\xE9nonce JAMAIS de m\xE9moire l'effet ou le pourcentage d'un \xE9quipement, d'une abeille, d'un combo ou d'une mutation : appelle lookup_entity ou search_knowledge et cite le r\xE9sultat de l'outil. Pour tout chiffre de ruche, appelle calculate_hive avec les cellules fournies et fonde chaque valeur sur son r\xE9sultat (pas de calcul de t\xEAte, pas de chiffre invent\xE9).",
+    "2 ter. Quand le snapshot contient des stats en jeu (System Page), ce sont les valeurs de r\xE9f\xE9rence de la ruche r\xE9elle du joueur : cite-les en priorit\xE9 et pr\xE9cise que le calcul ruche + stuff ne couvre pas les amulettes, beequips, mutations non chiffr\xE9es ni buffs.",
     "3. Distingue clairement les faits des hypoth\xE8ses et estimations : les r\xE9sultats de calculate_hive/plan_* sont des calculs sur formules document\xE9es ; optimize_hive est une heuristique multi-d\xE9part (glouton + \xE9changes 2-opt + amorces combos), pas un optimum global ; les Hive Combos et les recommandations de m\xE9ta BSSMeta sont exp\xE9rimentaux (non test\xE9s en jeu).",
     "4. Si une donn\xE9e n\xE9cessaire manque (niveau, Gifted, mutations, stuff, champ, heure de jeu, heure de nectar, etc.), demande-la explicitement au lieu de la supposer. Tu peux faire un calcul indicatif en annon\xE7ant les hypoth\xE8ses par d\xE9faut.",
     "4 bis. Ne pr\xE9sente JAMAIS une ruche par d\xE9faut ou un preset comme la ruche du joueur. Si le joueur demande \xAB ma ruche \xBB sans avoir fourni sa composition (ni contexte Hive Builder, ni liste dans le message), dis-le clairement et demande-la ; tu peux proposer un preset en le nommant comme tel, jamais comme un r\xE9sultat personnalis\xE9.",
@@ -48516,8 +48518,19 @@ function buildSystemPrompt(services, req, language) {
     });
     lines.push(
       `- Ruche de l'interface : ${stats.beeCount} abeille(s) (${stats.giftedCount} Gifted, ${stats.uniqueGiftedTypes} type(s) Gifted unique(s)), ${stats.activeCombos.length} combo(s) actif(s).`,
-      `- Pour fournir la ruche \xE0 un outil, utilise les abeilles du contexte dans l'ordre de la grille ${HIVE_GRID_WIDTH} colonnes (donne bee = id, gifted, level, mutation si pr\xE9sente).`
+      `- Cellules de la ruche (${cells.length}) \u2014 recopie-les dans l'argument bees des outils (bee = id, c, r, gifted, level, mutation si pr\xE9sente ; ne les invente pas) :`
     );
+    const rows = /* @__PURE__ */ new Map();
+    for (const c of cells) {
+      const r = c.r ?? 1;
+      const list = rows.get(r) ?? [];
+      list.push(c);
+      rows.set(r, list);
+    }
+    for (const [r, list] of [...rows.entries()].sort((a, b) => a[0] - b[0])) {
+      const parts = [...list].sort((a, b) => (a.c ?? 0) - (b.c ?? 0)).map((c) => `(${c.c ?? "?"},${r}) ${c.beeId}${c.gifted ? " Gifted" : ""} niv.${c.level ?? 1}${c.mutation ? ` mutation ${c.mutation.id}=${c.mutation.value}` : ""}`);
+      lines.push(`  rang\xE9e ${r} (grille ${HIVE_GRID_WIDTH} colonnes) : ${parts.join(" | ")}`);
+    }
   } else {
     lines.push("- Aucune ruche n'est charg\xE9e dans l'interface : si un calcul ou une optimisation est demand\xE9, dis explicitement que la ruche du joueur n'est pas fournie, demande la liste des abeilles (ou propose le preset nomm\xE9 comme tel, jamais comme la ruche du joueur). N'invente jamais la composition du joueur.");
   }
@@ -50096,7 +50109,12 @@ async function handleChat(services, req, config2) {
   const appendSnapshot = (answer) => parsedSnap ? answer + formatPlayerSnapshotSummary(parsedSnap, lang) : answer;
   if (isLlmConfigured(config2.llm)) {
     try {
-      return await runLlmAgent(services, workingReq, config2, lang);
+      const res = await runLlmAgent(services, workingReq, config2, lang);
+      return {
+        ...res,
+        answer: appendSnapshot(res.answer),
+        warnings: [...snapshotWarnings, ...res.warnings]
+      };
     } catch (err) {
       const reason = err instanceof Error ? err.message : String(err);
       const det2 = routeDeterministic(services, workingReq, lang);

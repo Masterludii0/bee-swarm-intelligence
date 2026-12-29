@@ -1586,7 +1586,12 @@ export async function handleChat(services: AppServices, req: ChatRequest, config
 
   if (isLlmConfigured(config.llm)) {
     try {
-      return await runLlmAgent(services, workingReq, config, lang);
+      const res = await runLlmAgent(services, workingReq, config, lang);
+      return {
+        ...res,
+        answer: appendSnapshot(res.answer),
+        warnings: [...snapshotWarnings, ...res.warnings],
+      };
     } catch (err) {
       const reason = err instanceof Error ? err.message : String(err);
       const det = routeDeterministic(services, workingReq, lang);

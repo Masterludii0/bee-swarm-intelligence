@@ -83,6 +83,11 @@ Copier `.env.example` vers `.env` et ajuster si besoin :
 
 Tout endpoint compatible OpenAI convient (OpenAI, OpenRouter, Groq, Ollama, LM Studio…). En cas d'erreur ou de timeout du LLM, la réponse bascule automatiquement sur le moteur déterministe.
 
+**IA gratuite (sans payer)** :
+- **OpenRouter — modèles `:free`** : `LLM_BASE_URL=https://openrouter.ai/api/v1`, `LLM_API_KEY=sk-or-v1-…` (clé gratuite créée sur openrouter.ai), `LLM_MODEL` = un modèle gratuit compatible outils (ex. `nvidia/nemotron-3-ultra-550b-a55b:free`). C'est la configuration utilisée en production sur Vercel ; en cas de limite du fournisseur, la réponse bascule en mode déterministe.
+- **Pollinations (sans clé)** : `LLM_BASE_URL=https://text.pollinations.ai/openai`, `LLM_MODEL=openai`, clé vide. Reconnu comme configuré sans clé, mais limité à 1 réponse toutes les 45 s (par réseau).
+- **Ollama / LM Studio (local)** : `LLM_BASE_URL=http://localhost:11434/v1`, `LLM_API_KEY=local` (clé factice non vide), `LLM_MODEL=…`.
+
 ---
 
 ## Architecture
@@ -340,6 +345,8 @@ Les artefacts bruts (JSON BSSMeta, HTML/JS de recherche, textes wiki, logs) sont
 - **Sortie** : console + presse-papiers (`setclipboard` si disponible) + fichier `bss_player_snapshot.txt` (si `writefile` existe) + fenêtre avec bouton « Copier le snapshot ».
 - **Mode d'emploi** : ouvrir le menu Système (engrenage) et éventuellement le Backpack, lancer le script, coller le bloc dans le chat puis poser la question (ex. « Optimise ma ruche Blue pour le miel »). Sans question, le bloc seul déclenche le calcul de la ruche.
 - **Côté application** : `server/agent/player-snapshot.ts` sépare le bloc de la question, résout les abeilles, niveaux, mutations et équipements, puis fusionne ruche + stuff dans le contexte du chat **en conservant les coordonnées `c/r`** (les Hive Combos sont donc détectés comme dans le Hive Builder). Les stats brutes, buffs, objets et attributs sont transmis au prompt LLM et rappelés dans la réponse déterministe sous « Données du joueur lues dans le snapshot ». Les mutations dont la valeur n'est pas lisible (couleur seule) sont signalées sans être inventées ; de même, si le stuff n'est pas détecté, aucun stuff par défaut n'est supposé.
+- **Import dans l'interface** : bouton « Importer un snapshot » (barre supérieure, accueil ou chat) → `POST /api/snapshot/parse` remplit la ruche (50 abeilles, niveaux, Gifted, mutations chiffrées, positions exactes), le stuff, le champ, et enregistre un **profil joueur local** (localStorage) avec les **stats structurées de la System Page** (`parseSystemStats` : Conversion, Criticals, Pollen By Color/Source, Instant Conversion, Honey, Attack, Goo, Capacity, Hive Totals). Le chat joint automatiquement le snapshot au message (option « Joindre mon snapshot »).
+- **Analyse déterministe** : la question « Analyse ma ruche : forces, faiblesses, prochaines étapes » confronte le calcul ruche + stuff aux stats en jeu (qui font foi) et signale les manques réels (mutations sans valeur, beequips non modélisés, champ absent).
 - Détails et limites : `scripts/roblox/README.md`.
 
 Exemple minimal de bloc (extrait) :
@@ -355,6 +362,20 @@ RAW_STATS White Pollen
 RAW_STATS 350%
 === END BSS PLAYER SNAPSHOT ===
 ```
+
+---
+
+## Site web : interface, Vercel et GitHub
+
+- **Interface** : page d'accueil (hero, profil joueur, chiffres de la base, fonctionnalités, étapes), navigation par groupes, barre supérieure avec **pastille profil** et bouton **Importer un snapshot**, modale d'import (coller → analyser → résumé + métriques + avertissements), chat avec actions rapides (« Analyser ma ruche », « Optimiser pour le miel », « Hive Combos actifs »), 14 outils. Design sombre doré, responsive mobile/desktop, police Sora/Inter, favicon et métadonnées de partage.
+- **GitHub** : dépôt public [`Masterludii0/bee-swarm-intelligence`](https://github.com/Masterludii0/bee-swarm-intelligence).
+- **Vercel** : site en production sur <https://bee-swarm-intelligence.vercel.app>. Configuration dans `vercel.json` :
+  - frontend Vite statique (`dist/`), navigation par hash (`#/page`) donc aucune réécriture SPA nécessaire ;
+  - toutes les routes `/api/*` sont réécrites vers une **fonction serverless unique** `api/index.js`, générée par `scripts/build-api.mjs` (esbuild) depuis `scripts/vercel-entry.ts` — nécessaire car Vercel ne transpile pas les imports `.ts` relatifs hors du bundle ;
+  - base **SQLite en mémoire** (`BSS_DB_PATH=:memory:`), ensemencée depuis `data/seed/**` à chaque démarrage à froid (`includeFiles`), donc aucun stockage persistant requis ;
+  - variables d'environnement de production : `LLM_BASE_URL` (OpenRouter), `LLM_API_KEY` (clé gratuite OpenRouter), `LLM_MODEL` (`nvidia/nemotron-3-ultra-550b-a55b:free`), `LLM_TIMEOUT_MS=60000`.
+- **Déploiement** : `npx vercel --prod --yes` (CLI connectée au compte `masterludii0`). Le build exécute `tsc --noEmit && vite build && node scripts/build-api.mjs`. En local, le site reste servi par `npm start` sur `http://localhost:8787`.
+- **Mode LLM** : le prompt système liste désormais les cellules de la ruche (coordonnées, abeille, niveau, Gifted, mutation) pour que le modèle puisse appeler `calculate_hive`/`optimize_hive` avec les vraies données, et les stats System Page sont injectées comme référence. En cas d'erreur/limite du fournisseur gratuit, repli automatique sur le moteur déterministe (réponse exacte).
 
 ---
 
