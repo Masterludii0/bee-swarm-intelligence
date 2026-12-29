@@ -49185,7 +49185,7 @@ function routeDeterministic(services, req, lang) {
     const ctxLevels = ctxEntries.map((c) => c.level).filter((x) => typeof x === "number" && x >= 1);
     const fallbackLevel = ctxLevels.length > 0 ? Math.round(ctxLevels.reduce((a, b) => a + b, 0) / ctxLevels.length) : 15;
     const level = parseLevel(message, fallbackLevel);
-    const gifted = !/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text);
+    const gifted = !(/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text) || /\bpas (?:encore )?debloque[^.]{0,40}\bgifted\b/.test(text));
     const currentRaw = ctxEntries.length > 0 ? contextToRawBees(ctxEntries) : void 0;
     const currentHive = ctxEntries.length > 0 ? ctxEntries.map((c) => c.beeId) : void 0;
     const isMetaRequest = /\b(meta|vraie ruche|true hive|realiste|realistic)\b/.test(text);
