@@ -246,7 +246,7 @@ describe("compareConfigurations", () => {
     expect(services.resolveEquipmentId("Dark Scythe")).toBe("dark-scythe");
     expect(services.resolveFieldId("Pine Tree Forest")).toBe("pine-tree-forest");
     const o = services.overview();
-    expect(o.counts.knowledge).toBe(146);
+    expect(o.counts.knowledge).toBe(147);
     expect(o.counts.bees).toBe(46);
     expect(o.knowledgeByStatus["confirmé"]).toBeGreaterThan(0);
   });

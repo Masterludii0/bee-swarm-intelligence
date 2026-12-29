@@ -1,6 +1,6 @@
 # Bee Swarm Intelligence
 
-Agent IA et poste de pilotage pour **Bee Swarm Simulator** : base de connaissances structurée et sourcée (146 fiches, 137 sources), moteur de calcul déterministe, recherche hybride (RAG), optimiseur de ruche multi-départ et planificateurs (ressources, quêtes, combat, progression), avec un chat qui répond en français ou en anglais selon la langue du joueur.
+Agent IA et poste de pilotage pour **Bee Swarm Simulator** : base de connaissances structurée et sourcée (147 fiches, 138 sources), moteur de calcul déterministe, recherche hybride (RAG), optimiseur de ruche multi-départ et planificateurs (ressources, quêtes, combat, progression), avec un chat qui répond en français ou en anglais selon la langue du joueur.
 
 > **Principe directeur** — l'agent cite ses sources, distingue les faits des hypothèses, demande les données manquantes (surtout la ruche réelle du joueur) et n'invente jamais une formule ou une statistique absente de la base. Les calculs sont déterministes et reproductibles ; le LLM (s'il est configuré) ne sert qu'à formuler la réponse à partir d'outils et de fiches.
 
@@ -29,7 +29,7 @@ Agent IA et poste de pilotage pour **Bee Swarm Simulator** : base de connaissanc
 | Page | Rôle |
 | --- | --- |
 | **Chat IA** | Assistant conversationnel (français / anglais). Mode **déterministe local** par défaut (routage d'intentions + outils + base) ou **LLM compatible OpenAI** avec repli déterministe. Le contexte de la ruche (composition, stuff, champ) est transmis à chaque message ; sans ruche fournie, l'agent le dit explicitement et ne l'invente pas. |
-| **Knowledge Base** | 146 fiches sourcées : description, fonctionnement, stats, formules, valeurs, conditions, interactions, synergies, restrictions, exemples, sources, statut, confiance, date de vérification. Recherche hybride BM25 (FTS5) + lexicale. |
+| **Knowledge Base** | 147 fiches sourcées : description, fonctionnement, stats, formules, valeurs, conditions, interactions, synergies, restrictions, exemples, sources, statut, confiance, date de vérification. Recherche hybride BM25 (FTS5) + lexicale. |
 | **Abeilles** | 46 abeilles (dont 11 Event) + 11 mutations, chacune avec une fiche de connaissance dédiée (`bee-<id>`). Recherche, filtres, fiche détaillée avec simulation niveau 1–25 et Gifted. |
 | **Buffs & Combos** | 204 Hive Combos BSSMeta (statut *expérimental*, dispositions exactes, groupes documentés dans la Knowledge Base), calculateur de nectars, champs / pétales / Field Boost, mutations. |
 | **Équipement** | 65 objets de stuff (dont 13 à passifs avec fiche dédiée `equipment-<id>`), 11 amulettes + Supreme Star Amulet, 27 beequips Beesmas, 25 paliers d'emplacements de ruche. |
@@ -41,7 +41,7 @@ Agent IA et poste de pilotage pour **Bee Swarm Simulator** : base de connaissanc
 | **Quest Planner** | 480 quêtes des 12 PNJ : filtres PNJ / palier / mot-clé / champ, tâches et récompenses, drapeaux d'ambiguïté. |
 | **Combat Planner** | Estimation contre 17 monstres/boss : précision selon l'écart de niveau (1 / 2^(niveauMob − niveauAbeille)), espérance critiques **et Super-Crits**, vagues nécessaires, défense, respawn (Vicious Gifted), butin. Niveau de mob modifiable. |
 | **Progression** | Calculateur de leveling (bond, Treats, miel, Gifted Puppy), tables de référence et feuille de route d'optimisation. |
-| **Sources** | 137 sources vérifiées (wiki beeswarmsimulatorwiki.com, BSSwiki.org, BSSMeta), légende des statuts et garanties de transparence. |
+| **Sources** | 138 sources vérifiées (wiki beeswarmsimulatorwiki.com, BSSwiki.org, BSSMeta), légende des statuts et garanties de transparence. |
 
 ---
 
@@ -146,7 +146,7 @@ bee-swarm-intelligence/
 
 ## Données, sources et base de connaissances
 
-### Sources (137, toutes citées)
+### Sources (138, toutes citées)
 
 - **Wiki communautaire** `https://beeswarmsimulatorwiki.com/` — pages système et mécaniques (Stats, Bond, Critical Hits, System Page, Field Boost, Capacité, Instant Conversion, Goo, Pollination, Sprouts, Stickers, Passive Abilities, etc.), pages d'équipement et les 46 fiches d'abeilles.
 - **BSSwiki.org** `https://www.bsswiki.org/` — wiki secondaire édité le 28 décembre 2026, utilisé pour trancher les divergences : base Critical Power 200 %, `+5 %` de collecte par niveau (réduction historique documentée), formules pollen/dégâts des Super-Crits, précision `1 / 2^(niveauMob − niveauAbeille)`, Loot Luck `1 − (1 − base)^luck`, stacking additif/multiplicatif/UIC séquentiel.
@@ -166,8 +166,8 @@ bee-swarm-intelligence/
 | Quêtes | 12 PNJ, 480 quêtes | `quests.json` |
 | Objets / recettes | 115 / 20 (+ coûts d'équipement) | `items.json`, `recipes.json` |
 | Leveling | bond par niveau, friandises, bonus | `leveling.json` |
-| Connaissances | **146 fiches** (67 curées + 79 dérivées : 46 abeilles, 13 équipements à passifs, 8 groupes de combos, 1 tableau des champs, 11 amulettes) | `knowledge.json` |
-| Sources | **137** | `sources.json` |
+| Connaissances | **147 fiches** (68 curées + 79 dérivées : 46 abeilles, 13 équipements à passifs, 8 groupes de combos, 1 tableau des champs, 11 amulettes) | `knowledge.json` |
+| Sources | **138** | `sources.json` |
 
 ### Format d'une fiche de connaissance
 
@@ -237,6 +237,8 @@ Toutes les hypothèses restantes sont explicitées dans les résultats (`assumpt
 ---
 
 ## Optimiseur de ruche
+
+> **Contrainte de jeu appliquée** : chaque **abeille Event** (Bear, Cobalt, Crimson, Digital, Festive, Gummy, Photon, Puppy, Tabby, Vicious, Windy) est **unique** — au maximum 1 exemplaire par ruche (BSSwiki Event Bees, 28 déc. 2026, fiche `event-bees`). L'optimiseur ne propose donc jamais 2 Festive Bee ou plus ; les autres raretés restent limitées par `maxPerType` (4 par défaut pour une demande « ruche méta »).
 
 `shared/optimizer.ts` — recherche locale **multi-départ** déterministe, budget 6 500 évaluations :
 
@@ -322,8 +324,8 @@ Les artefacts bruts (JSON BSSMeta, HTML/JS de recherche, textes wiki, logs) sont
 
 - **Vitest** : **13 fichiers, 168 tests** — formules (dont exemples System Page), effets, stats/ruche, combos, planificateurs, RAG, API, optimiseur (dont découverte d'un Hive Combo par les amorces), agent déterministe (FR/EN, discipline de données joueur), rendu Markdown, base de connaissances (structure, sources, couverture des 46 abeilles, fiches avancées, faits vérifiés), exemples documentés validés dans le moteur, **snapshot joueur BSS Player Snapshot v1** (parsing, mutations, stuff, positions exactes des Hive Combos, intégration chat/prompt).
 - `npx tsc --noEmit` et `npm run build` passent sans erreur.
-- `npm run update:knowledge -- --check` : 146 fiches, 137 sources, aucune erreur de validation.
-- Interface vérifiée dans Chromium : les 14 pages, la Knowledge Base avec 146 fiches, la recherche, le Combat Planner (niveau de mob), le chat et les outils.
+- `npm run update:knowledge -- --check` : 147 fiches, 138 sources, aucune erreur de validation.
+- Interface vérifiée dans Chromium : les 14 pages, la Knowledge Base avec 147 fiches, la recherche, le Combat Planner (niveau de mob), le chat et les outils.
 
 ---
 

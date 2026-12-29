@@ -44,7 +44,7 @@ describe("API — lecture", () => {
     expect(status).toBe(200);
     expect(body.ok).toBe(true);
     expect(body.llmConfigured).toBe(false);
-    expect(body.counts.knowledge).toBe(146);
+    expect(body.counts.knowledge).toBe(147);
   });
 
   it("GET /api/overview expose presets, stuff, mutations et nectars", async () => {
@@ -60,7 +60,7 @@ describe("API — lecture", () => {
   it("GET /api/knowledge (liste et recherche)", async () => {
     const list = await getJson("/api/knowledge");
     expect(list.status).toBe(200);
-    expect(list.body.total).toBe(146);
+    expect(list.body.total).toBe(147);
     expect(list.body.categories.length).toBeGreaterThan(5);
     const search = await getJson("/api/knowledge?q=field%20boost");
     expect(search.status).toBe(200);
@@ -82,7 +82,7 @@ describe("API — lecture", () => {
   it("GET /api/sources", async () => {
     const { status, body } = await getJson("/api/sources");
     expect(status).toBe(200);
-    expect(body.total).toBe(137);
+    expect(body.total).toBe(138);
     expect(body.types.length).toBeGreaterThan(1);
     const filtered = await getJson("/api/sources?type=wiki");
     expect(filtered.body.sources.every((s: { type: string }) => s.type === "wiki")).toBe(true);

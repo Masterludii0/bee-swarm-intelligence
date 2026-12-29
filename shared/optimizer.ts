@@ -127,7 +127,15 @@ export function optimizeHive(req: OptimizerRequest, data: GameData): OptimizerRe
   const maxPerType = Math.max(0, Math.floor(req.maxPerType ?? 0));
   const gridRows = Math.max(5, Math.ceil(slots / HIVE_GRID_WIDTH));
   const beeById = new Map(data.bees.map((b) => [b.id, b]));
+  const eventBeeIds = new Set(data.bees.filter((b) => b.event).map((b) => b.id));
   const field = data.fields.find((f) => f.id === REFERENCE_FIELDS[color]) ?? null;
+  /**
+   * Contrainte de jeu : chaque abeille Event (Bear, Cobalt, Crimson, Digital, Festive, Gummy,
+   * Photon, Puppy, Tabby, Vicious, Windy) est unique — une seule copie par ruche, quel que soit
+   * maxPerType (BSSwiki Event Bees, 28 déc. 2026 : « Each hive may hold at most one copy of any
+   * given Event bee »). Les autres types restent limités par maxPerType (0 = illimité).
+   */
+  const limitFor = (beeId: string): number => (eventBeeIds.has(beeId) ? 1 : maxPerType);
 
   // Candidats valides.
   let candidates: string[];
@@ -234,7 +242,8 @@ export function optimizeHive(req: OptimizerRequest, data: GameData): OptimizerRe
         let bestState: { score: number; ev: EvalOutput } | null = null;
         for (const candidate of candidates) {
           if (candidate === currentBee) continue;
-          if (maxPerType > 0 && (st.counts[candidate] ?? 0) >= maxPerType) continue;
+          const limit = limitFor(candidate);
+          if (limit > 0 && (st.counts[candidate] ?? 0) >= limit) continue;
           if (!budgetLeft(reserve)) {
             budgetExhausted = true;
             break;
@@ -333,6 +342,7 @@ export function optimizeHive(req: OptimizerRequest, data: GameData): OptimizerRe
     candidates: candidateSet,
     candidateIdentity,
     maxPerType,
+    eventBeeIds,
     giftedAll,
     slots,
     rows: gridRows,
@@ -346,13 +356,15 @@ export function optimizeHive(req: OptimizerRequest, data: GameData): OptimizerRe
     }
     const seedIds = [...baseline.ids];
     for (const placement of combo.placements) seedIds[placement.index] = placement.beeId;
-    // Si la composition imposée dépasse maxPerType (cumul avec le reste de la ruche), on
-    // retire des occurrences excédentaires hors emplacements du combo.
-    if (maxPerType > 0) {
+    // Si la composition imposée dépasse la limite (maxPerType ou 1 pour une abeille Event),
+    // on retire les occurrences excédentaires hors emplacements du combo.
+    {
       const forced = new Set(combo.placements.map((p) => p.index));
       const counts = countsOf(seedIds);
       for (const [beeId, count] of Object.entries(counts)) {
-        let excess = count - maxPerType;
+        const limit = limitFor(beeId);
+        if (limit <= 0) continue;
+        let excess = count - limit;
         if (excess <= 0) continue;
         for (let i = 0; i < slots && excess > 0; i++) {
           if (seedIds[i] === beeId && !forced.has(i)) {
@@ -456,6 +468,7 @@ function buildComboSeeds(
     candidates: Set<string>;
     candidateIdentity: Map<string, string>;
     maxPerType: number;
+    eventBeeIds: Set<string>;
     giftedAll: boolean;
     slots: number;
     rows: number;
@@ -488,7 +501,8 @@ function buildComboSeeds(
       perBee[beeId] = (perBee[beeId] ?? 0) + 1;
     }
     if (!ok || placements.length === 0) continue;
-    if (opts.maxPerType > 0 && Object.values(perBee).some((n) => n > opts.maxPerType)) continue;
+    const limitOf = (id: string) => (opts.eventBeeIds.has(id) ? 1 : opts.maxPerType);
+    if (Object.entries(perBee).some(([id, n]) => limitOf(id) > 0 && n > limitOf(id))) continue;
     out.push({ combo, placements });
   }
   return out;

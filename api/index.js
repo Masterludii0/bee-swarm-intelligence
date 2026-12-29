@@ -26430,7 +26430,9 @@ function optimizeHive(req, data) {
   const maxPerType = Math.max(0, Math.floor(req.maxPerType ?? 0));
   const gridRows = Math.max(5, Math.ceil(slots / HIVE_GRID_WIDTH));
   const beeById = new Map(data.bees.map((b) => [b.id, b]));
+  const eventBeeIds = new Set(data.bees.filter((b) => b.event).map((b) => b.id));
   const field = data.fields.find((f) => f.id === REFERENCE_FIELDS[color]) ?? null;
+  const limitFor = (beeId) => eventBeeIds.has(beeId) ? 1 : maxPerType;
   let candidates;
   if (req.candidates && req.candidates.length > 0) {
     candidates = [...new Set(req.candidates)].filter((id) => beeById.has(id));
@@ -26521,7 +26523,8 @@ function optimizeHive(req, data) {
         let bestState = null;
         for (const candidate of candidates) {
           if (candidate === currentBee) continue;
-          if (maxPerType > 0 && (st.counts[candidate] ?? 0) >= maxPerType) continue;
+          const limit = limitFor(candidate);
+          if (limit > 0 && (st.counts[candidate] ?? 0) >= limit) continue;
           if (!budgetLeft(reserve)) {
             budgetExhausted = true;
             break;
@@ -26612,6 +26615,7 @@ function optimizeHive(req, data) {
     candidates: candidateSet,
     candidateIdentity,
     maxPerType,
+    eventBeeIds,
     giftedAll,
     slots,
     rows: gridRows
@@ -26625,11 +26629,13 @@ function optimizeHive(req, data) {
     }
     const seedIds = [...baseline.ids];
     for (const placement of combo.placements) seedIds[placement.index] = placement.beeId;
-    if (maxPerType > 0) {
+    {
       const forced = new Set(combo.placements.map((p) => p.index));
       const counts = countsOf(seedIds);
       for (const [beeId, count] of Object.entries(counts)) {
-        let excess = count - maxPerType;
+        const limit = limitFor(beeId);
+        if (limit <= 0) continue;
+        let excess = count - limit;
         if (excess <= 0) continue;
         for (let i = 0; i < slots && excess > 0; i++) {
           if (seedIds[i] === beeId && !forced.has(i)) {
@@ -26741,7 +26747,8 @@ function buildComboSeeds(combos, opts) {
       perBee[beeId] = (perBee[beeId] ?? 0) + 1;
     }
     if (!ok || placements.length === 0) continue;
-    if (opts.maxPerType > 0 && Object.values(perBee).some((n) => n > opts.maxPerType)) continue;
+    const limitOf = (id) => opts.eventBeeIds.has(id) ? 1 : opts.maxPerType;
+    if (Object.entries(perBee).some(([id, n]) => limitOf(id) > 0 && n > limitOf(id))) continue;
     out.push({ combo, placements });
   }
   return out;
@@ -47654,7 +47661,7 @@ var AGENT_TOOLS = [
     type: "function",
     function: {
       name: "optimize_hive",
-      description: "Propose une ruche am\xE9lior\xE9e par recherche locale multi-d\xE9part (mont\xE9e gloutonne, \xE9changes de positions 2-opt, amorces par Hive Combos compatibles ; estimation heuristique, pas un optimum global). Pour une ruche m\xE9ta r\xE9aliste : passe currentHive (ids de la ruche du joueur), level r\xE9el, slots 50, maxPerType 4 \xE0 6 (sinon le mod\xE8le empile un seul type d'abeille) et allowEvents=false si le joueur n'a pas les abeilles event.",
+      description: "Propose une ruche am\xE9lior\xE9e par recherche locale multi-d\xE9part (mont\xE9e gloutonne, \xE9changes de positions 2-opt, amorces par Hive Combos compatibles ; estimation heuristique, pas un optimum global). Pour une ruche m\xE9ta r\xE9aliste : passe currentHive (ids de la ruche du joueur), level r\xE9el, slots 50, maxPerType 4 \xE0 6 (sinon le mod\xE8le empile un seul type d'abeille) et allowEvents=false si le joueur n'a pas les abeilles event. Les abeilles Event (Festive, Tabby, Gummy, Bear\u2026) sont automatiquement limit\xE9es \xE0 1 exemplaire par type.",
       parameters: {
         type: "object",
         properties: {
@@ -48494,7 +48501,7 @@ function buildSystemPrompt(services, req, language) {
     "5. Si la base ne couvre pas la question ou si une source est obsol\xE8te/incertaine, dis-le et signale l'incertitude. Faits v\xE9rifi\xE9s \xE0 conna\xEEtre : la collecte par niveau est +5 % (Bond 17 d\xE9c. 2026, BSSwiki 28 d\xE9c. 2026 ; la page Stats du 5 d\xE9c. 2026 qui indique +10 % est obsol\xE8te) ; Critical Power de base = 200 %, Super-Crit = \xD72 pollen et \xD71,33 d\xE9g\xE2ts \xE0 100 % de Super-Crit Power ; la d\xE9fense est plafonn\xE9e \xE0 60 % hors Emergency Coconut Shield. Les incertitudes restantes (plafond du 4e stack de Field Boost, maxima de critiques variables selon les pages, valeurs divergentes du Super Smoothie, interpolation lin\xE9aire de la capacit\xE9 de champ) doivent \xEAtre mentionn\xE9es quand elles sont pertinentes.",
     "6. Structure tes r\xE9ponses en fran\xE7ais clair avec des listes courtes et des chiffres format\xE9s ; termine par les sources utilis\xE9es (titre + URL) quand des connaissances sont cit\xE9es.",
     "7. Pour les calculs de ruche, appelle calculate_hive avec la ruche compl\xE8te (dans l'ordre de la grille, 5 colonnes) et le stuff ; ne refais pas les calculs toi-m\xEAme.",
-    "8. Recherche approfondie / ruche m\xE9ta (ex. \xAB fais une grosse recherche \xBB, \xAB donne-moi une vraie ruche m\xE9ta rouge avec combos et stats \xBB) \u2014 proc\xE8de dans cet ordre, en regroupant les appels : (a) 2 \xE0 3 search_knowledge cibl\xE9s (ex. \xAB red hive meta \xBB, \xAB hive meta red \xBB, \xAB hive combos red pollen \xBB, \xAB gifted hive bonus \xBB) et lookup_entity sur les combos ou abeilles cl\xE9s ; (b) optimize_hive avec la couleur demand\xE9e, l'objectif (honey/pollen/attack/balanced), slots = 50, level = niveau r\xE9el de la ruche, currentHive = ids des cellules fournies, maxPerType = 4 \xE0 6 (pour \xE9viter qu'un seul type soit empil\xE9), allowEvents et giftedAll selon les contraintes r\xE9elles du joueur ; (c) calculate_hive sur la composition propos\xE9e (avec le loadout et le fieldId du contexte) pour toutes les stats ; (d) r\xE9dige : composition finale (ids d'abeilles valides uniquement), Hive Combos actifs (statut exp\xE9rimental) et leurs effets, statistiques calcul\xE9es, limites (mutations non chiffr\xE9es, amulettes/beequips non mod\xE9lis\xE9s), sources. Maximum ~8 appels d'outils au total, puis conclus TOUJOURS par une r\xE9ponse en texte.",
+    "8. Recherche approfondie / ruche m\xE9ta (ex. \xAB fais une grosse recherche \xBB, \xAB donne-moi une vraie ruche m\xE9ta rouge avec combos et stats \xBB) \u2014 proc\xE8de dans cet ordre, en regroupant les appels : (a) 2 \xE0 3 search_knowledge cibl\xE9s (ex. \xAB red hive meta \xBB, \xAB hive meta red \xBB, \xAB hive combos red pollen \xBB, \xAB gifted hive bonus \xBB) et lookup_entity sur les combos ou abeilles cl\xE9s ; (b) optimize_hive avec la couleur demand\xE9e, l'objectif (honey/pollen/attack/balanced), slots = 50, level = niveau r\xE9el de la ruche, currentHive = ids des cellules fournies, maxPerType = 4 \xE0 6 (pour \xE9viter qu'un seul type soit empil\xE9), allowEvents et giftedAll selon les contraintes r\xE9elles du joueur (une abeille Event ne peut de toute fa\xE7on appara\xEEtre qu'une fois) ; (c) calculate_hive sur la composition propos\xE9e (avec le loadout et le fieldId du contexte) pour toutes les stats ; (d) r\xE9dige : composition finale (ids d'abeilles valides uniquement), Hive Combos actifs (statut exp\xE9rimental) et leurs effets, statistiques calcul\xE9es, limites (mutations non chiffr\xE9es, amulettes/beequips non mod\xE9lis\xE9s), sources. Maximum ~8 appels d'outils au total, puis conclus TOUJOURS par une r\xE9ponse en texte.",
     "9. Respecte les contraintes de d\xE9blocage \xE9nonc\xE9es par le joueur (ex. \xAB je n'ai pas d\xE9bloqu\xE9 X \xBB, pas d'abeille event, pas de Gifted) : n'inclus pas ce qu'il ne peut pas utiliser, indique l'hypoth\xE8se retenue et ne pr\xE9tends jamais qu'il poss\xE8de une abeille absente de sa ruche ou du snapshot.",
     `Date du jour : ${today}.`,
     "",
@@ -48509,9 +48516,11 @@ function buildSystemPrompt(services, req, language) {
     "- plan_combat(mob, bees?, targetHealth?, fieldId?)",
     "- calculate_nectar(nectar, hours, planter?)"
   );
+  const eventBeeIds = services.seeds.bees.filter((b) => b.event).map((b) => b.id);
   lines.push(
     "",
     `ABEILLES EXISTANTES \u2014 ids valides uniquement (n'invente JAMAIS d'autre nom d'abeille ; \xAB Annie \xBB, \xAB Petal \xBB ou \xAB Gifted Bee \xBB n'existent pas) : ${services.seeds.bees.map((b) => b.id).join(", ")}.`,
+    `ABEILLES EVENT \u2014 UNIQUES : une seule copie de chaque par ruche (${eventBeeIds.join(", ")}). Ne propose JAMAIS deux exemplaires de la m\xEAme abeille Event (ex. 36\xD7 ou 2\xD7 Festive Bee est impossible en jeu) ; les autres raret\xE9s (Common/Rare/Epic/Legendary/Mythic) peuvent \xEAtre dupliqu\xE9es.`,
     "Pour citer un Hive Combo, un \xE9quipement, une amulette ou un champ, appuie-toi sur search_knowledge, lookup_entity ou les donn\xE9es du joueur : jamais de m\xE9moire."
   );
   lines.push("", "CONTEXTE DE LA SESSION :");
@@ -49185,7 +49194,7 @@ function routeDeterministic(services, req, lang) {
     const ctxLevels = ctxEntries.map((c) => c.level).filter((x) => typeof x === "number" && x >= 1);
     const fallbackLevel = ctxLevels.length > 0 ? Math.round(ctxLevels.reduce((a, b) => a + b, 0) / ctxLevels.length) : 15;
     const level = parseLevel(message, fallbackLevel);
-    const gifted = !(/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text) || /\bpas (?:encore )?debloque[^.]{0,40}\bgifted\b/.test(text));
+    const gifted = !/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text);
     const currentRaw = ctxEntries.length > 0 ? contextToRawBees(ctxEntries) : void 0;
     const currentHive = ctxEntries.length > 0 ? ctxEntries.map((c) => c.beeId) : void 0;
     const isMetaRequest = /\b(meta|vraie ruche|true hive|realiste|realistic)\b/.test(text);

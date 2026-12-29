@@ -67,6 +67,26 @@ describe("optimizeHive (recherche locale multi-départ)", () => {
     }
   });
 
+  it("plafonne chaque abeille Event à 1 exemplaire par ruche, même sans maxPerType", () => {
+    const eventIds = seeds.bees.filter((b) => b.event).map((b) => b.id);
+    // Cas général : ruche Red 50 emplacements, events autorisées, aucune limite par type.
+    const res = optimizeHive({ color: "Red", objective: "honey", slots: 50, level: 18, allowEvents: true }, data);
+    for (const id of eventIds) expect(res.countsAfter[id] ?? 0, `event ${id}`).toBeLessThanOrEqual(1);
+    // Festive Bee reste le meilleur candidat pour le miel mais ne peut apparaître qu'une fois.
+    const res2 = optimizeHive(
+      { color: "Red", objective: "honey", slots: 12, level: 18, allowEvents: true, candidates: ["festive", "basic", "spicy"] },
+      data,
+    );
+    expect(res2.countsAfter.festive ?? 0).toBeLessThanOrEqual(1);
+    expect(res2.countsAfter.festive).toBe(1);
+    // Sans limite par type (maxPerType=0), les autres types peuvent se répéter mais pas les Event.
+    const res3 = optimizeHive(
+      { color: "Mixed", objective: "pollen", slots: 20, level: 15, allowEvents: true, maxPerType: 0, currentHive: ["festive", null as unknown as string] },
+      data,
+    );
+    for (const id of eventIds) expect(res3.countsAfter[id] ?? 0).toBeLessThanOrEqual(1);
+  });
+
   it("part de la ruche fournie et la conserve si aucun changement n'améliore le score", () => {
     const currentHive = ["tabby", "tabby", "basic"];
     const res = optimizeHive(

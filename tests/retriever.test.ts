@@ -51,9 +51,9 @@ describe("RAG — recherche hybride BM25 (FTS5) + lexicale", () => {
     expect(Array.isArray(nonsense)).toBe(true);
   });
 
-  it("la base contient 146 fiches avec tous les champs obligatoires", () => {
+  it("la base contient 147 fiches avec tous les champs obligatoires", () => {
     const entries = allKnowledge(ctx.db);
-    expect(entries).toHaveLength(146);
+    expect(entries).toHaveLength(147);
     const statuses = new Set(["confirmé", "expérimental", "dataminé", "théorique", "obsolète"]);
     for (const e of entries) {
       expect(e.id, e.id).toBeTruthy();

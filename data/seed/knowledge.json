@@ -5983,6 +5983,99 @@
       "derived": false
     },
     {
+      "id": "event-bees",
+      "name": "Abeilles Event (Event Bees) — une seule copie par ruche",
+      "category": "Abeilles",
+      "summary": "11 abeilles Event (7 Colorless, 2 Red, 2 Blue) : chaque ruche ne peut contenir qu'UNE seule copie d'une abeille Event donnée. Impossible d'avoir 2 Festive Bee, 2 Tabby Bee, etc.",
+      "description": "Les abeilles Event forment une rareté à part : 11 types (Bear, Cobalt, Crimson, Digital, Festive, Gummy, Photon, Puppy, Tabby, Vicious, Windy). Elles s'obtiennent uniquement via leur Event Bee Egg (Ticket Tent, quêtes, boutiques, Robux) et jamais via une Royal Jelly ou un œuf classique. Règle de jeu essentielle pour toute composition de ruche : chaque ruche ne peut détenir qu'au plus un exemplaire de chaque abeille Event (BSSwiki Event Bees, 28 déc. 2026 : « Each hive may hold at most one copy of any given Event bee »). Les autres raretés (Common, Rare, Epic, Legendary, Mythic) peuvent être dupliquées ; leur Gifted Hive Bonus ne se cumule toutefois qu'une fois par type.",
+      "howItWorks": "Obtenir un Event Bee Egg débloque de façon permanente une Event Bee Jelly réutilisable dans l'inventaire, ce qui permet de récupérer l'abeille si elle est transformée (la transformation réinitialise Gifted et mutation). Comme les Event bees n'ont pas de friandise préférée, elles ne deviennent Gifted que via Star Treat (100 %), Gingerbread Bear (1 %) ou Aged Gingerbread Bear (1,1 %).",
+      "stats": [
+        "Total : 11 abeilles Event — 7 Colorless (Bear, Digital, Gummy, Photon, Puppy, Tabby, Windy), 2 Red (Crimson, Festive), 2 Blue (Cobalt, Vicious)",
+        "Maximum par ruche : 1 exemplaire de chaque abeille Event",
+        "Obtention : Event Bee Egg (Ticket Tent, quêtes, boutiques, Robux) — jamais en Royal Jelly classique",
+        "Gifted : Star Treat 100 %, Gingerbread Bear 1 %, Aged Gingerbread Bear 1,1 % uniquement"
+      ],
+      "formulas": [],
+      "values": [
+        {
+          "label": "Abeilles Event (ids)",
+          "value": "bear, cobalt, crimson, digital, festive, gummy, photon, puppy, tabby, vicious, windy"
+        },
+        {
+          "label": "Ticket Tent",
+          "value": "Cobalt 250 Tickets · Crimson 250 Tickets · Festive 500 Tickets · Photon 500 Tickets · Puppy 500 Tickets · Tabby 500 Tickets"
+        },
+        {
+          "label": "Hors Ticket Tent",
+          "value": "Bear (Robux 800 ou Voucher) · Gummy (2 500 Gumdrops) · Vicious (250 Stingers) · Windy (Spirit Petal + Cloud Vials) · Digital (Robo Bear's Shop, Diamond Cog Amulet)"
+        },
+        {
+          "label": "First Edition",
+          "value": "7 Event bees (Bear, Tabby, Gummy, Puppy, Festive, Windy, Digital) ; purement cosmétique, aucun effet sur les stats"
+        }
+      ],
+      "multipliers": [],
+      "conditions": [
+        "Une seule copie par abeille Event et par ruche : une composition avec 2 Festive Bee (ou 2 de n'importe quelle Event bee) est impossible en jeu.",
+        "Les Event bees ne sortent pas des Royal Jellies ni des œufs classiques."
+      ],
+      "interactions": [
+        "Les Event bees Gifted comptent dans les bonus de ruche uniques (ex. Tabby +50 % Critical Power, Bear +10 % Pollen, Festive ×1,25 Convert Rate at Hive).",
+        "Les Hive Combos BSSMeta peuvent exiger une abeille Event précise (une seule case à occuper par type Event).",
+        "Le passif « Furry Friends » ou d'autres effets « Event Bee Pollen » s'appliquent aux abeilles Event."
+      ],
+      "synergies": [],
+      "restrictions": [
+        "Ne jamais proposer plus d'un exemplaire d'une abeille Event dans une ruche (contrairement aux Mythic/Legendary/Epic/Rare/Common qui peuvent être dupliquées).",
+        "Transformer une Event bee avec une Royal Jelly/œuf réinitialise son statut Gifted et sa mutation (la Jelly permet de la remettre).",
+        "Les Event bees Gifted ne donnent leur Gifted Hive Bonus qu'une fois par type, comme toutes les abeilles."
+      ],
+      "examples": [
+        "Ruche avec Festive Bee : au maximum 1 Festive (Gifted ou non) ; les 49 autres cases doivent être d'autres types (Spicy, Precise, Vector, etc.).",
+        "Une ruche listant 36 × Festive Bee est invalide : le jeu plafonne chaque abeille Event à 1 exemplaire par ruche."
+      ],
+      "sources": [
+        {
+          "key": "bsswiki.event-bees",
+          "title": "Event Bees (BSSwiki.org)",
+          "url": "https://www.bsswiki.org/wiki/Event_Bees"
+        },
+        {
+          "key": "wiki.hive",
+          "title": "Hive",
+          "url": "https://beeswarmsimulatorwiki.com/wiki/hive/"
+        },
+        {
+          "key": "wiki.gifted",
+          "title": "Gifted Bee",
+          "url": "https://beeswarmsimulatorwiki.com/wiki/gifted-bee/"
+        }
+      ],
+      "verifiedAt": "2026-12-29",
+      "ingestedAt": "2026-12-29",
+      "gameVersion": "Beesmas 2026 (Hive Combos du 25 décembre 2026)",
+      "confidence": "élevée",
+      "status": "confirmé",
+      "tags": [
+        "event",
+        "event bee",
+        "unicité",
+        "festive",
+        "tabby",
+        "gummy",
+        "bear",
+        "windy",
+        "vicious",
+        "digital",
+        "puppy",
+        "photon",
+        "cobalt",
+        "crimson",
+        "rule"
+      ],
+      "derived": false
+    },
+    {
       "id": "blue-hive-mechanics",
       "name": "Mécanique avancée de la ruche Blue : Balloon Blessing, Bubble Bloat et Pop Star",
       "category": "Progression",
@@ -15376,9 +15469,9 @@
     }
   ],
   "meta": {
-    "count": 146,
+    "count": 147,
     "checkedAt": "2026-12-29",
-    "curated": 67,
+    "curated": 68,
     "derived": 79
   }
 }

@@ -63,6 +63,7 @@ EXTRA_SOURCES = {
     "bsswiki.bond": BSS("Bond (BSSwiki.org)", "Bond", "2026-12-28", "« Gather reduced from +10% to +5% on April 5, 2019 »."),
     "bsswiki.critical": BSS("Critical Hits (BSSwiki.org)", "Critical_Hits", "2026-12-28", "Base 200 % Critical Power, Super-Crit ×2 pollen / +33 % dégâts à 100 % SC Power."),
     "bsswiki.bee-attack": BSS("Bee Attack (BSSwiki.org)", "Bee_Attack", "2026-12-28", "Formule de précision 1 / 2^(niveauMob − niveauAbeille)."),
+    "bsswiki.event-bees": BSS("Event Bees (BSSwiki.org)", "Event_Bees", "2026-12-28", "11 Event bees (7 Colorless, 2 Red, 2 Blue) ; « Each hive may hold at most one copy of any given Event bee » ; Gifted uniquement via Star Treat / Gingerbread Bear / Aged Gingerbread Bear."),
     # --- BSSMeta ---
     "bssmeta.hive-builds": {"title": "Hive builds (Blue / Red / White / Mixed)", "url": M + "guides/hive-builds", "publisher": "BSSMeta", "type": "guide", "updated": "2026-12-27"},
     "bssmeta.activities": {"title": "Activities (Honeyday, Beesmas…)", "url": M + "guides/activities", "publisher": "BSSMeta", "type": "guide", "updated": "2026-11-22"},

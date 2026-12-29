@@ -771,6 +771,16 @@
       "checkedAt": "2026-12-29"
     },
     {
+      "id": "bsswiki.event-bees",
+      "title": "Event Bees (BSSwiki.org)",
+      "url": "https://www.bsswiki.org/wiki/Event_Bees",
+      "publisher": "BSSwiki.org",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "11 Event bees (7 Colorless, 2 Red, 2 Blue) ; « Each hive may hold at most one copy of any given Event bee » ; Gifted uniquement via Star Treat / Gingerbread Bear / Aged Gingerbread Bear.",
+      "checkedAt": "2026-12-29"
+    },
+    {
       "id": "bssmeta.hive-builds",
       "title": "Hive builds (Blue / Red / White / Mixed)",
       "url": "https://bssmeta.org/guides/hive-builds",
@@ -1289,7 +1299,7 @@
     }
   ],
   "meta": {
-    "count": 137,
+    "count": 138,
     "checkedAt": "2026-12-29"
   }
 }

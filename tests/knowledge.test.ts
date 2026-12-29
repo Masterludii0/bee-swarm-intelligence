@@ -16,10 +16,10 @@ const VALID_STATUSES = new Set(["confirmé", "expérimental", "dataminé", "thé
 const VALID_CONFIDENCES = new Set(["élevée", "moyenne", "faible"]);
 
 describe("base de connaissances étendue (audit du 2026-12-29)", () => {
-  it("couvre 146 fiches et 137 sources, et toutes les sources citées existent", () => {
-    expect(entries).toHaveLength(146);
-    expect(seeds.sources).toHaveLength(137);
-    expect(new Set(seeds.sources.map((s) => s.id)).size).toBe(137);
+  it("couvre 147 fiches et 138 sources, et toutes les sources citées existent", () => {
+    expect(entries).toHaveLength(147);
+    expect(seeds.sources).toHaveLength(138);
+    expect(new Set(seeds.sources.map((s) => s.id)).size).toBe(138);
     const unknown: string[] = [];
     for (const e of entries) {
       for (const s of e.sources) {

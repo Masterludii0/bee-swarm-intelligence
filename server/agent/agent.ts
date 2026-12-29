@@ -455,10 +455,7 @@ function routeDeterministic(services: AppServices, req: ChatRequest, lang: Lang)
     const ctxLevels = ctxEntries.map((c) => c.level).filter((x): x is number => typeof x === "number" && x >= 1);
     const fallbackLevel = ctxLevels.length > 0 ? Math.round(ctxLevels.reduce((a, b) => a + b, 0) / ctxLevels.length) : 15;
     const level = parseLevel(message, fallbackLevel);
-    const gifted = !(
-      /\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text) ||
-      /\bpas (?:encore )?debloque[^.]{0,40}\bgifted\b/.test(text)
-    );
+    const gifted = !/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text);
     const currentRaw = ctxEntries.length > 0 ? contextToRawBees(ctxEntries) : undefined;
     const currentHive = ctxEntries.length > 0 ? ctxEntries.map((c) => c.beeId) : undefined;
     // Demande de « vraie ruche méta » : on plafonne les doublons par type (sinon l'optimiseur
