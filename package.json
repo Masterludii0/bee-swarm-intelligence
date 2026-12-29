@@ -11,8 +11,9 @@
     "dev": "concurrently -k -n api,web -c yellow,cyan \"npm:dev:server\" \"npm:dev:web\"",
     "dev:server": "tsx watch server/index.ts",
     "dev:web": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/build-api.mjs",
+    "build": "tsc --noEmit && vite build && node scripts/build-api.mjs && node scripts/build-mcp.mjs",
     "build:api": "node scripts/build-api.mjs",
+    "build:mcp": "node scripts/build-mcp.mjs",
     "start": "tsx server/index.ts",
     "seed": "tsx server/db/seed.ts",
     "test": "vitest run",
@@ -21,6 +22,7 @@
     "update:knowledge": "tsx scripts/update-knowledge.ts"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "express": "^5.1.0",
     "lucide-react": "^0.468.0",
     "react": "^19.1.0",

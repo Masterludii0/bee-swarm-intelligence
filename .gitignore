@@ -24,3 +24,6 @@ __pycache__/
 # Vercel
 .vercel
 .vercel
+
+# Profil joueur local (personnel)
+data/player/

@@ -385,6 +385,17 @@ RAW_STATS 350%
 
 ---
 
+## Version locale personnelle pour OpenCode (PC)
+
+En plus du site, une intégration **OpenCode** personnelle est disponible sur ce PC (agent `bss-expert`, commandes `/bss*`, serveur MCP local `bss` avec 12 outils) :
+
+- **Serveur MCP** `scripts/mcp-bss.ts` → bundle autonome `scripts/mcp/bss-mcp.mjs` (`npm run build:mcp`) : base SQLite en mémoire depuis `data/seed` (147 fiches / 138 sources), **profil joueur local** `data/player/snapshot.txt` (+ `data/player/amulets.txt`, ignorés par Git), outils `bss_get_player_profile`, `bss_parse_player_snapshot`, `bss_search_knowledge`, `bss_lookup_entity`, `bss_list_valid_bees`, `bss_calculate_hive`, `bss_optimize_hive`, `bss_plan_combat`, `bss_plan_leveling`, `bss_plan_resources`, `bss_plan_quests`, `bss_calculate_nectar`.
+- **Agent OpenCode** `~/.config/opencode/agents/bss-expert.md` (mode primaire, lecture seule, prompt d'expert BSS : outils obligatoires, ids valides uniquement, Event uniques, System Page = référence, procédure de recherche méta) et **commandes** `/bss`, `/bss-analyse`, `/bss-meta`, `/bss-calcule`, `/bss-snapshot`, `/bss-combat` dans `~/.config/opencode/commands/`. Sources versionnées dans `integrations/opencode/`.
+- **Config MCP** ajoutée dans `~/.config/opencode/opencode.json` (`mcp.servers.bss`, `codemode: false`, `protocol: legacy`). Vérifié : `mcp list` → `bss connected`, agent `bss-expert` et commandes chargés.
+- Détails et réinstallation : `integrations/opencode/README.md`.
+
+---
+
 ## Limites connues
 
 - **Incertitudes documentées** (voir section moteur) : ordre de calcul de la capacité, interpolation linéaire de la capacité de champ, 4e stack de Field Boost, maxima de critiques qui varient selon les pages, valeurs divergentes du Super Smoothie, fourchettes de niveau des mobs.
