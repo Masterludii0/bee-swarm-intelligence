@@ -4,6 +4,7 @@ import {
   CheckCircle2,
   ClipboardPaste,
   FileUp,
+  Gem,
   Sparkles,
   Trash2,
   TriangleAlert,
@@ -42,27 +43,46 @@ export function SnapshotImporter() {
     clearSnapshotError,
     player,
     clearPlayer,
+    updateAmulets,
     setPage,
     notify,
   } = useHive();
   const [text, setText] = useState("");
+  const [amulets, setAmulets] = useState("");
   const [justImported, setJustImported] = useState(false);
 
   useEffect(() => {
     if (snapshotModalOpen) {
       setText("");
+      setAmulets(player?.amuletsText ?? "");
       setJustImported(false);
       clearSnapshotError();
     }
-  }, [snapshotModalOpen, clearSnapshotError]);
+    // Volontairement déclenché uniquement à l'ouverture : ne pas réinitialiser après un import.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [snapshotModalOpen]);
 
   if (!snapshotModalOpen) return null;
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
-    if (!text.trim() || snapshotParsing) return;
-    const res = await importSnapshot(text);
+    if (snapshotParsing) return;
+    if (!text.trim()) {
+      // Pas de snapshot à analyser : on enregistre uniquement les amulettes du profil existant.
+      if (player) {
+        updateAmulets(amulets);
+        closeSnapshotModal();
+      }
+      return;
+    }
+    const res = await importSnapshot(text, amulets);
     if (res) setJustImported(true);
+  };
+
+  const saveAmulets = () => {
+    if (!player) return;
+    updateAmulets(amulets);
+    closeSnapshotModal();
   };
 
   const goTo = (page: "calculator" | "chat") => {
@@ -127,11 +147,40 @@ export function SnapshotImporter() {
               {snapshotError}
             </Notice>
           )}
+
+          <div className="snapshot-amulets">
+            <label htmlFor="snapshot-amulets-input" className="snapshot-amulets-label">
+              <Gem size={15} /> Amulettes <span className="muted">(optionnel — non lues par le script)</span>
+            </label>
+            <p className="snapshot-amulets-hint">
+              Le snapshot ne contient pas tes amulettes : recopie-les ici telles qu'affichées en jeu (une par ligne).
+              Elles seront transmises à l'IA avec ton profil. Ex. : <code>Moon Amulet : +6% Honey Per Pollen, +180 000 Capacity</code>
+            </p>
+            <textarea
+              id="snapshot-amulets-input"
+              className="snapshot-amulets-textarea"
+              value={amulets}
+              onChange={(e) => setAmulets(e.target.value)}
+              placeholder={"Moon Amulet : +6% Honey Per Pollen, +180 000 Capacity\nAnt Amulet : +50% Convert Rate, ...\nSupreme Star Amulet : ..."}
+              rows={4}
+              spellCheck={false}
+              maxLength={4000}
+            />
+          </div>
+
           <div className="snapshot-actions">
-            <button type="submit" className="btn btn-primary" disabled={!text.trim() || snapshotParsing}>
+            <button
+              type="submit"
+              className="btn btn-primary"
+              disabled={snapshotParsing || (!text.trim() && !player)}
+            >
               {snapshotParsing ? (
                 <>
                   <span className="spinner spinner-sm" /> Analyse du snapshot…
+                </>
+              ) : !text.trim() && player ? (
+                <>
+                  <Gem size={15} /> Enregistrer mes amulettes
                 </>
               ) : (
                 <>
@@ -139,6 +188,11 @@ export function SnapshotImporter() {
                 </>
               )}
             </button>
+            {player && text.trim() !== "" && (
+              <button type="button" className="btn btn-secondary" onClick={saveAmulets}>
+                <Gem size={14} /> Enregistrer les amulettes sans réimporter
+              </button>
+            )}
             <button type="button" className="btn btn-ghost" onClick={closeSnapshotModal}>
               Annuler
             </button>
@@ -231,12 +285,21 @@ export function SnapshotImporter() {
             </div>
           </details>
 
+          {player.amuletsText && (
+            <p className="snapshot-amulets-saved">
+              <Gem size={13} /> Amulettes enregistrées : {player.amuletsText.split(/\r?\n/).filter(Boolean).length} ligne(s).
+            </p>
+          )}
+
           <div className="snapshot-actions">
             <button type="button" className="btn btn-primary" onClick={() => goTo("chat")}>
               <Sparkles size={15} /> Analyser avec l'IA <ArrowRight size={14} />
             </button>
             <button type="button" className="btn btn-secondary" onClick={() => goTo("calculator")}>
               Voir mes stats
+            </button>
+            <button type="button" className="btn btn-secondary" onClick={() => setJustImported(false)}>
+              <Gem size={14} /> {player.amuletsText ? "Modifier mes amulettes" : "Ajouter mes amulettes"}
             </button>
             <button type="button" className="btn btn-ghost" onClick={closeSnapshotModal}>
               Fermer

@@ -811,4 +811,6 @@ export interface ChatRequest {
   };
   /** Renseigné en interne par handleChat lorsqu'un bloc « BSS PLAYER SNAPSHOT » est collé. */
   playerSnapshot?: PlayerSnapshotInfo;
+  /** Amulettes du joueur saisies manuellement (texte libre : nom + stats telles qu'affichées en jeu). */
+  playerAmulets?: string;
 }

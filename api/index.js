@@ -48561,7 +48561,21 @@ function buildSystemPrompt(services, req, language) {
     if (snap.notes?.length) lines.push(`- Notes du script Lua : ${snap.notes.join(" \xB7 ")}.`);
     if (snap.attributes?.length) lines.push(`- Attributs bruts : ${snap.attributes.slice(0, 25).join(" \xB7 ")}.`);
     if (snap.warnings?.length) lines.push(`- Avertissements d'analyse du snapshot : ${snap.warnings.join(" ; ")}.`);
+    if (req.playerAmulets?.trim()) {
+      lines.push(
+        `- Amulettes D\xC9CLAR\xC9ES par le joueur (saisie manuelle, texte libre \u2014 \xE0 utiliser telles quelles, ne compl\xE8te jamais avec des statistiques invent\xE9es) : ${req.playerAmulets.trim().slice(0, 2e3)}`
+      );
+    } else {
+      lines.push(
+        "- Amulettes : le snapshot ne contient PAS les amulettes du joueur (le script Lua ne les lit pas ; leurs bonus sont d\xE9j\xE0 compt\xE9s dans les totaux de la System Page). Si la question porte sur ses amulettes et qu'aucune n'est d\xE9clar\xE9e ici, dis-le clairement et demande-lui de les saisir (nom exact de l'amulette + stats telles qu'affich\xE9es en jeu, via \xAB Importer un snapshot \xBB \u2192 champ Amulettes). N'invente jamais de nom, de niveau, de statut Gifted ni de bonus d'amulette, et ne r\xE9clame pas d'informations qui n'existent pas pour les amulettes."
+      );
+    }
     lines.push("- R\xE8gle : ces donn\xE9es viennent du joueur lui-m\xEAme ; ne les remplace pas par des suppositions et ne pr\xE9tends pas qu'il a une autre ruche. Si une donn\xE9e manque (ex. valeur exacte d'une mutation, champ actuel), dis-le.");
+  }
+  if (!snap && req.playerAmulets?.trim()) {
+    lines.push("", "AMULETTES D\xC9CLAR\xC9ES PAR LE JOUEUR (saisie manuelle, texte libre) :");
+    lines.push(`- ${req.playerAmulets.trim().slice(0, 2e3)}`);
+    lines.push("- Utilise ces valeurs telles quelles ; ne compl\xE8te pas avec des statistiques invent\xE9es.");
   }
   return lines.join("\n");
 }
@@ -49743,6 +49757,38 @@ function routeDeterministic(services, req, lang) {
     }
     return done("calculate", lines2.join("\n"));
   }
+  const asksMyAmulets = /\bamulettes?\b/.test(text) && /\b(mes|mon|ma|my|de mes|de mon)\b/.test(text) && !findAmuletInMessage(services, message);
+  if (asksMyAmulets) {
+    const declared = req.playerAmulets?.trim();
+    const amuletLines = [];
+    if (declared) {
+      amuletLines.push(fr ? "**Tes amulettes (d\xE9clar\xE9es dans ton profil) :**" : "**Your amulets (declared in your profile):**");
+      amuletLines.push("");
+      for (const l of declared.split(/\r?\n/).map((x) => x.trim()).filter(Boolean).slice(0, 30)) {
+        amuletLines.push(`- ${l}`);
+      }
+      amuletLines.push("", fr ? "- Leurs bonus sont d\xE9j\xE0 compt\xE9s dans les totaux en jeu de la System Page ; le calcul ruche + stuff ne les mod\xE9lise pas." : "- Their bonuses are already included in the in-game System Page totals; the hive + gear calculation does not model them.");
+      amuletLines.push(fr ? "- Pour la fiche d'un type d'amulette (Moon, Ant, King Beetle, Shell, Stick Bug, Cog, Star\u2026), nomme-la dans ta question." : "- For an amulet type sheet (Moon, Ant, King Beetle, Shell, Stick Bug, Cog, Star\u2026), name it in your question.");
+      return done("knowledge", amuletLines.join("\n"));
+    }
+    if (req.playerSnapshot) {
+      const hasSystem = (req.playerSnapshot.systemStats ?? []).length > 0;
+      amuletLines.push(
+        fr ? "**Amulettes \u2014 non incluses dans le snapshot**" : "**Amulets \u2014 not included in the snapshot**"
+      );
+      amuletLines.push("", fr ? "Le script Lua lit la ruche, le stuff, le champ et la System Page, mais **pas tes amulettes** : elles ne sont pas expos\xE9es c\xF4t\xE9 client dans une forme exploitable, et je ne vais pas inventer lesquelles tu poss\xE8des." : "The Lua script reads the hive, gear, field and System Page, but **not your amulets**: they are not exposed client-side in a usable form, and I will not guess which ones you own.");
+      amuletLines.push("", fr ? "**Ce que tu peux faire :**" : "**What you can do:**");
+      amuletLines.push(fr ? "- Clique sur **Importer un snapshot** (barre du haut) \u2192 renseigne le champ **Amulettes** (nom exact + stats telles qu'affich\xE9es en jeu, ex. \xAB Moon Amulet : +6% Honey Per Pollen, +180 000 Capacity \xBB) \u2192 enregistre. Le chat les joindra automatiquement." : '- Click **Importer un snapshot** (top bar) \u2192 fill the **Amulets** field (exact name + stats as shown in game, e.g. "Moon Amulet: +6% Honey Per Pollen, +180,000 Capacity") \u2192 save. The chat attaches them automatically.');
+      if (hasSystem) {
+        amuletLines.push(fr ? "- En attendant : tes stats en jeu de la System Page **incluent d\xE9j\xE0** les bonus de tes amulettes (capacit\xE9, HPP, pollen\u2026) \u2014 ce sont les valeurs de r\xE9f\xE9rence." : "- Meanwhile: your in-game System Page stats **already include** your amulet bonuses (capacity, HPP, pollen\u2026) \u2014 those are the reference values.");
+      }
+      return done("knowledge", amuletLines.join("\n"));
+    }
+    return done(
+      "knowledge",
+      fr ? "Je n'ai pas la liste de tes amulettes. Donne-moi leur nom exact et leurs stats telles qu'affich\xE9es en jeu (ou importe ton snapshot et renseigne le champ **Amulettes** de ton profil)." : "I don't have your amulet list. Give me their exact names and stats as shown in game (or import your snapshot and fill the **Amulets** field of your profile)."
+    );
+  }
   const beeMatchesAll = findBeesInMessage(services, message);
   const wantsCalc = /\b(calcule|calculer|calcul|compute|calculate|stats? (?:de|of|for)?\s*(?:ma|my|la|the)?\s*(?:ruche|hive)|capacite (?:de|of) (?:ma|la|my|the) (?:ruche|hive)|hive stats|my hive)\b/.test(text) || beeMatchesAll.length >= 2 && /\b(ruche|hive|pollen|capacite|capacity|stats?|field boost|boost)\b/.test(text);
   if (wantsCalc) {
@@ -50278,6 +50324,8 @@ var chatSchema = external_exports.object({
   // Un bloc BSS PLAYER SNAPSHOT v1 (ruche 50 abeilles + stats brutes + objets + buffs) dépasse
   // facilement 4 000 caractères : on laisse la place au bloc collé et à la question.
   message: external_exports.string().min(1).max(6e4),
+  /** Amulettes déclarées par le joueur (saisie manuelle dans son profil). */
+  playerAmulets: external_exports.string().max(4e3).optional(),
   history: external_exports.array(external_exports.object({ role: external_exports.enum(["user", "assistant"]), content: external_exports.string() })).optional().default([]),
   context: external_exports.object({
     cells: external_exports.array(entrySchema).optional(),
@@ -50678,7 +50726,8 @@ function createApiRouter(services, config2 = getConfig()) {
             slots: body.context.slots,
             loadout: body.context.loadout,
             fieldId: body.context.fieldId
-          } : void 0
+          } : void 0,
+          playerAmulets: body.playerAmulets
         },
         config2
       );

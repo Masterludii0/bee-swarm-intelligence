@@ -1166,6 +1166,57 @@ function routeDeterministic(services: AppServices, req: ChatRequest, lang: Lang)
     return done("calculate", lines.join("\n"));
   }
 
+  // 7 ter. Amulettes du joueur (« et de mes amulettes ? »)
+  const asksMyAmulets =
+    /\bamulettes?\b/.test(text) &&
+    /\b(mes|mon|ma|my|de mes|de mon)\b/.test(text) &&
+    !findAmuletInMessage(services, message);
+  if (asksMyAmulets) {
+    const declared = req.playerAmulets?.trim();
+    const amuletLines: string[] = [];
+    if (declared) {
+      amuletLines.push(fr ? "**Tes amulettes (déclarées dans ton profil) :**" : "**Your amulets (declared in your profile):**");
+      amuletLines.push("");
+      for (const l of declared.split(/\r?\n/).map((x) => x.trim()).filter(Boolean).slice(0, 30)) {
+        amuletLines.push(`- ${l}`);
+      }
+      amuletLines.push("", fr
+        ? "- Leurs bonus sont déjà comptés dans les totaux en jeu de la System Page ; le calcul ruche + stuff ne les modélise pas."
+        : "- Their bonuses are already included in the in-game System Page totals; the hive + gear calculation does not model them.");
+      amuletLines.push(fr
+        ? "- Pour la fiche d'un type d'amulette (Moon, Ant, King Beetle, Shell, Stick Bug, Cog, Star…), nomme-la dans ta question."
+        : "- For an amulet type sheet (Moon, Ant, King Beetle, Shell, Stick Bug, Cog, Star…), name it in your question.");
+      return done("knowledge", amuletLines.join("\n"));
+    }
+    if (req.playerSnapshot) {
+      const hasSystem = (req.playerSnapshot.systemStats ?? []).length > 0;
+      amuletLines.push(
+        fr
+          ? "**Amulettes — non incluses dans le snapshot**"
+          : "**Amulets — not included in the snapshot**",
+      );
+      amuletLines.push("", fr
+        ? "Le script Lua lit la ruche, le stuff, le champ et la System Page, mais **pas tes amulettes** : elles ne sont pas exposées côté client dans une forme exploitable, et je ne vais pas inventer lesquelles tu possèdes."
+        : "The Lua script reads the hive, gear, field and System Page, but **not your amulets**: they are not exposed client-side in a usable form, and I will not guess which ones you own.");
+      amuletLines.push("", fr ? "**Ce que tu peux faire :**" : "**What you can do:**");
+      amuletLines.push(fr
+        ? "- Clique sur **Importer un snapshot** (barre du haut) → renseigne le champ **Amulettes** (nom exact + stats telles qu'affichées en jeu, ex. « Moon Amulet : +6% Honey Per Pollen, +180 000 Capacity ») → enregistre. Le chat les joindra automatiquement."
+        : "- Click **Importer un snapshot** (top bar) → fill the **Amulets** field (exact name + stats as shown in game, e.g. \"Moon Amulet: +6% Honey Per Pollen, +180,000 Capacity\") → save. The chat attaches them automatically.");
+      if (hasSystem) {
+        amuletLines.push(fr
+          ? "- En attendant : tes stats en jeu de la System Page **incluent déjà** les bonus de tes amulettes (capacité, HPP, pollen…) — ce sont les valeurs de référence."
+          : "- Meanwhile: your in-game System Page stats **already include** your amulet bonuses (capacity, HPP, pollen…) — those are the reference values.");
+      }
+      return done("knowledge", amuletLines.join("\n"));
+    }
+    return done(
+      "knowledge",
+      fr
+        ? "Je n'ai pas la liste de tes amulettes. Donne-moi leur nom exact et leurs stats telles qu'affichées en jeu (ou importe ton snapshot et renseigne le champ **Amulettes** de ton profil)."
+        : "I don't have your amulet list. Give me their exact names and stats as shown in game (or import your snapshot and fill the **Amulets** field of your profile).",
+    );
+  }
+
   // 8. Calcul de ruche
   const beeMatchesAll = findBeesInMessage(services, message);
   const wantsCalc =

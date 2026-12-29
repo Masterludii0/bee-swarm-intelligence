@@ -302,6 +302,34 @@ describe("BSS Player Snapshot — utilisation par l'agent", () => {
     expect(r.answer).toContain("Pepper Patch");
   });
 
+  it("gère les amulettes : non lues par le script, déclarées manuellement dans le profil", async () => {
+    const block = makeBlock(SAMPLE_LINES);
+    // Sans amulettes déclarées : l'agent explique que le snapshot ne les contient pas et demande de les saisir.
+    const r1 = await ask(`${block}\net de mes amulettes`);
+    expect(r1.intent).toBe("knowledge");
+    expect(r1.answer).toContain("non incluses dans le snapshot");
+    expect(r1.answer).toContain("Amulettes");
+    expect(r1.answer).not.toContain("Tes amulettes (déclarées");
+    // Avec amulettes déclarées : elles sont reprises telles quelles.
+    const r2 = await ask(`${block}\net de mes amulettes`, {
+      playerAmulets: "Moon Amulet : +6% Honey Per Pollen, +180 000 Capacity",
+    });
+    expect(r2.answer).toContain("Moon Amulet : +6% Honey Per Pollen, +180 000 Capacity");
+    expect(r2.answer).toContain("System Page");
+    // Prompt LLM : amulettes déclarées présentes, sinon règle explicite de ne pas les inventer.
+    const parsed = parsePlayerSnapshot(block, ctx.seeds);
+    const withAmulets = buildSystemPrompt(
+      ctx.services,
+      { message: "x", playerSnapshot: parsed, playerAmulets: "Moon Amulet : +6% HPP" },
+      "fr",
+    );
+    expect(withAmulets).toContain("Amulettes DÉCLARÉES");
+    expect(withAmulets).toContain("Moon Amulet : +6% HPP");
+    const withoutAmulets = buildSystemPrompt(ctx.services, { message: "x", playerSnapshot: parsed }, "fr");
+    expect(withoutAmulets).toContain("ne contient PAS les amulettes");
+    expect(withoutAmulets).toContain("N'invente jamais");
+  });
+
   it("le prompt système du mode LLM contient les données du snapshot", () => {
     const parsed = parsePlayerSnapshot(makeBlock(SAMPLE_LINES), ctx.seeds);
     const req: ChatRequest = {

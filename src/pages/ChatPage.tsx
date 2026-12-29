@@ -15,6 +15,7 @@ import {
   AlertTriangle,
   FileUp,
   Gauge,
+  Gem,
   Puzzle,
   Target,
   UserRound,
@@ -229,6 +230,7 @@ export function ChatPage() {
           message: wire,
           history: priorHistory,
           context,
+          playerAmulets: player?.amuletsText?.trim() || undefined,
         });
         setMessages((prev) => [
           ...prev,
@@ -378,7 +380,21 @@ export function ChatPage() {
                     >
                       <Puzzle size={14} /> Hive Combos actifs
                     </button>
+                    <button
+                      type="button"
+                      className="quick-action"
+                      onClick={openSnapshotModal}
+                      title="Renseigner tes amulettes (non lues par le script Lua)"
+                    >
+                      <Gem size={14} /> {player.amuletsText ? "Mes amulettes" : "Ajouter mes amulettes"}
+                    </button>
                   </div>
+                  {!player.amuletsText && (
+                    <p className="muted small chat-amulets-hint">
+                      <Gem size={12} /> Les amulettes ne sont pas lues par le script : ajoute-les ici (nom + stats) pour
+                      que l'IA en tienne compte.
+                    </p>
+                  )}
                 </div>
               ) : (
                 <div className="chat-profile-card chat-profile-empty">

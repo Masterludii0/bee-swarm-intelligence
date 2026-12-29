@@ -86,6 +86,8 @@ export interface PlayerProfile {
   summary: string;
   rawBlock: string;
   stats: SnapshotParseResponse["stats"];
+  /** Amulettes saisies manuellement par le joueur (nom exact + stats affichées en jeu). */
+  amuletsText: string;
 }
 
 interface PersistedState {
@@ -222,7 +224,8 @@ export interface HiveContextValue {
   deleteSnapshot: (id: string) => void;
   // Profil joueur (snapshot BSS Player Snapshot v1)
   player: PlayerProfile | null;
-  importSnapshot: (text: string) => Promise<SnapshotParseResponse | null>;
+  importSnapshot: (text: string, amuletsText?: string) => Promise<SnapshotParseResponse | null>;
+  updateAmulets: (amuletsText: string) => void;
   clearPlayer: () => void;
   snapshotModalOpen: boolean;
   openSnapshotModal: () => void;
@@ -529,7 +532,7 @@ export function HiveProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const importSnapshot = useCallback(
-    async (text: string): Promise<SnapshotParseResponse | null> => {
+    async (text: string, amuletsText = ""): Promise<SnapshotParseResponse | null> => {
       setSnapshotParsing(true);
       setSnapshotError(null);
       try {
@@ -571,6 +574,7 @@ export function HiveProvider({ children }: { children: ReactNode }) {
           summary: res.summary,
           rawBlock: res.rawBlock,
           stats: res.stats,
+          amuletsText: amuletsText.trim(),
         };
         setPlayer(profile);
         notify(
@@ -583,6 +587,14 @@ export function HiveProvider({ children }: { children: ReactNode }) {
       } finally {
         setSnapshotParsing(false);
       }
+    },
+    [notify],
+  );
+
+  const updateAmulets = useCallback(
+    (amuletsText: string) => {
+      setPlayer((prev) => (prev ? { ...prev, amuletsText: amuletsText.trim() } : prev));
+      notify(amuletsText.trim() ? "Amulettes enregistrées dans ton profil." : "Amulettes retirées de ton profil.");
     },
     [notify],
   );
@@ -640,6 +652,7 @@ export function HiveProvider({ children }: { children: ReactNode }) {
       deleteSnapshot,
       player,
       importSnapshot,
+      updateAmulets,
       clearPlayer,
       snapshotModalOpen,
       openSnapshotModal,
@@ -691,6 +704,7 @@ export function HiveProvider({ children }: { children: ReactNode }) {
       deleteSnapshot,
       player,
       importSnapshot,
+      updateAmulets,
       clearPlayer,
       snapshotModalOpen,
       openSnapshotModal,

@@ -103,7 +103,21 @@ export function buildSystemPrompt(services: AppServices, req: ChatRequest, langu
     if (snap.notes?.length) lines.push(`- Notes du script Lua : ${snap.notes.join(" · ")}.`);
     if (snap.attributes?.length) lines.push(`- Attributs bruts : ${snap.attributes.slice(0, 25).join(" · ")}.`);
     if (snap.warnings?.length) lines.push(`- Avertissements d'analyse du snapshot : ${snap.warnings.join(" ; ")}.`);
+    if (req.playerAmulets?.trim()) {
+      lines.push(
+        `- Amulettes DÉCLARÉES par le joueur (saisie manuelle, texte libre — à utiliser telles quelles, ne complète jamais avec des statistiques inventées) : ${req.playerAmulets.trim().slice(0, 2000)}`,
+      );
+    } else {
+      lines.push(
+        "- Amulettes : le snapshot ne contient PAS les amulettes du joueur (le script Lua ne les lit pas ; leurs bonus sont déjà comptés dans les totaux de la System Page). Si la question porte sur ses amulettes et qu'aucune n'est déclarée ici, dis-le clairement et demande-lui de les saisir (nom exact de l'amulette + stats telles qu'affichées en jeu, via « Importer un snapshot » → champ Amulettes). N'invente jamais de nom, de niveau, de statut Gifted ni de bonus d'amulette, et ne réclame pas d'informations qui n'existent pas pour les amulettes.",
+      );
+    }
     lines.push("- Règle : ces données viennent du joueur lui-même ; ne les remplace pas par des suppositions et ne prétends pas qu'il a une autre ruche. Si une donnée manque (ex. valeur exacte d'une mutation, champ actuel), dis-le.");
+  }
+  if (!snap && req.playerAmulets?.trim()) {
+    lines.push("", "AMULETTES DÉCLARÉES PAR LE JOUEUR (saisie manuelle, texte libre) :");
+    lines.push(`- ${req.playerAmulets.trim().slice(0, 2000)}`);
+    lines.push("- Utilise ces valeurs telles quelles ; ne complète pas avec des statistiques inventées.");
   }
   return lines.join("\n");
 }

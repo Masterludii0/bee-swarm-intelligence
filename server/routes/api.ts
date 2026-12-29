@@ -177,6 +177,8 @@ export const chatSchema = z.object({
   // Un bloc BSS PLAYER SNAPSHOT v1 (ruche 50 abeilles + stats brutes + objets + buffs) dépasse
   // facilement 4 000 caractères : on laisse la place au bloc collé et à la question.
   message: z.string().min(1).max(60000),
+  /** Amulettes déclarées par le joueur (saisie manuelle dans son profil). */
+  playerAmulets: z.string().max(4000).optional(),
   history: z
     .array(z.object({ role: z.enum(["user", "assistant"]), content: z.string() }))
     .optional()
@@ -648,6 +650,7 @@ export function createApiRouter(services: AppServices, config: AppConfig = getCo
                 fieldId: body.context.fieldId,
               }
             : undefined,
+          playerAmulets: body.playerAmulets,
         },
         config,
       );
