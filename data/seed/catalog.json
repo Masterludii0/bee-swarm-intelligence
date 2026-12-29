@@ -1,0 +1,697 @@
+{
+  "bees": [
+    {
+      "id": "basic",
+      "name": "Basic Bee",
+      "rarity": "Common",
+      "color": "Colorless",
+      "image": "/assets/img/bees/basic.png",
+      "reference": {
+        "attack": "1",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "x1.2 Pollen",
+        "abilities": "-",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "bomber",
+      "name": "Bomber Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "image": "/assets/img/bees/bomber.webp",
+      "reference": {
+        "attack": "2",
+        "speed": "15.4",
+        "energy": "20",
+        "gifted": "x1.1 Bomb Pollen",
+        "abilities": "Buzz Bomb",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "brave",
+      "name": "Brave Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "image": "/assets/img/bees/brave.png",
+      "reference": {
+        "attack": "5",
+        "speed": "16.8",
+        "energy": "30",
+        "gifted": "+1 Bee Attack",
+        "abilities": "-",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "bumble",
+      "name": "Bumble Bee",
+      "rarity": "Rare",
+      "color": "Blue",
+      "image": "/assets/img/bees/bumble.png",
+      "reference": {
+        "attack": "1",
+        "speed": "10.5",
+        "energy": "50",
+        "gifted": "x1.1 Capacity",
+        "abilities": "Blue Bomb",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "cool",
+      "name": "Cool Bee",
+      "rarity": "Rare",
+      "color": "Blue",
+      "image": "/assets/img/bees/cool.png",
+      "reference": {
+        "attack": "2",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "x1.1 Blue Pollen",
+        "abilities": "Blue Boost",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "hasty",
+      "name": "Hasty Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "image": "/assets/img/bees/hasty.png",
+      "reference": {
+        "attack": "1",
+        "speed": "19.6",
+        "energy": "20",
+        "gifted": "+15% Player Movespeed",
+        "abilities": "Haste",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "looker",
+      "name": "Looker Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "image": "/assets/img/bees/looker.png",
+      "reference": {
+        "attack": "1",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "+25% Critical Power",
+        "abilities": "Focus",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "rad",
+      "name": "Rad Bee",
+      "rarity": "Rare",
+      "color": "Red",
+      "image": "/assets/img/bees/rad.png",
+      "reference": {
+        "attack": "1",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "x1.1 Red Pollen",
+        "abilities": "Red Boost",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "rascal",
+      "name": "Rascal Bee",
+      "rarity": "Rare",
+      "color": "Red",
+      "image": "/assets/img/bees/rascal.webp",
+      "reference": {
+        "attack": "3",
+        "speed": "16.1",
+        "energy": "20",
+        "gifted": "x1.25 Red Bomb Pollen",
+        "abilities": "Red Bomb",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "stubborn",
+      "name": "Stubborn Bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "image": "/assets/img/bees/stubborn.png",
+      "reference": {
+        "attack": "2",
+        "speed": "11.9",
+        "energy": "20",
+        "gifted": "+15% Ability Token Lifespan",
+        "abilities": "Pollen Mark",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "bubble",
+      "name": "Bubble Bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "image": "/assets/img/bees/bubble.png",
+      "reference": {
+        "attack": "3",
+        "speed": "16.1",
+        "energy": "20",
+        "gifted": "x1.25 Bubble Pollen",
+        "abilities": "Blue Bomb",
+        "passives": "Gathering Bubbles"
+      }
+    },
+    {
+      "id": "bucko",
+      "name": "Bucko Bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "image": "/assets/img/bees/bucko.png",
+      "reference": {
+        "attack": "5",
+        "speed": "15.4",
+        "energy": "30",
+        "gifted": "+20% Blue Field Capacity",
+        "abilities": "Blue Boost",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "commander",
+      "name": "Commander Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/commander.png",
+      "reference": {
+        "attack": "4",
+        "speed": "14",
+        "energy": "30",
+        "gifted": "+3% Critical Chance",
+        "abilities": "Buzz Bomb Focus",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "demo",
+      "name": "Demo Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/demo.png",
+      "reference": {
+        "attack": "3",
+        "speed": "16.8",
+        "energy": "20",
+        "gifted": "x1.25 Buzz Bomb Pollen",
+        "abilities": "Buzz Bomb+",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "exhausted",
+      "name": "Exhausted Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/exhausted.png",
+      "reference": {
+        "attack": "1",
+        "speed": "10.5",
+        "energy": "Unlimited",
+        "gifted": "+20% White Field Capacity",
+        "abilities": "Buzz Bomb Token Link",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "fire",
+      "name": "Fire Bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "image": "/assets/img/bees/fire.webp",
+      "reference": {
+        "attack": "4",
+        "speed": "11.2",
+        "energy": "25",
+        "gifted": "x1.25 Flame Pollen",
+        "abilities": "Red Bomb+",
+        "passives": "Gathering Flames"
+      }
+    },
+    {
+      "id": "frosty",
+      "name": "Frosty Bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "image": "/assets/img/bees/frosty.webp",
+      "reference": {
+        "attack": "1",
+        "speed": "11.2",
+        "energy": "25",
+        "gifted": "x1.25 Blue Bomb Pollen",
+        "abilities": "Blue Bomb+ Blue Boost",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Honey Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/honey.png",
+      "reference": {
+        "attack": "1",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "x1.5 Honey From Tokens",
+        "abilities": "Honey Gift Honey Mark",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "rage",
+      "name": "Rage Bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "image": "/assets/img/bees/rage.png",
+      "reference": {
+        "attack": "4",
+        "speed": "15.4",
+        "energy": "20",
+        "gifted": "+10% Bee Attack",
+        "abilities": "Token Link Rage",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "riley",
+      "name": "Riley Bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "image": "/assets/img/bees/riley.png",
+      "reference": {
+        "attack": "5",
+        "speed": "15.4",
+        "energy": "25",
+        "gifted": "+20% Red Field Capacity",
+        "abilities": "Red Boost",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "shocked",
+      "name": "Shocked Bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/shocked.png",
+      "reference": {
+        "attack": "2",
+        "speed": "19.6",
+        "energy": "20",
+        "gifted": "x1.1 White Pollen",
+        "abilities": "Haste Token Link",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "baby",
+      "name": "Baby Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "image": "/assets/img/bees/baby.png",
+      "reference": {
+        "attack": "0",
+        "speed": "10.5",
+        "energy": "15",
+        "gifted": "+25% Loot Luck",
+        "abilities": "Baby Love",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "carpenter",
+      "name": "Carpenter Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "image": "/assets/img/bees/carpenter.png",
+      "reference": {
+        "attack": "4",
+        "speed": "11.2",
+        "energy": "25",
+        "gifted": "x1.25 Tool Pollen",
+        "abilities": "Pollen Mark Honey Mark+",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "demon",
+      "name": "Demon Bee",
+      "rarity": "Legendary",
+      "color": "Red",
+      "image": "/assets/img/bees/demon.webp",
+      "reference": {
+        "attack": "8",
+        "speed": "10.5",
+        "energy": "20",
+        "gifted": "+20% Instant Bomb Conversion",
+        "abilities": "Red Bomb Red Bomb+",
+        "passives": "Gathering Flames+"
+      }
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond Bee",
+      "rarity": "Legendary",
+      "color": "Blue",
+      "image": "/assets/img/bees/diamond.png",
+      "reference": {
+        "attack": "1",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "x1.2 Convert Rate",
+        "abilities": "Honey Gift+ Blue Boost",
+        "passives": "Shimmering Honey"
+      }
+    },
+    {
+      "id": "lion",
+      "name": "Lion Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "image": "/assets/img/bees/lion.png",
+      "reference": {
+        "attack": "9",
+        "speed": "19.6",
+        "energy": "60",
+        "gifted": "+5% Gifted Bee Pollen",
+        "abilities": "Buzz Bomb+",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "music",
+      "name": "Music Bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "image": "/assets/img/bees/music.png",
+      "reference": {
+        "attack": "1",
+        "speed": "16.1",
+        "energy": "20",
+        "gifted": "+25% Pollen From Bee Gathering",
+        "abilities": "Focus Token Link Melody",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja Bee",
+      "rarity": "Legendary",
+      "color": "Blue",
+      "image": "/assets/img/bees/ninja.png",
+      "reference": {
+        "attack": "4",
+        "speed": "21",
+        "energy": "20",
+        "gifted": "+5% Bee Movespeed",
+        "abilities": "Blue Bomb+ Haste",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "shy",
+      "name": "Shy Bee",
+      "rarity": "Legendary",
+      "color": "Red",
+      "image": "/assets/img/bees/shy.png",
+      "reference": {
+        "attack": "2",
+        "speed": "18.2",
+        "energy": "40",
+        "gifted": "+5% Bee Ability Pollen",
+        "abilities": "Red Bomb Red Boost",
+        "passives": "Nectar Lover"
+      }
+    },
+    {
+      "id": "buoyant",
+      "name": "Buoyant Bee",
+      "rarity": "Mythic",
+      "color": "Blue",
+      "image": "/assets/img/bees/buoyant.png",
+      "reference": {
+        "attack": "3",
+        "speed": "14",
+        "energy": "60",
+        "gifted": "x1.2 Capacity",
+        "abilities": "Blue Bomb Inflate Balloon Surprise Party (Gifted)",
+        "passives": "Balloon Enthusiast"
+      }
+    },
+    {
+      "id": "fuzzy",
+      "name": "Fuzzy Bee",
+      "rarity": "Mythic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/fuzzy.png",
+      "reference": {
+        "attack": "3",
+        "speed": "11.9",
+        "energy": "50",
+        "gifted": "x1.1 Bomb Power",
+        "abilities": "Buzz Bomb+ Fuzz Bombs Pollen Haze (Gifted)",
+        "passives": "Fuzzy Coat"
+      }
+    },
+    {
+      "id": "precise",
+      "name": "Precise Bee",
+      "rarity": "Mythic",
+      "color": "Red",
+      "image": "/assets/img/bees/precise.png",
+      "reference": {
+        "attack": "8",
+        "speed": "11.2",
+        "energy": "40",
+        "gifted": "+3% Super-Crit Chance",
+        "abilities": "Target Practice",
+        "passives": "Sniper"
+      }
+    },
+    {
+      "id": "spicy",
+      "name": "Spicy Bee",
+      "rarity": "Mythic",
+      "color": "Red",
+      "image": "/assets/img/bees/spicy.png",
+      "reference": {
+        "attack": "5",
+        "speed": "14",
+        "energy": "20",
+        "gifted": "+25% Flame Duration",
+        "abilities": "Rage Inferno Flame Fuel (Gifted)",
+        "passives": "Steam Engine"
+      }
+    },
+    {
+      "id": "tadpole",
+      "name": "Tadpole Bee",
+      "rarity": "Mythic",
+      "color": "Blue",
+      "image": "/assets/img/bees/tadpole.png",
+      "reference": {
+        "attack": "1",
+        "speed": "11.2",
+        "energy": "10",
+        "gifted": "+25% Bubble Duration",
+        "abilities": "Blue Boost Baby Love (Gifted) Summon Frog",
+        "passives": "Gathering Bubbles+"
+      }
+    },
+    {
+      "id": "vector",
+      "name": "Vector Bee",
+      "rarity": "Mythic",
+      "color": "Colorless",
+      "image": "/assets/img/bees/vector.png",
+      "reference": {
+        "attack": "5",
+        "speed": "16.24",
+        "energy": "45.6",
+        "gifted": "+15% Mark Duration",
+        "abilities": "Pollen Mark+ Triangulate Mark Surge (Gifted)",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "bear",
+      "name": "Bear Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/bear.png",
+      "reference": {
+        "attack": "5",
+        "speed": "14",
+        "energy": "35",
+        "gifted": "+10% Pollen",
+        "abilities": "Bear Morph",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt Bee",
+      "rarity": "Event",
+      "color": "Blue",
+      "image": "/assets/img/bees/cobalt.webp",
+      "reference": {
+        "attack": "6",
+        "speed": "18.2",
+        "energy": "35",
+        "gifted": "+15% Instant Blue Conversion",
+        "abilities": "Blue Pulse Blue Bomb Sync",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson Bee",
+      "rarity": "Event",
+      "color": "Red",
+      "image": "/assets/img/bees/crimson.png",
+      "reference": {
+        "attack": "6",
+        "speed": "18.2",
+        "energy": "35",
+        "gifted": "+15% Instant Red Conversion",
+        "abilities": "Red Pulse Red Bomb Sync",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "digital",
+      "name": "Digital Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/digital.png",
+      "reference": {
+        "attack": "1",
+        "speed": "11.9",
+        "energy": "20",
+        "gifted": "+1% Ability Duplication Chance",
+        "abilities": "Glitch Mind Hack Map Corruption (Gifted)",
+        "passives": "Drive Expansion"
+      }
+    },
+    {
+      "id": "festive",
+      "name": "Festive Bee",
+      "rarity": "Event",
+      "color": "Red",
+      "image": "/assets/img/bees/festive.png",
+      "reference": {
+        "attack": "1",
+        "speed": "16.1",
+        "energy": "20",
+        "gifted": "x1.25 Convert Rate at Hive",
+        "abilities": "Honey Mark Red Bomb+ Festive Gift Festive Mark (Festive Wreath)",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "gummy",
+      "name": "Gummy Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/gummy.png",
+      "reference": {
+        "attack": "3",
+        "speed": "14",
+        "energy": "50",
+        "gifted": "+5% Honey Per Pollen",
+        "abilities": "Glob Gumdrop Barrage",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "photon",
+      "name": "Photon Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/photon.png",
+      "reference": {
+        "attack": "3",
+        "speed": "21",
+        "energy": "Unlimited",
+        "gifted": "+5% Instant Conversion",
+        "abilities": "Haste Beamstorm",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "puppy",
+      "name": "Puppy Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/puppy.png",
+      "reference": {
+        "attack": "2",
+        "speed": "16.1",
+        "energy": "40",
+        "gifted": "+20% Bond From Treats",
+        "abilities": "Puppy Love Fetch / Reindeer Fetch (Reindeer Antlers) Focus (Reindeer Antlers)",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "tabby",
+      "name": "Tabby Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/tabby.png",
+      "reference": {
+        "attack": "4",
+        "speed": "16.1",
+        "energy": "28",
+        "gifted": "+50% Critical Power",
+        "abilities": "Scratch Tabby Love",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "vicious",
+      "name": "Vicious Bee",
+      "rarity": "Event",
+      "color": "Blue",
+      "image": "/assets/img/bees/vicious.png",
+      "reference": {
+        "attack": "8",
+        "speed": "17.5",
+        "energy": "50",
+        "gifted": "-15% Monster Respawn Time",
+        "abilities": "Blue Bomb+ Impale",
+        "passives": "-"
+      }
+    },
+    {
+      "id": "windy",
+      "name": "Windy Bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "image": "/assets/img/bees/windy.png",
+      "reference": {
+        "attack": "3",
+        "speed": "19.6",
+        "energy": "20",
+        "gifted": "+15% Instant White Conversion, x2 Boosts From Clouds",
+        "abilities": "White Boost Rain Cloud Tornado",
+        "passives": "-"
+      }
+    }
+  ],
+  "meta": {
+    "source": "bssmeta hive-catalog"
+  }
+}

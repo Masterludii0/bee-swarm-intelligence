@@ -1,0 +1,16 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App.tsx";
+import { HiveProvider } from "./state/HiveContext.tsx";
+import "./styles.css";
+
+const rootEl = document.getElementById("root");
+if (!rootEl) throw new Error("Élément #root introuvable.");
+
+createRoot(rootEl).render(
+  <StrictMode>
+    <HiveProvider>
+      <App />
+    </HiveProvider>
+  </StrictMode>,
+);

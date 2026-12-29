@@ -1,0 +1,1041 @@
+{
+  "items": [
+    {
+      "name": "Parachute",
+      "href": "/database/items/parachute",
+      "category": "Gliders",
+      "icon": "/assets/img/items/parachute.webp",
+      "text": "Lets you float down from high places and reach spots you couldn't get to on foot. Press jump while you're falling to open it.",
+      "where": "Pro Shop",
+      "verified": true
+    },
+    {
+      "name": "Glider",
+      "href": "/database/items/glider",
+      "category": "Gliders",
+      "icon": "/assets/img/items/glider.webp",
+      "text": "A faster upgrade to the Parachute that lets you sail through the air. Press jump in mid-air to open it.",
+      "where": "Mountain Top Shop",
+      "verified": true
+    },
+    {
+      "name": "Paper Planter",
+      "href": "/database/items/paper-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/paper-planter.png",
+      "text": "A cheap starter planter that's ready after about 1 hour of playtime. A harvest gives roughly 50,000 pollen, a few random items and some nectar.",
+      "where": "Pro Shop",
+      "verified": true
+    },
+    {
+      "name": "Ticket Planter",
+      "href": "/database/items/ticket-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/ticket-planter.png",
+      "text": "Takes about 2 hours of playtime to grow. Harvesting it gives you Tickets and makes a Puffshroom appear.",
+      "where": "The Samovar, Bee Bear's Catalog (100 Snowflakes) and some quest rewards.",
+      "verified": true
+    },
+    {
+      "name": "Festive Planter",
+      "href": "/database/items/festive-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/festive-planter.png",
+      "text": "Grows in roughly 4 hours of playtime. Harvests give a lot of rewards plus three times the usual nectar.",
+      "where": "Beesmas 2021 NPC quests and Bee Bear's Catalog.",
+      "verified": true
+    },
+    {
+      "name": "Sticker Planter",
+      "href": "/database/items/sticker-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/sticker-planter.png",
+      "text": "Needs about 3 hours of playtime. Every harvest includes Stickers and spawns a Puffshroom of Rare quality or better.",
+      "where": "Sticker-Seeker Quest Machine, Robux Shop, Sticker Sprout",
+      "verified": true
+    },
+    {
+      "name": "Plastic Planter",
+      "href": "/database/items/plastic-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/plastic-planter.png",
+      "text": "A reusable planter that's ready in about 2 hours and holds around 250,000 pollen. Harvests also give random items and nectar.",
+      "where": "Dapper Bear's Shop",
+      "verified": true
+    },
+    {
+      "name": "Candy Planter",
+      "href": "/database/items/candy-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/candy-planter.png",
+      "text": "On its own it needs about 4 hours and holds roughly 1 million pollen, with extra Gumdrops and Jelly Beans in each harvest. It grows 25% faster in Strawberry Field, Pineapple Patch and Coconut Field, adds 10% white pollen to harvests and gives 20% more Motivating nectar.",
+      "where": "Dapper Bear's Shop",
+      "verified": true
+    },
+    {
+      "name": "Tacky Planter",
+      "href": "/database/items/tacky-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/tacky-planter.png",
+      "text": "About 8 hours on its own, holding around 15 million pollen, with extra Field Dice and Sunflower Seeds. In the starting zone it grows 25% faster and its harvests give 100% more pollen. It also gives 25% more Satisfying and Comforting nectar.",
+      "where": "Dapper Bear's Shop",
+      "verified": true
+    },
+    {
+      "name": "Pesticide Planter",
+      "href": "/database/items/pesticide-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/pesticide-planter.png",
+      "text": "Around 10 hours of playtime on its own, holding about 200 million pollen, with extra Bitterberries and Neonberries. In the 5-bee zone it grows 30% faster and gives 50% more pollen when harvested. Mutated bees are 25% more likely to sip from it, and it gives 30% more Satisfying and Motivating nectar.",
+      "where": "Dapper Bear's Shop",
+      "verified": true
+    },
+    {
+      "name": "Blue Clay Planter",
+      "href": "/database/items/blue-clay-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/blue-clay-planter.png",
+      "text": "Takes around 6 hours on its own and holds about 3 million pollen. Harvests add Blue Extract, Micro-Converters and Honeysuckle. It grows up to 25% faster in fields with blue flowers, gives 25% more blue pollen, is 25% more likely to be sipped by blue bees and gives 20% more Refreshing and Comforting nectar.",
+      "where": "Blue HQ",
+      "verified": true
+    },
+    {
+      "name": "Red Clay Planter",
+      "href": "/database/items/red-clay-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/red-clay-planter.png",
+      "text": "Takes around 6 hours on its own and holds about 3 million pollen, with Red Extract and wax in its harvests. It grows up to 25% faster in fields with red flowers, gives 50% extra red pollen, is 25% more likely to be sipped by red bees and gives 20% more Invigorating and Satisfying nectar.",
+      "where": "Red HQ",
+      "verified": true
+    },
+    {
+      "name": "Heat-Treated Planter",
+      "href": "/database/items/heat-treated-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/heat-treated-planter.png",
+      "text": "Needs roughly 12 hours on its own and holds around 10 billion pollen. Its harvests include Red Extracts and Enzymes.",
+      "where": "Red HQ",
+      "verified": true
+    },
+    {
+      "name": "Hydroponic Planter",
+      "href": "/database/items/hydroponic-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/hydroponic-planter.png",
+      "text": "Needs roughly 12 hours on its own and holds around 10 billion pollen. Its harvests include Blue Extract and Oil.",
+      "where": "Blue HQ",
+      "verified": true
+    },
+    {
+      "name": "Petal Planter",
+      "href": "/database/items/petal-planter",
+      "category": "Planters",
+      "icon": "/assets/img/items/petal-planter.png",
+      "text": "Around 14 hours on its own, holding about 100 billion pollen, with extra Jelly Beans, Field Dice and Glitter. It grows up to 50% faster in white-flower fields, colorless bees are 33% more likely to sip from it, harvests give 50% more white pollen, and it adds 50% to Comforting and Satisfying nectar.",
+      "where": "Petal Shop",
+      "verified": true
+    },
+    {
+      "name": "The Planter Of Plenty",
+      "href": "/database/items/the-planter-of-plenty",
+      "category": "Planters",
+      "icon": "/assets/img/items/the-planter-of-plenty.png",
+      "text": "The biggest planter in the game: about 16 hours on its own and roughly 1 trillion pollen, with lots of extra items such as Neonberries, waxes and Turpentine. Plant it in Pepper Patch, Stump, Coconut or Mountain Top Field and it's both 50% quicker and 50% more productive. Gifted bees sip from it 50% more often, and every nectar type gets a 50% boost.",
+      "where": "Dapper Bear's Shop",
+      "verified": true
+    },
+    {
+      "name": "Basic Sprinkler",
+      "href": "/database/items/basic-sprinkler",
+      "category": "Sprinklers",
+      "icon": "/assets/img/items/basic-sprinkler.webp",
+      "text": "Place it in a field and the flowers around it grow back faster. One sprinkler; radius 7, power 7; sprays every 5 seconds and takes 6 seconds to set up.",
+      "where": "Badge Bearer's Guild",
+      "verified": true
+    },
+    {
+      "name": "Silver Soakers",
+      "href": "/database/items/silver-soakers",
+      "category": "Sprinklers",
+      "icon": "/assets/img/items/silver-soakers.webp",
+      "text": "A pair of sprinklers that spray more often than the basic one. Radius 7, power 7; every 4.5 seconds, with a 5-second setup.",
+      "where": "Badge Bearer's Guild",
+      "verified": true
+    },
+    {
+      "name": "Golden Gushers",
+      "href": "/database/items/golden-gushers",
+      "category": "Sprinklers",
+      "icon": "/assets/img/items/golden-gushers.webp",
+      "text": "Three sprinklers with a wider reach. Radius 8, power 8; every 4.5 seconds, with a 5-second setup.",
+      "where": "Badge Bearer's Guild",
+      "verified": true
+    },
+    {
+      "name": "Diamond Drenchers",
+      "href": "/database/items/diamond-drenchers",
+      "category": "Sprinklers",
+      "icon": "/assets/img/items/diamond-drenchers.webp",
+      "text": "Four upgraded sprinklers made of diamond. Radius 8, power 9; every 4 seconds, with a 4-second setup.",
+      "where": "Badge Bearer's Guild",
+      "verified": true
+    },
+    {
+      "name": "The Supreme Saturator",
+      "href": "/database/items/the-supreme-saturator",
+      "category": "Sprinklers",
+      "icon": "/assets/img/items/the-supreme-saturator.webp",
+      "text": "The top sprinkler: one very large one. Radius 16, power 10; it sprays every second and takes 3 seconds to set up.",
+      "where": "Badge Bearer's Guild",
+      "verified": true
+    },
+    {
+      "name": "Hive Slot",
+      "href": "/database/items/hive-slot",
+      "category": "Hive and field upgrades",
+      "icon": "/assets/img/items/hive-slot.webp",
+      "text": "Adds one more slot to your hive so you can hatch another bee.",
+      "where": "Mountain Top Shop. The first one costs 3,000,000 honey and each one costs more, up to 2,169,203,229,760 honey for the last slot.",
+      "verified": true
+    },
+    {
+      "name": "Ornaments",
+      "href": "/database/items/ornaments",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/ornaments.webp",
+      "text": "Not yet verified.",
+      "where": "Beesmas 2019: rewards from certain quests by every quest giver except Honey Bee. Beesmas 2020: given out when you delivered a present to every quest giver except Honey Bee.",
+      "verified": false
+    },
+    {
+      "name": "Snowflake",
+      "href": "/database/items/snowflake",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/snowflake.png",
+      "text": "A Beesmas item. Using one gives everyone in your server a cooling breeze buff. Leftover Snowflakes disappear when Beesmas ends.",
+      "where": null,
+      "verified": true
+    },
+    {
+      "name": "Ticket",
+      "href": "/database/items/ticket",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/ticket.png",
+      "text": "The game's main currency for special purchases and for using certain machines.",
+      "where": "Ticket Shop, Robux Shop, Memory Match, Meteors, Mobs, Honeystorm, Sprouts",
+      "verified": true
+    },
+    {
+      "name": "Cog",
+      "href": "/database/items/cog",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/cog.png",
+      "text": "A temporary currency for buying upgrades during the Robo Bear Challenge. Any you have left over are taken away when the challenge ends.",
+      "where": null,
+      "verified": true
+    },
+    {
+      "name": "Sprinkler Builder",
+      "href": "/database/items/sprinkler-builder",
+      "category": "Sprinklers",
+      "icon": "/assets/img/items/sprinkler-builder.png",
+      "text": "The tool for setting down your sprinklers. Stand in a field and use it to place one.",
+      "where": "It comes with your first sprinkler from the Badge Bearer's Guild.",
+      "verified": true
+    },
+    {
+      "name": "Gumdrops",
+      "href": "/database/items/gumdrops",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/gumdrops.png",
+      "text": "Toss them in a field to coat its flowers in goo. Goo means bonus honey.",
+      "where": "Gumdrop Shop, Blender, Memory Match, Meteors, Mobs",
+      "verified": true
+    },
+    {
+      "name": "Coconut",
+      "href": "/database/items/coconut",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/coconut.png",
+      "text": "Throw it and a big coconut drops into your field. Catch it and the pollen in your bag turns into honey tokens.",
+      "where": "Coconut Crab, Coconut Field, Coconut Dispenser, Memory Match, Cub Buddy, Sprouts, certain codes",
+      "verified": true
+    },
+    {
+      "name": "Stinger",
+      "href": "/database/items/stinger",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/stinger.png",
+      "text": "Gives your bees 1.5x attack for 30 seconds.",
+      "where": "Rogue Vicious Bee, Memory Match, Stinger Shop",
+      "verified": true
+    },
+    {
+      "name": "Micro-Converter",
+      "href": "/database/items/micro-converter",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/micro-converter.png",
+      "text": "Turns everything in your bag into honey on the spot.",
+      "where": "Quests, Mobs, Memory Match, certain codes, Mondo Chick",
+      "verified": true
+    },
+    {
+      "name": "Honeysuckle",
+      "href": "/database/items/honeysuckle",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/honeysuckle.png",
+      "text": "When your bag fills up, your bees automatically convert part of your pollen into honey on the spot. Works once every 30 seconds.",
+      "where": "Samovar, Ladybugs, Planters, Winter Memory Match",
+      "verified": true
+    },
+    {
+      "name": "Whirligig",
+      "href": "/database/items/whirligig",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/whirligig.png",
+      "text": "Zips you and your bees straight back to your hive and gives your convert rate a short boost.",
+      "where": "Planters, Rhino Beetle",
+      "verified": true
+    },
+    {
+      "name": "Jelly Beans",
+      "href": "/database/items/jelly-beans",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/jelly-beans.png",
+      "text": "Spreads beans over nearby flowers that give buffs when picked up. They're best used with other players around.",
+      "where": "Bears' Quests, Ant Challenge, Memory Match, Cub Buddy gifts, Planters",
+      "verified": true
+    },
+    {
+      "name": "Red Extract",
+      "href": "/database/items/red-extract",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/red-extract.png",
+      "text": "Raises your red pollen by 1.25x for 10 minutes.",
+      "where": "Blender, Memory Match, Gifted Riley Bee's quests, Ladybug (rare), Planters",
+      "verified": true
+    },
+    {
+      "name": "Blue Extract",
+      "href": "/database/items/blue-extract",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/blue-extract.png",
+      "text": "Raises your blue pollen by 1.25x for 10 minutes.",
+      "where": "Blender, Memory Match, Gifted Bucko Bee's quests, Rhino Beetle (rare), Planters",
+      "verified": true
+    },
+    {
+      "name": "Glitter",
+      "href": "/database/items/glitter",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/glitter.png",
+      "text": "Doubles the pollen in the field you're standing in (+100%) for 15 minutes.",
+      "where": "Blender, Memory Match, Spirit Bear's Quests, Meteors, Mobs, Fireflies, Planters",
+      "verified": true
+    },
+    {
+      "name": "Glue",
+      "href": "/database/items/glue",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/glue.png",
+      "text": "Raises the pollen your bees and your tool collect by 1.25x for 10 minutes.",
+      "where": "Blender, Glue Dispenser, Memory Match, Mobs, Gummy Sprout, Planters",
+      "verified": true
+    },
+    {
+      "name": "Oil",
+      "href": "/database/items/oil",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/oil.png",
+      "text": "Makes you and your bees move 1.2x faster for 10 minutes.",
+      "where": "Blender, Memory Match, Mobs, Sprouts",
+      "verified": true
+    },
+    {
+      "name": "Enzymes",
+      "href": "/database/items/enzymes",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/enzymes.png",
+      "text": "Adds 10% instant conversion and raises your convert rate by 1.25x for 10 minutes.",
+      "where": "Blender, Memory Match, Mobs, Sprouts",
+      "verified": true
+    },
+    {
+      "name": "Tropical Drink",
+      "href": "/database/items/tropical-drink",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/tropical-drink.png",
+      "text": "Gives +10% instant conversion, +5% crit chance and 1.25x white pollen, all for 10 minutes.",
+      "where": "Coconut Crab, Coconut Field, Memory Match, Blender, Sprout (in Coconut Field)",
+      "verified": true
+    },
+    {
+      "name": "Purple Potion",
+      "href": "/database/items/purple-potion",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/purple-potion.png",
+      "text": "For 15 minutes: 1.25x capacity, 1.25x convert rate at your hive, 1.5x red and blue pollen, and 1.3x pollen from bees and tools. It's a stronger version of the Extracts and Glue combined.",
+      "where": "Blender, Black Bear's \"Mountain Mix\" quest, Tunnel Bear, King Beetle, Mythic Meteors",
+      "verified": true
+    },
+    {
+      "name": "Super Smoothie",
+      "href": "/database/items/super-smoothie",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/super-smoothie.png",
+      "text": "Combines the effects of many boosts for 20 minutes: 1.5x capacity, 1.6x red, blue and white pollen, 1.4x pollen from bees and tools, 1.5x convert rate (in the field and at your hive), +20% instant conversion, +6% critical and +1% super-crit chance, and 1.25x movement speed for you and your bees.",
+      "where": "Blender, Tunnel Bear, Meteors, Diamond Aphid",
+      "verified": true
+    },
+    {
+      "name": "Marshmallow Bee",
+      "href": "/database/items/marshmallow-bee",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/marshmallow-bee.png",
+      "text": "Lasts 30 minutes: +250% convert rate, plus +50% to both capacity and white pollen.",
+      "where": "Egg Hunt 2019 quests (no longer available), Mondo Chick, and codes.",
+      "verified": true
+    },
+    {
+      "name": "Magic Bean",
+      "href": "/database/items/magic-bean",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/magic-bean.png",
+      "text": "Use it in a field to grow a random sprout there.",
+      "where": "Magic Bean Shop, Robux Shop, Memory Match",
+      "verified": true
+    },
+    {
+      "name": "Festive Bean",
+      "href": "/database/items/festive-bean",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/festive-bean.png",
+      "text": "Use it in a field to grow a Festive Sprout there.",
+      "where": "Rare drops from Festive Gifts, some Ornament Presents, and Beesmas gift boxes and packs.",
+      "verified": true
+    },
+    {
+      "name": "Cloud Vial",
+      "href": "/database/items/cloud-vial",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/cloud-vial.png",
+      "text": "Brings a cloud over the field you're in for 3 minutes.",
+      "where": "The 35-bee zone, Wild Windy Bee, Memory Match and codes.",
+      "verified": true
+    },
+    {
+      "name": "Night Bell",
+      "href": "/database/items/night-bell",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/night-bell.png",
+      "text": "Turns the server to night right away. Every time, a Moon Sprout grows and a Rogue Vicious Bee shows up.",
+      "where": "Robux Shop, mobs, Memory Match and a Wind Shrine badge reward.",
+      "verified": true
+    },
+    {
+      "name": "Box-O-Frogs",
+      "href": "/database/items/box-o-frogs",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/box-o-frogs.webp",
+      "text": "Releases 3 frogs into your field for 3 minutes.",
+      "where": "Quest rewards.",
+      "verified": true
+    },
+    {
+      "name": "Translator",
+      "href": "/database/items/translator",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/translator.png",
+      "text": "A gadget for reading languages you can't understand. It's used in Science Bear's translator quests.",
+      "where": "Science Bear's translator quests.",
+      "verified": true
+    },
+    {
+      "name": "Present",
+      "href": "/database/items/present",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/present.webp",
+      "text": "A Beesmas gift. Give it to an NPC to get a reward in return.",
+      "where": "Bee Bear's quests and other Beesmas activities, while the event is running.",
+      "verified": true
+    },
+    {
+      "name": "Spirit Petal",
+      "href": "/database/items/spirit-petal",
+      "category": "Currencies and quest items",
+      "icon": "/assets/img/items/spirit-petal.png",
+      "text": "A fragile petal used in rituals. Spirit Bear's quests are where you get it.",
+      "where": "Spirit Bear's quests.",
+      "verified": true
+    },
+    {
+      "name": "Bloom Shaker",
+      "href": "/database/items/bloom-shaker",
+      "category": "Boosts and consumables",
+      "icon": "/assets/img/items/bloom-shaker.webp",
+      "text": "Makes three Blooms grow in the field you're in. Catch the petals they drop for honey and buffs. You can use one every 3 minutes. See the Fields guide for how Blooms work.",
+      "where": "Bucko Bee's and Riley Bee's Petals quests, Dapper Bear's 16th quest, and a token on Dapper Bear's Shop.",
+      "verified": true
+    },
+    {
+      "name": "Field Dice",
+      "href": "/database/items/field-dice",
+      "category": "Dice",
+      "icon": "/assets/img/items/field-dice.png",
+      "text": "Picks a random field and gives it +100% pollen for 15 minutes.",
+      "where": "Black Bear's quests, mobs, certain codes, Memory Match, Brown Bear's quests, Meteors, Mondo Chick, Blender",
+      "verified": true
+    },
+    {
+      "name": "Smooth Dice",
+      "href": "/database/items/smooth-dice",
+      "category": "Dice",
+      "icon": "/assets/img/items/smooth-dice.png",
+      "text": "Picks 2 random fields and gives each +200% pollen for 15 minutes.",
+      "where": "Mantis, King Beetle, Blender",
+      "verified": true
+    },
+    {
+      "name": "Loaded Dice",
+      "href": "/database/items/loaded-dice",
+      "category": "Dice",
+      "icon": "/assets/img/items/loaded-dice.png",
+      "text": "Picks 3 random fields and gives each +300% pollen for 15 minutes. The field you're standing in is slightly more likely to be picked.",
+      "where": "Werewolf, Tunnel Bear, Blender, Puffshrooms",
+      "verified": true
+    },
+    {
+      "name": "Ant Pass",
+      "href": "/database/items/ant-pass",
+      "category": "Challenge passes",
+      "icon": "/assets/img/items/ant-pass.png",
+      "text": "Lets you play the Ant Challenge once.",
+      "where": "The Ant Pass Dispensers and Panda Bear's ant quests.",
+      "verified": true
+    },
+    {
+      "name": "Robo Pass",
+      "href": "/database/items/robo-pass",
+      "category": "Challenge passes",
+      "icon": "/assets/img/items/robo-pass.png",
+      "text": "Starts a Robo Bear Challenge run.",
+      "where": "Robo Pass Dispenser, Free Robo Pass Dispenser, Mobs, Ant Challenge, Puffshrooms",
+      "verified": true
+    },
+    {
+      "name": "Treat",
+      "href": "/database/items/treat",
+      "category": "Treats",
+      "icon": "/assets/img/items/treat.png",
+      "text": "Adds 10 bond to one bee.",
+      "where": "Treat Shop, dispensers, Robux Shop packs, mobs, Memory Match and meteors.",
+      "verified": true
+    },
+    {
+      "name": "Atomic Treat",
+      "href": "/database/items/atomic-treat",
+      "category": "Treats",
+      "icon": "/assets/img/items/atomic-treat.png",
+      "text": "Adds 1,000 bond to a bee and always gives it a random mutation, which adds bonus stats.",
+      "where": "Meteor showers, the Robo Bear Challenge and Debug Sprouts.",
+      "verified": true
+    },
+    {
+      "name": "Star Treat",
+      "href": "/database/items/star-treat",
+      "category": "Treats",
+      "icon": "/assets/img/items/star-treat.png",
+      "text": "Adds 1,000 bond to a bee and makes it Gifted.",
+      "where": "The Ticket Tent, certain quests, Memory Match, and extremely rare mob drops.",
+      "verified": true
+    },
+    {
+      "name": "Sunflower Seed",
+      "href": "/database/items/sunflower-seed",
+      "category": "Treats",
+      "icon": "/assets/img/items/sunflower-seed.png",
+      "text": "Adds 25 bond to one bee.",
+      "where": "Mobs, Memory Match, sprouts and some codes.",
+      "verified": true
+    },
+    {
+      "name": "Strawberry",
+      "href": "/database/items/strawberry",
+      "category": "Treats",
+      "icon": "/assets/img/items/strawberry.png",
+      "text": "Adds 25 bond to one bee.",
+      "where": "Mobs, the Strawberry Dispenser, Memory Match, sprouts and some codes.",
+      "verified": true
+    },
+    {
+      "name": "Pineapple",
+      "href": "/database/items/pineapple",
+      "category": "Treats",
+      "icon": "/assets/img/items/pineapple.png",
+      "text": "Adds 25 bond to one bee.",
+      "where": "Mobs, the Treat Dispenser, Memory Match, sprouts and some codes.",
+      "verified": true
+    },
+    {
+      "name": "Blueberry",
+      "href": "/database/items/blueberry",
+      "category": "Treats",
+      "icon": "/assets/img/items/blueberry.png",
+      "text": "Adds 25 bond to one bee.",
+      "where": "Mobs, the Blueberry Dispenser, Memory Match, sprouts and some codes.",
+      "verified": true
+    },
+    {
+      "name": "Bitterberry",
+      "href": "/database/items/bitterberry",
+      "category": "Treats",
+      "icon": "/assets/img/items/bitterberry.png",
+      "text": "Adds 100 bond to a bee, with a small chance of giving it a mutation.",
+      "where": "Mobs, quests, codes, meteors and Debug Sprouts.",
+      "verified": true
+    },
+    {
+      "name": "Neonberry",
+      "href": "/database/items/neonberry",
+      "category": "Treats",
+      "icon": "/assets/img/items/neonberry.png",
+      "text": "Adds 500 bond to a bee and makes it radioactive for a short time.",
+      "where": "Mobs, quests, codes, meteors and Pesticide Planters.",
+      "verified": true
+    },
+    {
+      "name": "Moon Charm",
+      "href": "/database/items/moon-charm",
+      "category": "Treats",
+      "icon": "/assets/img/items/moon-charm.png",
+      "text": "Adds 250 bond to one bee.",
+      "where": "The Blender, mobs, Memory Match, Moon Sprouts, meteors and Fireflies.",
+      "verified": true
+    },
+    {
+      "name": "Aged Gingerbread Bear",
+      "href": "/database/items/aged-gingerbread-bear",
+      "category": "Treats",
+      "icon": "/assets/img/items/gingerbread-bear.png",
+      "text": "A Gingerbread Bear that has been kept for a whole year. Feeding it to a bee adds 500 bond, with a 1.1% chance to make that bee Gifted.",
+      "where": null,
+      "verified": true
+    },
+    {
+      "name": "Gingerbread Bear",
+      "href": "/database/items/gingerbread-bear",
+      "category": "Treats",
+      "icon": "/assets/img/items/gingerbread-bear.png",
+      "text": "A bear-shaped Beesmas cookie. Feeding it to a bee adds 250 bond, with a 1% chance to make that bee Gifted.",
+      "where": null,
+      "verified": true
+    },
+    {
+      "name": "White Drive",
+      "href": "/database/items/white-drive",
+      "category": "Robo Bear drives",
+      "icon": "/assets/img/items/white-drive.png",
+      "text": "For one round of the Robo Bear Challenge: 1.25x white pollen, 1.25x white field capacity and +1 attack for colorless bees.",
+      "where": "Robo Bear's Shop, Robo Bear Challenge",
+      "verified": true
+    },
+    {
+      "name": "Red Drive",
+      "href": "/database/items/red-drive",
+      "category": "Robo Bear drives",
+      "icon": "/assets/img/items/red-drive.png",
+      "text": "For one round of the Robo Bear Challenge: 1.25x red pollen, 1.25x red field capacity and +1 attack for red bees.",
+      "where": "Robo Bear's Shop, Robo Bear Challenge",
+      "verified": true
+    },
+    {
+      "name": "Blue Drive",
+      "href": "/database/items/blue-drive",
+      "category": "Robo Bear drives",
+      "icon": "/assets/img/items/blue-drive.png",
+      "text": "For one round of the Robo Bear Challenge: 1.25x blue pollen, 1.25x blue field capacity and +1 attack for blue bees.",
+      "where": "Robo Bear's Shop, Robo Bear Challenge",
+      "verified": true
+    },
+    {
+      "name": "Glitched Drive",
+      "href": "/database/items/glitched-drive",
+      "category": "Robo Bear drives",
+      "icon": "/assets/img/items/glitched-drive.png",
+      "text": "For one round of the Robo Bear Challenge: 1.25x pollen, 1.25x capacity and +1 attack for all bees.",
+      "where": "Robo Bear's Shop, Robo Bear Challenge",
+      "verified": true
+    },
+    {
+      "name": "Broken Drive",
+      "href": "/database/items/broken-drive",
+      "category": "Robo Bear drives",
+      "icon": "/assets/img/items/broken-drive.webp",
+      "text": "A damaged computer part that someone might be able to repair.",
+      "where": "Look past the 30-bee gate, tucked behind the pair of Robo Pass Dispensers.",
+      "verified": true
+    },
+    {
+      "name": "Comforting Vial",
+      "href": "/database/items/comforting-vial",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/comforting-vial.png",
+      "text": "Gives 4 hours of Comforting Nectar, which raises blue pollen, convert rate and convert rate at your hive.",
+      "where": "Dapper Bear's quests and the Nectar Condenser.",
+      "verified": true
+    },
+    {
+      "name": "Invigorating Vial",
+      "href": "/database/items/invigorating-vial",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/invigorating-vial.png",
+      "text": "Gives 4 hours of Invigorating Nectar, which raises red pollen, convert rate and bee attack.",
+      "where": "Dapper Bear's quests and the Nectar Condenser.",
+      "verified": true
+    },
+    {
+      "name": "Motivating Vial",
+      "href": "/database/items/motivating-vial",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/motivating-vial.png",
+      "text": "Adds 4 hours of Motivating Nectar (blue pollen, convert rate and bee ability rate).",
+      "where": "Dapper Bear's quests and the Nectar Condenser.",
+      "verified": true
+    },
+    {
+      "name": "Refreshing Vial",
+      "href": "/database/items/refreshing-vial",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/refreshing-vial.png",
+      "text": "Gives 4 hours of Refreshing Nectar, which raises red pollen, blue convert rate and bee ability pollen.",
+      "where": "Dapper Bear's quests and the Nectar Condenser.",
+      "verified": true
+    },
+    {
+      "name": "Satisfying Vial",
+      "href": "/database/items/satisfying-vial",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/satisfying-vial.png",
+      "text": "Gives 4 hours of Satisfying Nectar, which raises white pollen, red convert rate and honey at your hive.",
+      "where": "Dapper Bear's quests and the Nectar Condenser.",
+      "verified": true
+    },
+    {
+      "name": "Nectar Shower Vial",
+      "href": "/database/items/nectar-shower-vial",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/nectar-shower-vial.webp",
+      "text": "Gives every player in the server 4 hours of every nectar type.",
+      "where": "The Royal Winter Wonder Haul pack in the Robux Shop.",
+      "verified": true
+    },
+    {
+      "name": "Nectar Tester",
+      "href": "/database/items/nectar-tester",
+      "category": "Nectar vials",
+      "icon": "/assets/img/items/nectar-tester.webp",
+      "text": "A test item that gives 24 hours of every nectar type.",
+      "where": "Bubble Bee Man's BBM's Naughty List quest in Beesmas 2024.",
+      "verified": true
+    },
+    {
+      "name": "Pink Balloon",
+      "href": "/database/items/pink-balloon",
+      "category": "Balloons",
+      "icon": "/assets/img/items/pink-balloon.png",
+      "text": "A balloon that hovers over your field for 3 minutes, saving up and doubling the pollen you collect under it, then drifts back to your hive.",
+      "where": "The Retro Swarm Challenge and mobs.",
+      "verified": true
+    },
+    {
+      "name": "Red Balloon",
+      "href": "/database/items/red-balloon",
+      "category": "Balloons",
+      "icon": "/assets/img/items/red-balloon.png",
+      "text": "Hovers over your field for 3 minutes and can hold up to 5 times your capacity. It works best in fields with red flowers.",
+      "where": "Scorpions (extremely rare), Dapper Bear's quests and the Sticker-Seeker Quest Machine.",
+      "verified": true
+    },
+    {
+      "name": "White Balloon",
+      "href": "/database/items/white-balloon",
+      "category": "Balloons",
+      "icon": "/assets/img/items/white-balloon.png",
+      "text": "Hovers over your field for 5 minutes and can hold up to 10 times your capacity. It works best in fields with white flowers.",
+      "where": "Spiders (very rare), the Robo Bear Challenge and quests.",
+      "verified": true
+    },
+    {
+      "name": "Black Balloon",
+      "href": "/database/items/black-balloon",
+      "category": "Balloons",
+      "icon": "/assets/img/items/black-balloon.png",
+      "text": "Hovers over your field for 5 minutes, holds up to 25 times your capacity and quadruples the pollen inside it.",
+      "where": "Spiders and Tunnel Bear (both extremely rare), Dapper Bear's quests and the Black Star sticker.",
+      "verified": true
+    },
+    {
+      "name": "Soft Wax",
+      "href": "/database/items/soft-wax",
+      "category": "Waxes",
+      "icon": "/assets/img/items/soft-wax.png",
+      "text": "The basic beeswax. It always gives a bee's beequip a small upgrade.",
+      "where": "Puffshrooms and the Blender.",
+      "verified": true
+    },
+    {
+      "name": "Hard Wax",
+      "href": "/database/items/hard-wax",
+      "category": "Waxes",
+      "icon": "/assets/img/items/hard-wax.png",
+      "text": "A sturdier wax with a 60% chance to upgrade a bee's beequip.",
+      "where": "Rare Puffshrooms and the Blender.",
+      "verified": true
+    },
+    {
+      "name": "Caustic Wax",
+      "href": "/database/items/caustic-wax",
+      "category": "Waxes",
+      "icon": "/assets/img/items/caustic-wax.png",
+      "text": "A risky wax: 25% of the time it gives a beequip a big upgrade, and 75% of the time it destroys the beequip.",
+      "where": "Planters and the Blender.",
+      "verified": true
+    },
+    {
+      "name": "Debug Wax",
+      "href": "/database/items/debug-wax",
+      "category": "Waxes",
+      "icon": "/assets/img/items/debug-wax.png",
+      "text": "A test wax that always gives a beequip a big upgrade.",
+      "where": "Bubble Bee Man's BBM's Naughty List quest in Beesmas 2024.",
+      "verified": true
+    },
+    {
+      "name": "Swirled Wax",
+      "href": "/database/items/swirled-wax",
+      "category": "Waxes",
+      "icon": "/assets/img/items/swirled-wax.png",
+      "text": "A twisted wax that rerolls the stats on a bee's beequip.",
+      "where": "Epic Puffshrooms, planters and the Blender.",
+      "verified": true
+    },
+    {
+      "name": "Turpentine",
+      "href": "/database/items/turpentine",
+      "category": "Waxes",
+      "icon": "/assets/img/items/turpentine.png",
+      "text": "A powerful solvent that strips every wax off a bee's beequip.",
+      "where": "Epic, Legendary and Mythic Puffshrooms, the Blender and the Robo Bear Challenge.",
+      "verified": true
+    },
+    {
+      "name": "Basic Egg",
+      "href": "/database/items/basic-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/basic-egg.png",
+      "text": "Most of the time it hatches a Basic Bee.",
+      "where": "The Basic Egg Shop, and you start the game with one.",
+      "verified": true
+    },
+    {
+      "name": "Silver Egg",
+      "href": "/database/items/silver-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/silver-egg.png",
+      "text": "Hatches a bee that's Rare or better, up to Mythic.",
+      "where": "The Ticket Tent, mob drops, quests, codes and Rare sprouts.",
+      "verified": true
+    },
+    {
+      "name": "Gifted Silver Egg",
+      "href": "/database/items/gifted-silver-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/gifted-silver-egg.png",
+      "text": "Hatches a gifted bee that's Rare or better, up to Mythic.",
+      "where": "Occasional drops from Tunnel Bear, Stump Snail, Werewolves and Scorpions, and some quests.",
+      "verified": true
+    },
+    {
+      "name": "Gold Egg",
+      "href": "/database/items/gold-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/gold-egg.png",
+      "text": "Hatches a bee that's Epic or better, up to Mythic.",
+      "where": "The Ticket Tent, mob drops, quests, Epic sprouts and Memory Match.",
+      "verified": true
+    },
+    {
+      "name": "Gifted Gold Egg",
+      "href": "/database/items/gifted-gold-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/gifted-gold-egg.png",
+      "text": "Hatches a gifted bee that's Epic or better, up to Mythic.",
+      "where": "Occasional drops from Tunnel Bear, Stump Snail, Coconut Crab and Mantises, and some quests.",
+      "verified": true
+    },
+    {
+      "name": "Diamond Egg",
+      "href": "/database/items/diamond-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/diamond-egg.png",
+      "text": "Hatches a Legendary or Mythic bee.",
+      "where": "The Ticket Tent, mob drops, quests, Legendary and Supreme sprouts, and Memory Match.",
+      "verified": true
+    },
+    {
+      "name": "Gifted Diamond Egg",
+      "href": "/database/items/gifted-diamond-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/gifted-diamond-egg.png",
+      "text": "Hatches a Gifted Legendary or Mythic bee.",
+      "where": "Occasional drops from Tunnel Bear, Stump Snail and Coconut Crab, and some quests.",
+      "verified": false
+    },
+    {
+      "name": "Mythic Egg",
+      "href": "/database/items/mythic-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/mythic-egg.png",
+      "text": "Always hatches a Mythic bee.",
+      "where": "The Ticket Tent, Mythic Meteor Showers, some bosses, quests and Ornament Presents.",
+      "verified": true
+    },
+    {
+      "name": "Gifted Mythic Egg",
+      "href": "/database/items/gifted-mythic-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/gifted-mythic-egg.png",
+      "text": "Hatches a Gifted Mythic bee.",
+      "where": "Some quests, and Bee Bear's Catalog during Beesmas.",
+      "verified": false
+    },
+    {
+      "name": "Choose-A-Mythic Egg",
+      "href": "/database/items/choose-a-mythic-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/choose-a-mythic-egg.png",
+      "text": "Hatches the Mythic bee you pick.",
+      "where": "Certain Robux Shop packs.",
+      "verified": false
+    },
+    {
+      "name": "Star Egg",
+      "href": "/database/items/star-egg",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/star-egg.png",
+      "text": "Hatches a gifted bee of a type you don't own yet.",
+      "where": "Mother Bear and Panda Bear quests, the Robux Shop, and exceptionally rare drops.",
+      "verified": true
+    },
+    {
+      "name": "Royal Jelly",
+      "href": "/database/items/royal-jelly",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/royal-jelly.png",
+      "text": "Changes a bee into a random new bee. The result can be Rare, Epic, Legendary or Mythic.",
+      "where": "Royal Jelly Shop, Royal Jelly Dispenser, Robux Shop, Memory Match, Meteors",
+      "verified": true
+    },
+    {
+      "name": "Star Jelly",
+      "href": "/database/items/star-jelly",
+      "category": "Eggs and jellies",
+      "icon": "/assets/img/items/star-jelly.png",
+      "text": "Rerolls a bee as a random gifted one. The result can be Rare, Epic, Legendary or Mythic.",
+      "where": "The Blender, limited-time bundles, Memory Match and Mythic Meteor Showers.",
+      "verified": true
+    },
+    {
+      "name": "Eviction",
+      "href": "/database/items/eviction",
+      "category": "Removed items",
+      "icon": "/assets/img/items/eviction.webp",
+      "text": "Takes a bee out of your hive.",
+      "where": "The Mountain Top Shop, and a Bubble Bee Man quest that's no longer available.",
+      "verified": true
+    },
+    {
+      "name": "Plastic Egg",
+      "href": "/database/items/plastic-egg",
+      "category": "Removed items",
+      "icon": "/assets/img/items/plastic-egg.webp",
+      "text": "An egg-hunt item. Hand three to Brown Bear and he'll trade you a prize.",
+      "where": "Hidden around the starter zone during an Egg Hunt event. Not available right now.",
+      "verified": true
+    },
+    {
+      "name": "7-Pronged Cog",
+      "href": "/database/items/7-pronged-cog",
+      "category": "Removed items",
+      "icon": "/assets/img/items/7-pronged-cog.png",
+      "text": "A part for some kind of mysterious machine. Used to buy the Strange Goggles.",
+      "where": "Certain promo codes.",
+      "verified": true
+    },
+    {
+      "name": "Strange Goggles",
+      "href": "/database/items/strange-goggles",
+      "category": "Removed items",
+      "icon": "/assets/img/items/strange-goggles.png",
+      "text": "A futuristic headset that barely does anything: +77 capacity and +7% defense.",
+      "where": "The Noob Shop.",
+      "verified": true
+    },
+    {
+      "name": "Bear Bee Voucher",
+      "href": "/database/items/bear-bee-voucher",
+      "category": "Vouchers",
+      "icon": "/assets/img/items/bear-bee-voucher.png",
+      "text": "A tradable voucher you redeem for a Bear Bee Egg. Each account can only get one Bear Bee Egg this way. Bear Bee every so often turns you into a bear, which gives x2 pollen. Once redeemed, it can also be added to the Sticker Stack.",
+      "where": "Robux Shop (Vouchers tab). Tradable.",
+      "verified": true
+    },
+    {
+      "name": "Cub Buddy Voucher",
+      "href": "/database/items/cub-buddy-voucher",
+      "category": "Vouchers",
+      "icon": "/assets/img/items/cub-buddy-voucher.png",
+      "text": "A tradable voucher you redeem for a Cub Buddy if you don't already have one (one Cub Buddy per account). The Cub Buddy is a baby bear that follows you around, collects tokens and gives you gifts. Once redeemed, it can also be added to the Sticker Stack.",
+      "where": "Robux Shop (Vouchers tab). Tradable.",
+      "verified": true
+    },
+    {
+      "name": "x2 Bee Gather Voucher",
+      "href": "/database/items/x2-bee-gather-voucher",
+      "category": "Vouchers",
+      "icon": "/assets/img/items/x2-bee-gather-voucher.png",
+      "text": "A tradable voucher you can redeem once per account. It permanently doubles the pollen your bees collect from flowers. Once redeemed, it can also be added to the Sticker Stack.",
+      "where": "Robux Shop (Vouchers tab). Tradable.",
+      "verified": true
+    },
+    {
+      "name": "x2 Convert Speed Voucher",
+      "href": "/database/items/x2-convert-speed-voucher",
+      "category": "Vouchers",
+      "icon": "/assets/img/items/x2-convert-speed-voucher.png",
+      "text": "A tradable voucher you can redeem once per account. It permanently makes your bees turn pollen into honey in half the time. Once redeemed, it can also be added to the Sticker Stack.",
+      "where": "Robux Shop (Vouchers tab). Tradable.",
+      "verified": true
+    },
+    {
+      "name": "Ticket Voucher",
+      "href": "/database/items/ticket-voucher",
+      "category": "Vouchers",
+      "icon": "/assets/img/items/ticket-voucher.png",
+      "text": "A tradable voucher you redeem for 100 Tickets. You can only redeem one per day. Once redeemed, it can also be added to the Sticker Stack.",
+      "where": "Robux Shop (Vouchers tab). Tradable.",
+      "verified": true
+    },
+    {
+      "name": "Offline Voucher",
+      "href": "/database/items/offline-voucher",
+      "category": "Vouchers",
+      "icon": "/assets/img/items/offline-voucher.png",
+      "text": "Once redeemed, it lets your planters, the Blender and the Gingerbread House keep progressing while you're offline, for up to 24 hours at a time. It has to be redeemed before it can go on the Sticker Stack.",
+      "where": "Stick Bug Challenge, and past Robux Shop bundles such as the Seasonal Slumber Special (until March 31, 2026).",
+      "verified": true
+    }
+  ],
+  "checked": "2026-11-22",
+  "source": "https://bssmeta.org/database/items"
+}

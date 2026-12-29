@@ -1,0 +1,2892 @@
+{
+  "bees": [
+    {
+      "id": "basic",
+      "name": "Basic Bee",
+      "slug": "basic-bee",
+      "rarity": "Common",
+      "color": "Colorless",
+      "event": false,
+      "description": "An ordinary bee. Well rounded and hard working!",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 1.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.2 Pollen",
+      "ownedStatModifiers": "🌟",
+      "abilities": [],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Sunflower Field",
+        "Clover Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Spider Field"
+      ],
+      "obtain": "Basic Bee is a Colorless Common bee. It is usually the first bee to be discovered and hatched. Basic Bee can be only hatched from a Basic Egg, a Star Egg, or obtained through the currently unobtainable Basic Bee Jelly. It cannot be obtained from normal Royal Jellies or Star Jellies.",
+      "wikiUpdated": "October 20, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/basic-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "-",
+          "passives": "-",
+          "gifted": "x1.2 Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "bomber",
+      "name": "Bomber Bee",
+      "slug": "bomber-bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "event": false,
+      "description": "This crafty bee makes bombs which collect pollen from all nearby flowers.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 15.4,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 120.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.1 Bomb Pollen",
+      "ownedStatModifiers": "+10% Movespeed, +40 convert amount, +1 attack .",
+      "abilities": [
+        {
+          "name": "Buzz Bomb",
+          "description": "Collects 7 pollen from 13 surrounding flowers (+10% pollen per level ). Combo with other bombs to increase power and stacks up to 10 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Dandelion Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Pumpkin Patch"
+      ],
+      "obtain": "Bomber Bee is a Colorless Rare bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "2",
+          "speed": "15.4",
+          "energy": "20",
+          "abilities": "Buzz Bomb",
+          "passives": "-",
+          "gifted": "x1.1 Bomb Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "brave",
+      "name": "Brave Bee",
+      "slug": "brave-bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "event": false,
+      "description": "This loyal bee will do anything to protect its owner.",
+      "energy": 30.0,
+      "energyUnlimited": false,
+      "speed": 16.8,
+      "attack": 6.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 200.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+1 Bee Attack",
+      "ownedStatModifiers": "+20% movespeed, +50% energy, +120 convert amount, +5 attack .",
+      "abilities": [],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Clover Field",
+        "Spider Field"
+      ],
+      "dislikes": [
+        "Dandelion Field"
+      ],
+      "obtain": "Brave Bee is a Colorless Rare Bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "5",
+          "speed": "16.8",
+          "energy": "30",
+          "abilities": "-",
+          "passives": "-",
+          "gifted": "+1 Bee Attack"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "bumble",
+      "name": "Bumble Bee",
+      "slug": "bumble-bee",
+      "rarity": "Rare",
+      "color": "Blue",
+      "event": false,
+      "description": "A mellow fellow who moves a little slow, but works harder and longer than others.",
+      "energy": 40.0,
+      "energyUnlimited": false,
+      "speed": 10.5,
+      "attack": 1.0,
+      "gatherAmount": 18.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.1 Capacity",
+      "ownedStatModifiers": "+100% energy, +8 gather amount, -25% movespeed .",
+      "abilities": [
+        {
+          "name": "Blue Bomb",
+          "description": "Collects 10 pollen from 13 surrounding blue Flowers (+10% pollen per lvl). Combine with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Blue Flower Field",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "obtain": "Bumble Bee is a Blue Rare bee.",
+      "wikiUpdated": "December 21, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "10.5",
+          "energy": "50",
+          "abilities": "Blue Bomb",
+          "passives": "-",
+          "gifted": "x1.1 Capacity"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "cool",
+      "name": "Cool Bee",
+      "slug": "cool-bee",
+      "rarity": "Rare",
+      "color": "Blue",
+      "event": false,
+      "description": "A sarcastic bee who's a little better than the others. Sometimes boosts pollen from Blue flowers.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 3.0,
+      "convertAmount": 120.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.1 Blue Pollen",
+      "ownedStatModifiers": "+25% gather speed, +40 convert amount, +1 attack .",
+      "abilities": [
+        {
+          "name": "Blue Boost",
+          "description": "Grants x1.2 pollen from blue flowers for 15 seconds. Stacks up to 10 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Bamboo Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Strawberry Field"
+      ],
+      "obtain": "Cool Bee is a Blue Rare bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "2",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "Blue Boost",
+          "passives": "-",
+          "gifted": "x1.1 Blue Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "hasty",
+      "name": "Hasty Bee",
+      "slug": "hasty-bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "event": false,
+      "description": "",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 19.6,
+      "attack": 1.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 3.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "+15% Player Movespeed",
+      "ownedStatModifiers": "+40% movespeed, +25% gather and convert speed.",
+      "abilities": [
+        {
+          "name": "Haste",
+          "description": "Grants +10% Player Movespeed for 20 seconds. Stacks up to 10 times (i.e. x5 haste means +50% Movespeed).",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Sunflower Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Pumpkin Patch",
+        "Stump Field"
+      ],
+      "obtain": "Hasty Bee is a Colorless Rare bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/hasty-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "19.6",
+          "energy": "20",
+          "abilities": "Haste",
+          "passives": "-",
+          "gifted": "+15% Player Movespeed"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "looker",
+      "name": "Looker Bee",
+      "slug": "looker-bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "event": false,
+      "description": "This silent bee is always watching and gaining valuable insights.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 1.0,
+      "gatherAmount": 13.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 160.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+25% Critical Power",
+      "ownedStatModifiers": "+80 convert amount, +3 gather amount, +5% Critical Chance .",
+      "abilities": [
+        {
+          "name": "Focus",
+          "description": "Grants +3% Critical Chance for 20 seconds. Stacks up to 10 times. Critical Hits increase pollen and damage by 100%.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Clover Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Sunflower Field",
+        "Pepper Patch"
+      ],
+      "obtain": "Looker Bee is a Colorless Rare bee.",
+      "wikiUpdated": "December 13, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "Focus",
+          "passives": "-",
+          "gifted": "+25% Critical Power"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "rad",
+      "name": "Rad Bee",
+      "slug": "rad-bee",
+      "rarity": "Rare",
+      "color": "Red",
+      "event": false,
+      "description": "A stylish bee with a taste for red flowers. Everyone wants to be this bee.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 1.0,
+      "gatherAmount": 13.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "x1.1 Red Pollen",
+      "ownedStatModifiers": "+25% convert speed, +3 gather amount .",
+      "abilities": [
+        {
+          "name": "Red Boost",
+          "description": "Grants x1.2 pollen from red flowers for 15s. Stacks up to 10 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Mushroom Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "obtain": "Rad Bee is a Red Rare bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "Red Boost",
+          "passives": "-",
+          "gifted": "x1.1 Red Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "rascal",
+      "name": "Rascal Bee",
+      "slug": "rascal-bee",
+      "rarity": "Rare",
+      "color": "Red",
+      "event": false,
+      "description": "A mischevious [sic] bee who moves quick and hits hard. Keep an eye out on this one!",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 16.1,
+      "attack": 3.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.25 Red Bomb Pollen",
+      "ownedStatModifiers": "+15% movespeed, +2 attack .",
+      "abilities": [
+        {
+          "name": "Red Bomb",
+          "description": "Collects 10 pollen from 13 surrounding red flowers (+10% pollen per level). Combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Mushroom Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "obtain": "Rascal Bee is a Red Rare bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/rascal-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "16.1",
+          "energy": "20",
+          "abilities": "Red Bomb",
+          "passives": "-",
+          "gifted": "x1.25 Red Bomb Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "stubborn",
+      "name": "Stubborn Bee",
+      "slug": "stubborn-bee",
+      "rarity": "Rare",
+      "color": "Colorless",
+      "event": false,
+      "description": "A hard-headed bee who can't be bossed around. It tells others where to go.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 11.9,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "+15% Ability Token Lifespan",
+      "ownedStatModifiers": "-15% movespeed, +25% convert speed, +1 attack .",
+      "abilities": [
+        {
+          "name": "Pollen Mark",
+          "description": "Marks a random area on the field for 7 seconds (+0.25s per level) that increases all pollen up to 50% while you stand in it. Stacks up to 3 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Dandelion Field",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "obtain": "Stubborn Bee is a Colorless Rare bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "2",
+          "speed": "11.9",
+          "energy": "20",
+          "abilities": "Pollen Mark",
+          "passives": "-",
+          "gifted": "+15% Ability Token Lifespan"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "bubble",
+      "name": "Bubble Bee",
+      "slug": "bubble-bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "event": false,
+      "description": "As a larva, this bee lived in the ocean. It loves Blue flowers cause they remind it of home.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 16.1,
+      "attack": 3.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 160.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.25 Bubble Pollen",
+      "ownedStatModifiers": "+15% Movespeed, +80 Convert Amount, +2 Attack .",
+      "abilities": [
+        {
+          "name": "Blue Bomb",
+          "description": "Collects 10 pollen from 13 surrounding blue Flowers (+10% pollen per level). Combo with other Bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Passive:\nGathering Bubbles",
+          "description": "35% chance (50% if Gifted) to spawn a bubble when gathering. If any Player touches it, it pops, collecting 4 red/6 white/8 blue pollen (+15% per gifted blue bee type, +5% per bee level) from 29 nearby Flowers and causing them to grow.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Blue Flower Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Strawberry Field"
+      ],
+      "obtain": "Bubble Bee is a Blue Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/bubble-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "16.1",
+          "energy": "20",
+          "abilities": "Blue Bomb",
+          "passives": "Gathering Bubbles",
+          "gifted": "x1.25 Bubble Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "bucko",
+      "name": "Bucko Bee",
+      "slug": "bucko-bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "event": false,
+      "description": "Leader of the Blue bees, and a long time rival of Riley Bee. Its tenacity is its greatest strength.",
+      "energy": 30.0,
+      "energyUnlimited": false,
+      "speed": 15.4,
+      "attack": 5.0,
+      "gatherAmount": 17.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "+20% Blue Field Capacity",
+      "ownedStatModifiers": "+10% Movespeed, +50% Energy, +4 Attack, +7 Gather Amount, +25% convert speed.",
+      "abilities": [
+        {
+          "name": "Blue Boost",
+          "description": "Grants x1.2 pollen from blue Flowers for 15s. Stacks up to 10 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Blue Flower Field",
+        "Bamboo Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Strawberry Field",
+        "Rose Field"
+      ],
+      "obtain": "Bucko Bee is a Blue Epic bee.",
+      "wikiUpdated": "December 11, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/bucko-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "5",
+          "speed": "15.4",
+          "energy": "30",
+          "abilities": "Blue Boost",
+          "passives": "-",
+          "gifted": "+20% Blue Field Capacity"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "commander",
+      "name": "Commander Bee",
+      "slug": "commander-bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "event": false,
+      "description": "A strong, no-nonsense bee who stays level headed when things get rough.",
+      "energy": 30.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 4.0,
+      "gatherAmount": 15.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+3% Critical Chance",
+      "ownedStatModifiers": "+50% Energy, +5 Gather Amount, +5% Critical Chance, +3 Attack .",
+      "abilities": [
+        {
+          "name": "Focus",
+          "description": "Grants +3% Critical Chance for 20 seconds. Stacks up to 10 times. Critical hits increase pollen and damage by 100%.",
+          "gifted": false
+        },
+        {
+          "name": "Buzz Bomb",
+          "description": "Collects 7 pollen from 13 surrounding Flowers (+10% pollen per Level ). Combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Spider Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Dandelion Field"
+      ],
+      "obtain": "Commander Bee is a Colorless Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/commander-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "4",
+          "speed": "14",
+          "energy": "30",
+          "abilities": "Buzz Bomb Focus",
+          "passives": "-",
+          "gifted": "+3% Critical Chance"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "demo",
+      "name": "Demo Bee",
+      "slug": "demo-bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "event": false,
+      "description": "An elite Bomber Bee who has worked its way up the ranks. It is an expert in explosives.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 16.8,
+      "attack": 3.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 330.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.25 Buzz Bomb Pollen",
+      "ownedStatModifiers": "+20% Movespeed, +250 Convert Amount, +2 Attack .",
+      "abilities": [
+        {
+          "name": "Buzz Bomb+",
+          "description": "Collects 7 pollen from 29 surrounding Flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Dandelion Field",
+        "Cactus Field"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "obtain": "Demo Bee is a Colorless Epic Bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/demo-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "16.8",
+          "energy": "20",
+          "abilities": "Buzz Bomb+",
+          "passives": "-",
+          "gifted": "x1.25 Buzz Bomb Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "exhausted",
+      "name": "Exhausted Bee",
+      "slug": "exhausted-bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "event": false,
+      "description": "This bee suffers from insomnia. It moves slowly, but it never has to sleep.",
+      "energy": null,
+      "energyUnlimited": true,
+      "speed": 10.5,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.6,
+      "convertAmount": 240.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+20% White Field Capacity",
+      "ownedStatModifiers": "-25% Move Speed and gather speed. +160 Convert Amount . Doesn't require Sleep .",
+      "abilities": [
+        {
+          "name": "Buzz Bomb",
+          "description": "Collects 7 pollen from 13 surrounding Flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Token Link",
+          "description": "Collects all other ability tokens, granting 25 Honey (+10 per Level) per token collected.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Stump Field",
+        "Sunflower Field",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "obtain": "Exhausted Bee is a Colorless Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "10.5",
+          "energy": "Unlimited",
+          "abilities": "Buzz Bomb Token Link",
+          "passives": "-",
+          "gifted": "+20% White Field Capacity"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "fire",
+      "name": "Fire Bee",
+      "slug": "fire-bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "event": false,
+      "description": "As an egg, this bee was accidentally left in the trunk of a car in the middle of the summer for over 3 days!",
+      "energy": 25.0,
+      "energyUnlimited": false,
+      "speed": 11.2,
+      "attack": 4.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.25 Flame Pollen",
+      "ownedStatModifiers": "-20% Movespeed, +25% Energy, +3 Attack .",
+      "abilities": [
+        {
+          "name": "Red Bomb+",
+          "description": "Collects 10 pollen from 29 surrounding red Flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Passive:\nGathering Flames",
+          "description": "35% chance (50% if Gifted) to spawn a Flame when gathering. Flames last 4 seconds. Each second they deal 10 damage (+25% of the bee's base attack ) to nearby enemies and collect [5 Red / 3 White / 2 Blue] pollen (+10% per bee level) from 9 flowers. Standing near a flame grants Flame Heat, which increases Red Pollen (between x1.2 and x2) and Bee Attack (between +5% to +25%).",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Mushroom Field",
+        "Strawberry Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "obtain": "Fire Bee is a Red Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/fire-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "4",
+          "speed": "11.2",
+          "energy": "25",
+          "abilities": "Red Bomb+",
+          "passives": "Gathering Flames",
+          "gifted": "x1.25 Flame Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "frosty",
+      "name": "Frosty Bee",
+      "slug": "frosty-bee",
+      "rarity": "Epic",
+      "color": "Blue",
+      "event": false,
+      "description": "A bee made of snow. It magically came to life after someone put a top hat on its head.",
+      "energy": 25.0,
+      "energyUnlimited": false,
+      "speed": 11.2,
+      "attack": 1.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.25 Blue Bomb Pollen",
+      "ownedStatModifiers": "+25% Energy, -20% Movespeed .",
+      "abilities": [
+        {
+          "name": "Blue Boost",
+          "description": "Grants x1.2 pollen from blue Flowers for 15s. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Blue Bomb+",
+          "description": "Collects 10 pollen from 29 surrounding blue flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Blue Flower Field",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Mushroom Field",
+        "Pepper Patch"
+      ],
+      "obtain": "Frosty Bee is a Blue Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "11.2",
+          "energy": "25",
+          "abilities": "Blue Bomb+ Blue Boost",
+          "passives": "-",
+          "gifted": "x1.25 Blue Bomb Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "honey",
+      "name": "Honey Bee",
+      "slug": "honey-bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "event": false,
+      "description": "A satisfied bee always full with the finest honey. If you're lucky it will share some.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 360.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "x1.5 Honey From Tokens",
+      "ownedStatModifiers": "+280 Convert Amount, +50% convert speed.",
+      "abilities": [
+        {
+          "name": "Honey Gift",
+          "description": "Sometimes spawns a honey token. The amount of honey is equal to 100x (x being the bee's level).",
+          "gifted": false
+        },
+        {
+          "name": "Honey Mark",
+          "description": "Marks a random area on the Field for 7 seconds (+0.2s per Level) that grants 2 Conversion Links and x1.25 Convert Rate when you stand in it. Stacks up to 3 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Pumpkin Patch",
+        "Mountain Top Field"
+      ],
+      "dislikes": [
+        "Spider Field"
+      ],
+      "obtain": "Honey Bee is a Colorless Epic Bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/honey-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "Honey Gift Honey Mark",
+          "passives": "-",
+          "gifted": "x1.5 Honey From Tokens"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "rage",
+      "name": "Rage Bee",
+      "slug": "rage-bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "event": false,
+      "description": "A very angry bee who has been wronged its whole life. It harnesses its rage to become more powerful.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 15.4,
+      "attack": 5.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+10% Bee Attack",
+      "ownedStatModifiers": "+4 Attack, +10% Movespeed .",
+      "abilities": [
+        {
+          "name": "Rage",
+          "description": "Grants your Bees +1 attack for 45s. Stacks up to 4 times.",
+          "gifted": false
+        },
+        {
+          "name": "Token Link",
+          "description": "Collects all other Ability Tokens (except for other token links), granting 25 honey (+10 per Level) per token collected.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Spider Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Blue Flower Field"
+      ],
+      "obtain": "Rage Bee is a Red Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "4",
+          "speed": "15.4",
+          "energy": "20",
+          "abilities": "Token Link Rage",
+          "passives": "-",
+          "gifted": "+10% Bee Attack"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "riley",
+      "name": "Riley Bee",
+      "slug": "riley-bee",
+      "rarity": "Epic",
+      "color": "Red",
+      "event": false,
+      "description": "Leader of the Red bees, and a long time rival of Bucko Bee. Its fiery nature has elevated it above the rest.",
+      "energy": 25.0,
+      "energyUnlimited": false,
+      "speed": 15.4,
+      "attack": 5.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 2.0,
+      "convertAmount": 140.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+20% Red Field Capacity",
+      "ownedStatModifiers": "+10% Movespeed, +25% Energy, +4 Attack, +50% gather speed, +60 Convert Amount .",
+      "abilities": [
+        {
+          "name": "Red Boost",
+          "description": "Grants x1.2 pollen from red Flowers for 15 seconds. Stacks up to 10 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Mushroom Field",
+        "Strawberry Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Bamboo Field",
+        "Pine Tree Forest"
+      ],
+      "obtain": "Riley Bee is a Red Epic bee.",
+      "wikiUpdated": "December 11, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "5",
+          "speed": "15.4",
+          "energy": "25",
+          "abilities": "Red Boost",
+          "passives": "-",
+          "gifted": "+20% Red Field Capacity"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "shocked",
+      "name": "Shocked Bee",
+      "slug": "shocked-bee",
+      "rarity": "Epic",
+      "color": "Colorless",
+      "event": false,
+      "description": "",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 19.6,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "x1.1 White Pollen",
+      "ownedStatModifiers": "+40% Movespeed, +50% Convert Speed, +1 Attack, -50% Sleep Time .",
+      "abilities": [
+        {
+          "name": "Haste",
+          "description": "Grants +10% Player Movespeed for 20 seconds. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Token Link",
+          "description": "Collects all other Ability Tokens , granting 25 Honey (+10 per lvl) per token collected.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Spider Field",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "obtain": "Shocked Bee is a Colorless Epic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/shocked-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "2",
+          "speed": "19.6",
+          "energy": "20",
+          "abilities": "Haste Token Link",
+          "passives": "-",
+          "gifted": "x1.1 White Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "baby",
+      "name": "Baby Bee",
+      "slug": "baby-bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "event": false,
+      "description": "This little bee isn't very good at bee tasks yet, but it's guaranteed to bring you joy (and luck).",
+      "energy": 15.0,
+      "energyUnlimited": false,
+      "speed": 10.5,
+      "attack": 0.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 5.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 5.0,
+      "giftedHiveBonus": "+25% Loot Luck",
+      "ownedStatModifiers": "-25% Movespeed, Energy, gather speed and convert speed. Can't attack.",
+      "abilities": [
+        {
+          "name": "Baby Love",
+          "description": "Grants x2 Pollen and +50% Loot Luck for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Dandelion Field",
+        "Sunflower Field",
+        "Mushroom Field",
+        "Blue Flower Field"
+      ],
+      "dislikes": [
+        "Rose Field",
+        "Cactus Field",
+        "Pine Tree Forest",
+        "Spider Field",
+        "Pepper Patch",
+        "Stump Field"
+      ],
+      "obtain": "Baby Bee is a Colorless Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "0",
+          "speed": "10.5",
+          "energy": "15",
+          "abilities": "Baby Love",
+          "passives": "-",
+          "gifted": "+25% Loot Luck"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "carpenter",
+      "name": "Carpenter Bee",
+      "slug": "carpenter-bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "event": false,
+      "description": "A bee with a knack for construction. It built its own body out of wood.",
+      "energy": 25.0,
+      "energyUnlimited": false,
+      "speed": 11.2,
+      "attack": 5.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 3.0,
+      "convertAmount": 120.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.25 Tool Pollen",
+      "ownedStatModifiers": "-20% Movespeed, +25% Energy, +25% gather speed, +40 Convert Amount, +4 Attack .",
+      "abilities": [
+        {
+          "name": "Honey Mark+",
+          "description": "Marks a large random area on the Field for 8 seconds (+0.25s per level) that grants 2 Conversion Links and x1.25 Convert Rate while you stand on it. Stacks up to 3 times.",
+          "gifted": false
+        },
+        {
+          "name": "Pollen Mark",
+          "description": "Marks a random area on the field for 7 seconds (+0.2s per level) that increases all pollen up to 50% while you stand in it. Stacks up to 3 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Bamboo Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Mountain Top Field"
+      ],
+      "obtain": "Carpenter Bee is a Colorless Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "4",
+          "speed": "11.2",
+          "energy": "25",
+          "abilities": "Pollen Mark Honey Mark+",
+          "passives": "-",
+          "gifted": "x1.25 Tool Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "demon",
+      "name": "Demon Bee",
+      "slug": "demon-bee",
+      "rarity": "Legendary",
+      "color": "Red",
+      "event": false,
+      "description": "A powerful bee with magical powers fueled by pure hatred.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 10.5,
+      "attack": 8.0,
+      "gatherAmount": 35.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 60.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+20% Instant Bomb Conversion",
+      "ownedStatModifiers": "-25% Movespeed, +25 Gather amount, -20 convert amount, +10% Instant Conversion (+20% if Gifted), +7 Attack .",
+      "abilities": [
+        {
+          "name": "Red Bomb",
+          "description": "Collects 10 pollen from 13 surrounding red flowers (+10% pollen per lvl). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Red Bomb+",
+          "description": "Collects 10 pollen from 29 surrounding red flowers (+10% pollen per lvl). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Passive:\nGathering Flames",
+          "description": "65% chance (85% if Gifted) to spawn a Flame when gathering. Flames last 4 seconds. Each second they deal 10 damage (+25% of the bee's base attack ) to nearby enemies and collect [5 Red / 3 White / 2 Blue] pollen (+10% per bee level) from 9 flowers. Standing near a flame grants Flame Heat, which increases Red Pollen (between x1.2 and x2) and Bee Attack (between +5% to +25%).",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Mushroom Field",
+        "Spider Field"
+      ],
+      "dislikes": [
+        "Mountain Top Field"
+      ],
+      "obtain": "Demon Bee is a Red Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "8",
+          "speed": "10.5",
+          "energy": "20",
+          "abilities": "Red Bomb Red Bomb+",
+          "passives": "Gathering Flames+",
+          "gifted": "+20% Instant Bomb Conversion"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond Bee",
+      "slug": "diamond-bee",
+      "rarity": "Legendary",
+      "color": "Blue",
+      "event": false,
+      "description": "An extremely wealthy and pompous bee who has the money and talent to justify its attitude.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 1.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 1000.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "x1.2 Convert Rate",
+      "ownedStatModifiers": "+920 Convert Amount .",
+      "abilities": [
+        {
+          "name": "Blue Boost",
+          "description": "Grants x1.2 pollen from Blue flowers for 15 seconds. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Honey Gift+",
+          "description": "Sometimes spawns a Honey Token. The amount of honey is equal to 250 * bee level * bee level. (250 times the bee's level squared)",
+          "gifted": false
+        },
+        {
+          "name": "Passive: Shimmering Honey",
+          "description": "When converting at the hive, this bee grants 25% bonus honey (+2.5% per level). This bonus is doubled if Gifted. This is noticeable by the light blue conversion link when converting.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Blue Flower Field",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "obtain": "Diamond Bee is a Blue Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "Honey Gift+ Blue Boost",
+          "passives": "Shimmering Honey",
+          "gifted": "x1.2 Convert Rate"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "lion",
+      "name": "Lion Bee",
+      "slug": "lion-bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "event": false,
+      "description": "Half lion, half bee. This is the king of both the jungle and bee hive.",
+      "energy": 60.0,
+      "energyUnlimited": false,
+      "speed": 19.6,
+      "attack": 10.0,
+      "gatherAmount": 20.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 160.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "+5% Gifted Bee Pollen",
+      "ownedStatModifiers": "+200% Energy, +40% Movespeed, +50% convert speed, +100 Convert Amount, +10 Gather Amount, +9 Attack .",
+      "abilities": [
+        {
+          "name": "Buzz Bomb+",
+          "description": "Collects 7 pollen from 29 surrounding Flowers (+10% pollen per level). Combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Ant Field",
+        "Pineapple Patch"
+      ],
+      "dislikes": [
+        "Clover Field"
+      ],
+      "obtain": "Lion Bee is a Colorless Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "9",
+          "speed": "19.6",
+          "energy": "60",
+          "abilities": "Buzz Bomb+",
+          "passives": "-",
+          "gifted": "+5% Gifted Bee Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "music",
+      "name": "Music Bee",
+      "slug": "music-bee",
+      "rarity": "Legendary",
+      "color": "Colorless",
+      "event": false,
+      "description": "This bee's buzz is so beautiful it can bring anyone to tears. It uses this gift to motivate others.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 16.1,
+      "attack": 1.0,
+      "gatherAmount": 16.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 240.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+25% Pollen From Bee Gathering",
+      "ownedStatModifiers": "+15% Movespeed, +6 Gather Amount, +160 Convert Amount .",
+      "abilities": [
+        {
+          "name": "Melody",
+          "description": "Grants +100% Critical Power for 30 seconds. Critical Power increases the pollen and damage of critical hits.",
+          "gifted": false
+        },
+        {
+          "name": "Focus",
+          "description": "Grants +3% Critical Chance for 20 seconds. Stacks up to 10 times. Critical hits increase pollen and damage by 100%.",
+          "gifted": false
+        },
+        {
+          "name": "Token Link",
+          "description": "Collects all other Ability Tokens , granting 25 Honey (+10 per Level) per token collected.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Clover Field",
+        "Dandelion Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "obtain": "Music Bee is a Colorless Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "16.1",
+          "energy": "20",
+          "abilities": "Focus Token Link Melody",
+          "passives": "-",
+          "gifted": "+25% Pollen From Bee Gathering"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "ninja",
+      "name": "Ninja Bee",
+      "slug": "ninja-bee",
+      "rarity": "Legendary",
+      "color": "Blue",
+      "event": false,
+      "description": "This bee trained vigorously for years to become the swiftest bee that has ever lived.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 21.0,
+      "attack": 4.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 2.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "+5% Bee Movespeed",
+      "ownedStatModifiers": "+50% Movespeed, Gather Speed, and Convert Speed, +3 Attack, +10% Critical Chance",
+      "abilities": [
+        {
+          "name": "Haste",
+          "description": "Grants +10% Player Movespeed for 20 seconds. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Blue Bomb+",
+          "description": "Collects 10 pollen from 29 surrounding Blue Flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Blue Flower Field",
+        "Bamboo Field"
+      ],
+      "dislikes": [
+        "Mushroom Field"
+      ],
+      "obtain": "Ninja Bee is a Blue Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "4",
+          "speed": "21",
+          "energy": "20",
+          "abilities": "Blue Bomb+ Haste",
+          "passives": "-",
+          "gifted": "+5% Bee Movespeed"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "shy",
+      "name": "Shy Bee",
+      "slug": "shy-bee",
+      "rarity": "Legendary",
+      "color": "Red",
+      "event": false,
+      "description": "This talented bee doesn't like to socialize, it just wants to work and be left alone.",
+      "energy": 40.0,
+      "energyUnlimited": false,
+      "speed": 18.2,
+      "attack": 2.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 2.0,
+      "convertAmount": 320.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+5% Bee Ability Pollen",
+      "ownedStatModifiers": "+100% Energy, +30% Movespeed, +50% Gather Speed, +240 Convert Amount, +1 Attack .",
+      "abilities": [
+        {
+          "name": "Red Boost",
+          "description": "Grants x1.2 pollen from red Flowers for 15s. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Red Bomb",
+          "description": "Collects 10 pollen from 13 surrounding red flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Passive: Nectar Lover",
+          "description": "This bee is twice as likely to sip Nectar from Planters. When it does, it gathers twice as much Nectar and contributes twice as much growth to the Planter.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Strawberry Field",
+        "Pumpkin Patch"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "obtain": "Shy Bee is a Red Legendary bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "2",
+          "speed": "18.2",
+          "energy": "40",
+          "abilities": "Red Bomb Red Boost",
+          "passives": "Nectar Lover",
+          "gifted": "+5% Bee Ability Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "buoyant",
+      "name": "Buoyant Bee",
+      "slug": "buoyant-bee",
+      "rarity": "Mythic",
+      "color": "Blue",
+      "event": false,
+      "description": "Just like a balloon, nothing can keep this bee down. It's always ready to party.",
+      "energy": 60.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 4.0,
+      "gatherAmount": 15.0,
+      "gatherSeconds": 5.0,
+      "convertAmount": 150.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "x1.2 Capacity",
+      "ownedStatModifiers": "+3 Attack, -25% Gather Speed, +5 Gather Amount, +25% Convert Speed, +70 Convert Amount, +200% Energy .",
+      "abilities": [
+        {
+          "name": "Blue Bomb",
+          "description": "Collects 10 pollen from 13 surrounding Blue Flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Inflate Balloons",
+          "description": "Increases the pollen in Balloons on your field by 5% (+0.01% per Level), then spawns a Blue Balloon for 20s (+2s per level) with capacity that scales with bee level and your capacity. Pollen collected from flowers near (the shaded ones) the balloon is increased by 10% (20% if blue) and added to the balloon instead of your Container . Upon filling up or timing out, the balloon floats back to your Hive . Converting from a balloon at your hive grants bonus Capacity and Honey at Hive for 1 hour. Standing near a balloon grants a small bonus of Pollen and Honey from Tokens which stacks up to 10 times. If Gifted, this has a 5% (+0.5% per level, doubled when the field is boosted) chance to summon a Gold Balloon instead, which has x2 Capacity and an additional x1.25 Pollen instead.",
+          "gifted": false
+        },
+        {
+          "name": "Gifted Ability: Surprise Party",
+          "description": "Summons a Gold Balloon (+1 every 5 levels) for all players, then causes all Balloons to spawn random ability tokens for a few seconds. Gold Balloons gain bonus pollen (increases with bee level) and transform nearby Bubbles into Gold Bubbles, which collect 50% more pollen and have a chance to spawn Honey Tokens . If you have triggered a Surprise Party within the last 8 minutes, performs \"Inflate Balloons\" instead (always spawns a Gold Balloon). When a Surprise Party is activated, a server wide message will say \"🎉Surprise Balloons from [Player's Display Name].\"",
+          "gifted": true
+        },
+        {
+          "name": "Passive: Balloon Enthusiast",
+          "description": "When converting from Balloons, this bee has x3 convert amount. Additionally, this bee's base attack scales up to x3 with Balloon Blessing .",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Blue Flower Field",
+        "Bamboo Field",
+        "Mountain Top Field",
+        "Coconut Field"
+      ],
+      "dislikes": [],
+      "obtain": "Buoyant Bee is a Blue Mythic bee.",
+      "wikiUpdated": "December 28, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/buoyant-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "14",
+          "energy": "60",
+          "abilities": "Blue Bomb Inflate Balloon Surprise Party (Gifted)",
+          "passives": "Balloon Enthusiast",
+          "gifted": "x1.2 Capacity"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "fuzzy",
+      "name": "Fuzzy Bee",
+      "slug": "fuzzy-bee",
+      "rarity": "Mythic",
+      "color": "Colorless",
+      "event": false,
+      "description": "This unkempt ball of fluff is actually a bee. Its fur aids in the pollination of flowers.",
+      "energy": 50.0,
+      "energyUnlimited": false,
+      "speed": 11.9,
+      "attack": 3.0,
+      "gatherAmount": 100.0,
+      "gatherSeconds": 6.0,
+      "convertAmount": 40.0,
+      "convertSeconds": 6.0,
+      "giftedHiveBonus": "x1.1 Bomb Power",
+      "ownedStatModifiers": "+150% Energy, -15% Movespeed, -50% gather and convert speed, -40 Convert Amount, +90 Gather Amount, +2 Attack .",
+      "abilities": [
+        {
+          "name": "Fuzz Bombs",
+          "description": "Spawns 2 (+1 every 5 bee lvls) fuzz bombs that wander the Field for 8 seconds. Catching them collects pollen and Pollinates nearby Flowers . The amount of pollen collected scales with buzz bomb multipliers and bee Level.",
+          "gifted": false
+        },
+        {
+          "name": "Buzz Bomb+",
+          "description": "Collects 7 pollen from 29 surrounding flowers (+10% pollen per Level). This combined with other bombs will increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Gifted Ability: Pollen Haze",
+          "description": "Summons a yellow haze over the field for 30s that pollinates up to 30 random flowers every second and improves flower growth rate. Bomb Tokens within the haze are automatically collected and pollinate flowers. If there has been a Pollen Haze over the field within the last 3 minutes, this summons fuzz bombs instead.",
+          "gifted": true
+        },
+        {
+          "name": "Passive: Fuzzy Coat",
+          "description": "This bee may pollinate up to 5 nearby flowers (9 if gifted) every time it gathers. Pollinated flowers are temporarily upgraded to grant and store more pollen and grow faster. Lower tier flowers have a higher chance of being pollinated.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Pineapples",
+      "likes": [
+        "Dandelion Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Pepper Patch"
+      ],
+      "obtain": "Fuzzy Bee is a Colorless Mythic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "11.9",
+          "energy": "50",
+          "abilities": "Buzz Bomb+ Fuzz Bombs Pollen Haze (Gifted)",
+          "passives": "Fuzzy Coat",
+          "gifted": "x1.1 Bomb Power"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "precise",
+      "name": "Precise Bee",
+      "slug": "precise-bee",
+      "rarity": "Mythic",
+      "color": "Red",
+      "event": false,
+      "description": "This sharpshooting bee is always on point and expects the same of you.",
+      "energy": 40.0,
+      "energyUnlimited": false,
+      "speed": 11.2,
+      "attack": 8.0,
+      "gatherAmount": 20.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+3% Super-Crit Chance",
+      "ownedStatModifiers": "+7 Attack, -20% Movespeed, +10 Gather Amount, +100% Energy, +5% Critical Chance, +3% Super-Crit Chance.",
+      "abilities": [
+        {
+          "name": "Target Practice",
+          "description": "Causes the bee to fly into the air and project 3 targets on the field for a few seconds. Running on a target activates it. When all 3 targets are activated, this collects all ability tokens and grants a stack of Precision , which grants +2% Super-Crit Chance for 60s and stacks up to 10 times. Super-Crits can only occur for Critical hits and gain x2 power and 100% Instant Conversion . After a few seconds, any target activated will generate a Focus token and be shot, collecting pollen equal to double this bee's attack (+10% per Level",
+          "gifted": false
+        },
+        {
+          "name": "1",
+          "description": ") from 29 Flowers . With Flame Heat, the shots gain up to x4 Pollen and up to 50% instant conversion. Any unactivated target spawns a Red Boost token instead. If the player is shot while standing on a target, this collects all ability tokens and consumes your Flame Heat to instantly convert Pollen in your bag, with half turning into Honey Tokens. The amount converted is equal to 50% of your Convert Total + 10x this bee's convert amount and scales up to x10 with the Flame Heat consumed and up to x3 with your current field's boost stacks. If Gifted: When only the farthest target is activated, it will summon a Precise Mark which grants +7% Critical Chance and Super-Crit Chance and stacks up to 3 times. If the player collects a Target Practice token that is outside the field, they will immediately be granted either the Precision or the Focus buff. The chances of getting Precision buff are 20%, and 80% for Focus buff.",
+          "gifted": false
+        },
+        {
+          "name": "Passive: Sniper",
+          "description": "When fighting mobs, this bee uses slow, long ranged shots that are more accurate and deal x2 damage. The accuracy is calculated as if the bee was 1 level higher (2 if gifted), and it can never be below 5%. If the shot is a Critical Hit , the reload time after shots is reduced by 50%. If it's a Super-Crit, it's reduced by 75%.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Mountain Top Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Bamboo Field",
+        "Pine Tree Forest"
+      ],
+      "obtain": "Precise Bee is a Red Mythic bee.",
+      "wikiUpdated": "December 22, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/precise-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "8",
+          "speed": "11.2",
+          "energy": "40",
+          "abilities": "Target Practice",
+          "passives": "Sniper",
+          "gifted": "+3% Super-Crit Chance"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "spicy",
+      "name": "Spicy Bee",
+      "slug": "spicy-bee",
+      "rarity": "Mythic",
+      "color": "Red",
+      "event": false,
+      "description": "Some like it hot - this bee likes it scorching. Even the honey it makes is spicy.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 5.0,
+      "gatherAmount": 14.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 300.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "+25% Flame Duration",
+      "ownedStatModifiers": "+220 Convert Amount, +50% Convert Speed, +4 Gather Amount, +4 Attack .",
+      "abilities": [
+        {
+          "name": "Inferno",
+          "description": "Summons a ring of 6 flames , then summons 2 Fire Bees that last for 15s (+1s per Level) with levels equal to 2 less than this bee's level. If Gifted, each Fire Bee has a 10% (+1% per Level) chance of being Gifted as well. However, the gifted Fire Bees from inferno DO NOT grant their gifted hive bonus.",
+          "gifted": false
+        },
+        {
+          "name": "Rage",
+          "description": "Grants your bees +1 attack for 45s. Stacks up to 4 times.",
+          "gifted": false
+        },
+        {
+          "name": "Gifted Ability: Flame Fuel",
+          "description": "For 15 seconds, Spicy Bee tosses oil into any flames that spawn, causing them to last 50% longer and instantly convert 50k pollen and (10 + 5 per Field Boost stack)% of your Hive's Convert Amount . Unless converted to a dark flame , Spicy Bee won't throw oil into flames currently on the field.",
+          "gifted": true
+        },
+        {
+          "name": "Passive: Steam Engine",
+          "description": "This bee's Movespeed and gather speed drastically increases up to 100% with Flame Heat .",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Strawberries",
+      "likes": [
+        "Pepper Patch"
+      ],
+      "dislikes": [
+        "Stump Field"
+      ],
+      "obtain": "Spicy Bee is a Red Mythic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "5",
+          "speed": "14",
+          "energy": "20",
+          "abilities": "Rage Inferno Flame Fuel (Gifted)",
+          "passives": "Steam Engine",
+          "gifted": "+25% Flame Duration"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "tadpole",
+      "name": "Tadpole Bee",
+      "slug": "tadpole-bee",
+      "rarity": "Mythic",
+      "color": "Blue",
+      "event": false,
+      "description": "A tiny amphibious bee who wants to become a frog when it grows up.",
+      "energy": 10.0,
+      "energyUnlimited": false,
+      "speed": 11.2,
+      "attack": 1.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 6.0,
+      "convertAmount": 120.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+25% Bubble Duration",
+      "ownedStatModifiers": "+40 Convert Amount, -20% Movespeed, -50% Gather Speed, and Energy .",
+      "abilities": [
+        {
+          "name": "Blue Boost",
+          "description": "Grants x1.2 pollen from Blue Flowers for 15 seconds. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Summon Frog",
+          "description": "Summons a frog that lasts for 20s (+2s per Level). Frogs can make bubbles after every few hops, or after collecting a token with their tongue. They also attack nearby enemies with attack equal to 5x this bee's attack. If Gifted, this has a 10% (+2% per Level) chance to summon a Gifted Frog instead, which has increased tongue range, Token gathering and attack speed, 50% more attack, has a chance to summon golden bubbles , and can hit balloons with its tongue to convert pollen to Honey Tokens.",
+          "gifted": false
+        },
+        {
+          "name": "Gifted Ability: Baby Love",
+          "description": "Grants x2 pollen and +50% Loot Luck for 30 seconds. Loot Luck increases your chance of obtaining prizes from defeating enemies.",
+          "gifted": true
+        },
+        {
+          "name": "Passive:\nGathering Bubbles+",
+          "description": "65% chance (85% if Gifted) to spawn a Bubble when gathering. If any player touches it, it pops, collecting 4 Red/6 White/8 Blue pollen (+15% per Gifted blue bee type, +5% per bee level) from 29 nearby flowers and causing them to replenish.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": "Blueberries",
+      "likes": [
+        "Pine Tree Forest",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "obtain": "Tadpole Bee is a Blue Mythic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/tadpole-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "11.2",
+          "energy": "10",
+          "abilities": "Blue Boost Baby Love (Gifted) Summon Frog",
+          "passives": "Gathering Bubbles+",
+          "gifted": "+25% Bubble Duration"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "vector",
+      "name": "Vector Bee",
+      "slug": "vector-bee",
+      "rarity": "Mythic",
+      "color": "Colorless",
+      "event": false,
+      "description": "A bee brought to life by an extremely complex trigonometric equation.",
+      "energy": 45.6,
+      "energyUnlimited": false,
+      "speed": 16.24,
+      "attack": 5.0,
+      "gatherAmount": 18.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 144.0,
+      "convertSeconds": 2.72,
+      "giftedHiveBonus": "+15% Mark Duration",
+      "ownedStatModifiers": "+4 Attack, +8 Gather Amount, +16% Movespeed, +32% Convert Speed, +64 Convert Amount, +128% Energy .",
+      "abilities": [
+        {
+          "name": "Pollen Mark+",
+          "description": "Marks a large random area on the Field for 8 seconds (+0.25s per Level) that increases all pollen by 50% while that player stands in it. Stacks up to 3 times.",
+          "gifted": false
+        },
+        {
+          "name": "Triangulate",
+          "description": "Draws a triangle between the player, the bee, and the token. After 3s, it collects Ability tokens and 10 pollen (+2 per Level) from all Flowers inside. All Marks within the triangle increase the pollen by 50%. If the triangle contains a Pollen Mark, it gains x2 White pollen. If the triangle contains a Honey Mark or Festive Mark, it gains 50% instant conversion. If the triangle contains a Precise Mark, it always deals critical hits.",
+          "gifted": false
+        },
+        {
+          "name": "Gifted Ability: Mark Surge",
+          "description": "Causes all of the player's active Marks to collect 7 Pollen (+10% per Level) from all flowers in their radius. Extends the duration of the Marks by 1s (+0.1s per Level). Each mark can perform up to 5 surges. When a Honey Mark or Festive Mark surges, the Pollen is Instantly Converted. When a Precise Mark surges, it always does Critical Hits.",
+          "gifted": true
+        }
+      ],
+      "favoriteTreat": "Sunflower Seeds",
+      "likes": [
+        "Spider Field",
+        "Coconut Field"
+      ],
+      "dislikes": [
+        "Pineapple Patch"
+      ],
+      "obtain": "Vector Bee is a Colorless Mythic bee.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "5",
+          "speed": "16.24",
+          "energy": "45.6",
+          "abilities": "Pollen Mark+ Triangulate Mark Surge (Gifted)",
+          "passives": "-",
+          "gifted": "+15% Mark Duration"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "bear",
+      "name": "Bear Bee",
+      "slug": "bear-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "A friendly bee who periodically transforms you into a bear!",
+      "energy": 35.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 5.0,
+      "gatherAmount": 15.0,
+      "gatherSeconds": 2.0,
+      "convertAmount": 200.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "+10% Pollen",
+      "ownedStatModifiers": "+75% Energy, +50% gather and convert speed, +5 Gather Amount, +120 Convert Amount, +4 Attack .",
+      "abilities": [
+        {
+          "name": "Bear Morph",
+          "description": "Transforms you into a random bear! Grants ×2 Pollen and boosts Speed and Jump Power . If Gifted, has a 20% chance to transform the player into a rare bear that gives special boosts (either Mother Bear , which gives x2.5 Pollen and an additional x1.5 Pollen from Bee Gathering or Science Bear , which adds +1 Conversion Link).",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Pumpkin Patch",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Blue Flower Field"
+      ],
+      "obtain": "Bear Bee is a Colorless Event bee. You can get this bee by redeeming a Bear Bee Voucher, which can be obtained by purchasing in the Robux Shop for 800 Robux, from trading, as an incredibly rare drop from Tunnel Bear and very rarely from the Retro Swarm Challenge.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/bear-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "5",
+          "speed": "14",
+          "energy": "35",
+          "abilities": "Bear Morph",
+          "passives": "-",
+          "gifted": "+10% Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt Bee",
+      "slug": "cobalt-bee",
+      "rarity": "Event",
+      "color": "Blue",
+      "event": true,
+      "description": "",
+      "energy": 35.0,
+      "energyUnlimited": false,
+      "speed": 18.2,
+      "attack": 7.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 140.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "+15% Instant Blue Conversion",
+      "ownedStatModifiers": "+75% Energy, +30% Movespeed, +25% Convert Speed, +60 Convert Amount, 10% Instant Conversion, +6 Attack, 5% Critical Chance .",
+      "abilities": [
+        {
+          "name": "Blue Pulse",
+          "description": "Fires a pulse that hops between your blue bees, collecting pollen around them (+10% per Level). Power increases with each hop. If you own a Crimson Bee, fires a Red Pulse as well. If Gifted, the pulse also causes bees to instantly convert pollen equal to 25% of the bee's Convert Amount (+25% per Field Boost stack).",
+          "gifted": false
+        },
+        {
+          "name": "Blue Bomb Sync",
+          "description": "Grants 10% Blue Pollen and Instant Blue Conversion allows Blue Bombs to collect from white Flowers for 30 sec. If red bomb sync is active, this applies to red flowers as well.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Clover Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Pineapple Patch"
+      ],
+      "obtain": "Cobalt Bee is a Blue Event bee. It can be obtained by purchasing a Cobalt Bee Egg in the Ticket Tent for 250 Tickets. Its abilities are enhanced when Crimson Bee is also in the hive.",
+      "wikiUpdated": "November 29, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/cobalt-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "6",
+          "speed": "18.2",
+          "energy": "35",
+          "abilities": "Blue Pulse Blue Bomb Sync",
+          "passives": "-",
+          "gifted": "+15% Instant Blue Conversion"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson Bee",
+      "slug": "crimson-bee",
+      "rarity": "Event",
+      "color": "Red",
+      "event": true,
+      "description": "",
+      "energy": 35.0,
+      "energyUnlimited": false,
+      "speed": 18.2,
+      "attack": 7.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 140.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "+15% Instant Red Conversion",
+      "ownedStatModifiers": "+75% Energy, +30% Movespeed, +25% Convert Speed, +60 Convert Amount, 10% Instant Conversion, +6 Attack, 5% Critical Chance .",
+      "abilities": [
+        {
+          "name": "Red Pulse",
+          "description": "Fires a pulse that hops between your red bees, collecting pollen around them (+10% per level). Power increases with each hop. If you own Cobalt Bee, fires a Blue Pulse as well. If Gifted, the pulse also causes bees to instantly convert pollen equal to 25% of the bee's Convert Amount (+25% per Field Boost stack).",
+          "gifted": false
+        },
+        {
+          "name": "Red Bomb Sync",
+          "description": "Grants 10% Red Pollen and Instant Red Conversion and allows Red Bombs to collect from white Flowers for 30 sec. If Blue Bomb Sync is active, applies to blue flowers as well.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Clover Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Pineapple Patch"
+      ],
+      "obtain": "Crimson Bee is a Red Event Bee. It can be obtained by purchasing a Crimson Bee Egg in the Ticket Tent for 250 Tickets. Its abilities are enhanced when Cobalt Bee is also in the hive.",
+      "wikiUpdated": "November 27, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/crimson-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "6",
+          "speed": "18.2",
+          "energy": "35",
+          "abilities": "Red Pulse Red Bomb Sync",
+          "passives": "-",
+          "gifted": "+15% Instant Red Conversion"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "digital",
+      "name": "Digital Bee",
+      "slug": "digital-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "A virtual bee with malfunctioning AI. It corrupts the game itself.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 11.9,
+      "attack": 1.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+1% Ability Duplication Chance",
+      "ownedStatModifiers": "-15% Movespeed, +10% Critical Chance, up to +1000 Convert Amount, up to +125 Gather Amount, up to +15 Attack, up to +25% Ability Rate",
+      "abilities": [
+        {
+          "name": "Glitch",
+          "description": "Corrupts the Field you're in for 20s (+1s per Level), granting collected Ability Tokens a chance to be duplicated (or \"Duped\"). Duped Tokens hover over the field for a duration equal to the lifespan of the original Ability Token x2 (+5% per Digital Bee Level). Standing beneath a Duped Token for 1s causes it to activate. Increasing a field's Corruption increases the chance for abilities to be duplicated (8%-20%) and boosts the pollen collection and Instant Conversion of Duped Abilities (x1.1 - x3 Pollen from Duped Abilities, 20%-90% IC from Duped Abilities). Enhancing Digital Bee with Drives causes this ability to grant more Corruption: Colored Drives increase the Corruption of fields with matching flowers while Glitched Drives increase the Corruption of all fields. While this is active, Digital Bee will occasionally spawn ☺︎ Tokens . Activating a ☺︎ token temporarily increases the field's Corruption, causes all Duped Tokens to be activated, and collects pollen equal to 50% of Digital Bee's gather amount from a random arrangement of flowers, then multiplies the Pollen collected by +50% per Duped Token collected with 50% being instantly converted. The flowers are stamped for 10s, granting them a x2 pollen multiplier. The stamped flowers also come in a \"☺\", \"&\", \"?\", \"*\", or \"~\" shape. The frequency of ☺︎ tokens increases with the number of Glitched Drives Digital Bee has been enhanced with.",
+          "gifted": false
+        },
+        {
+          "name": "Mind Hack",
+          "description": "Hacks the minds of up to 3 nearby enemies (+1 per every 3 lvls), stunning them for 3s (+0.1s per lvl). While hacked, the enemies take 25% more damage (+0.1% per Glitched Drive Digital Bee has been enhanced with). Hacking is only half as effective against bosses. If in a field, this also spawns a ☺︎ token .",
+          "gifted": false
+        },
+        {
+          "name": "Gifted Ability: Map Corruption",
+          "description": "Digital Bee corrupts a random field by a small amount for all players for 3 minutes (+15s per lvl). The amount of Corruption is increased by the number of Drives Digital Bee has been enhanced with up to 300 corruption (other players receive 1/3 of the corruption). Fields with more flowers matching the color of the most recent colored Drive you've used are more likely to be selected. If your most recent Drive is a Glitched Drive, the field is completely random but gains 25% more Corruption.",
+          "gifted": true
+        },
+        {
+          "name": "Passive: Drive Expansion",
+          "description": "Using a Drive while this bee is active in Robo Bear's Challenge corrupts the field you're standing in by an amount proportional to the number of flowers that match the Drive's color (Glitched Drives corrupt all fields equally). Additionally, it permanently enhances this bee, increasing the Corruption of its abilities and granting it the following stats: - Red Drive: +0.03 Attack - Blue Drive: +2 Convert Amount - White Drive: +0.25 Gather Amount - Glitched Drive: +0.05% Ability Rate Every 10 Glitched Drives Enhancements also grants a Hive Bonus of +0.03% Ability Duplication Chance. Digital Bee can be enhanced with up to 500 of each type of Drive. You can view the number of enhancements by clicking on Digital Bee's hive slot . Upon maxing out with all 2000 Drives, Digital Bee gains +10 Movespeed and grants a Hive Bonus of +0.5% Ability Duplication Chance.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Dandelion Field",
+        "Mountain Top Field",
+        "Coconut Field"
+      ],
+      "dislikes": [
+        "Pine Tree Forest"
+      ],
+      "obtain": "Digital Bee is a Colorless Event bee that hatches out of a Digital Bee egg, which is available in the Robo Bear's Shop for 7,777,777 Honey, 5 Red Drives, 5 Blue Drives, 5 White Drives, and 5 Glitched Drives. It also requires the player to unlock (not equip) the Diamond Cog Amulet to unlock crafting it. If Digital Bee is already owned, 1,000 Tickets will be granted instead.",
+      "wikiUpdated": "December 7, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/digital-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "11.9",
+          "energy": "20",
+          "abilities": "Glitch Mind Hack Map Corruption (Gifted)",
+          "passives": "Drive Expansion",
+          "gifted": "+1% Ability Duplication Chance"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "festive",
+      "name": "Festive Bee",
+      "slug": "festive-bee",
+      "rarity": "Event",
+      "color": "Red",
+      "event": true,
+      "description": "A jolly bee who loves giving gifts! It's purely motivated by the joy of others.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 16.1,
+      "attack": 1.0,
+      "gatherAmount": 40.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 150.0,
+      "convertSeconds": 1.0,
+      "giftedHiveBonus": "x1.25 Convert Rate at Hive",
+      "ownedStatModifiers": "+20% Movespeed, +30 Gather Amount, +70 Convert Amount, +75% Convert Speed .",
+      "abilities": [
+        {
+          "name": "Festive Gift",
+          "description": ": Grants random gifts including Treats , honey, and \" Festive Blessing \" to all players on the server. Gifts are improved with Level . A message will appear saying \" 🎁 Festive Gifts from [Player's Display Name]! 🎁 \". If Gifted, can grant rarer gifts and \" Beesmas Cheer \".",
+          "gifted": false
+        },
+        {
+          "name": "Honey Mark",
+          "description": ": Marks a random area on the field for 7 seconds (+0.2s per level) that grants 2 Conversion Links and x1.25 Convert Rate while you stand in it. Stacks up to 3 times.",
+          "gifted": false
+        },
+        {
+          "name": "Red Bomb+",
+          "description": ": Collects 10 pollen from 29 surrounding red Flowers (+10% pollen per level). You can combo with other bombs to increase power.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Mountain Top Field",
+        "Mushroom Field",
+        "Pine Tree Forest"
+      ],
+      "dislikes": [
+        "Blue Flower Field"
+      ],
+      "obtain": "Festive Bee is a Red Event bee. It can be purchased in the Ticket Tent for 500 Tickets.",
+      "wikiUpdated": "December 24, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/festive-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "1",
+          "speed": "16.1",
+          "energy": "20",
+          "abilities": "Honey Mark Red Bomb+ Festive Gift Festive Mark (Festive Wreath)",
+          "passives": "-",
+          "gifted": "x1.25 Convert Rate at Hive"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "gummy",
+      "name": "Gummy Bee",
+      "slug": "gummy-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "A squishy bee who's sweet as sugar. Covers flowers in goo to grant you bonus honey!",
+      "energy": 50.0,
+      "energyUnlimited": false,
+      "speed": 14.0,
+      "attack": 3.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 700.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+5% Honey Per Pollen",
+      "ownedStatModifiers": "+150% Energy, +620 Convert Amount, +2 Attack .",
+      "abilities": [
+        {
+          "name": "Gumdrop Barrage",
+          "description": "Launches Gumdrops in a large area, covering the field in goo. Flowers covered in goo grant bonus Honey that increases with the size of the Goo puddle.",
+          "gifted": false
+        },
+        {
+          "name": "Glob",
+          "description": "Covers 49 surrounding flowers in goo. If gifted, covers 81 Flowers instead.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Pineapple Patch",
+        "Mountain Top Field",
+        "Stump Field"
+      ],
+      "dislikes": [
+        "Pumpkin Patch"
+      ],
+      "obtain": "Gummy Bee is a Colorless Event bee. It can be purchased for 2,500 Gumdrops from the Gummy Bee Egg Claim.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "14",
+          "energy": "50",
+          "abilities": "Glob Gumdrop Barrage",
+          "passives": "-",
+          "gifted": "+5% Honey Per Pollen"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "photon",
+      "name": "Photon Bee",
+      "slug": "photon-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "An entity made of pure light temporarily taking on the form of a bee.",
+      "energy": null,
+      "energyUnlimited": true,
+      "speed": 21.0,
+      "attack": 4.0,
+      "gatherAmount": 20.0,
+      "gatherSeconds": 2.0,
+      "convertAmount": 240.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "+5% Instant Conversion",
+      "ownedStatModifiers": "+50% Movespeed, +50% gather and convert speed, +10 Gather Amount, +160 Convert Amount, +20% Instant Conversion, +3 Attack . Doesn't require Sleep .",
+      "abilities": [
+        {
+          "name": "Beamstorm",
+          "description": "Fires 25 (+2 per lvl) yellow (white if gifted) beams from the sky which collect and double ALL pollen from Flowers they hit. If Gifted, Beamstorm collects x1.5 more white pollen for a total of x3 white pollen and ALL pollen is instantly converted.",
+          "gifted": false
+        },
+        {
+          "name": "Haste",
+          "description": "Grants +10% Player Movespeed for 20 seconds. Stacks up to 10 times.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Pineapple Patch",
+        "Pumpkin Patch"
+      ],
+      "dislikes": [
+        "Clover Field"
+      ],
+      "obtain": "Photon Bee is a Colorless Event bee that hatches out of a Photon Bee Egg, which is available in the Ticket Tent for 500 Tickets.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/photon-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "21",
+          "energy": "Unlimited",
+          "abilities": "Haste Beamstorm",
+          "passives": "-",
+          "gifted": "+5% Instant Conversion"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "puppy",
+      "name": "Puppy Bee",
+      "slug": "puppy-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "A playful bee who only cares about two things, its tennis ball and you!",
+      "energy": 40.0,
+      "energyUnlimited": false,
+      "speed": 16.1,
+      "attack": 2.0,
+      "gatherAmount": 25.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 280.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "+20% Bond from Treats",
+      "ownedStatModifiers": "+100% Energy, +15% Movespeed, +15 Gather Amount, +200 Convert Amount, +1 Attack .",
+      "abilities": [
+        {
+          "name": "Fetch",
+          "description": "Creates a ball that collects tokens and increases pollen by 100% (+15% per Level ) as you and Puppy Bee kick it to each other. Collection increases per kick. Combo hits to win Treats .",
+          "gifted": false
+        },
+        {
+          "name": "Puppy Love",
+          "description": "Increases your bond with up to 10 nearby bees by 60 (+20 per lvl). Grants +10% Bee Movespeed and +50% Bee Gather Amount for 10 seconds (+1s per lvl).",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Clover Field",
+        "Pumpkin Patch"
+      ],
+      "dislikes": [
+        "Rose Field"
+      ],
+      "obtain": "Puppy Bee is a Colorless Event bee. It hatches out of a Puppy Bee Egg, which is available in the Ticket Tent for 500 Tickets.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/puppy-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "2",
+          "speed": "16.1",
+          "energy": "40",
+          "abilities": "Puppy Love Fetch / Reindeer Fetch (Reindeer Antlers) Focus (Reindeer Antlers)",
+          "passives": "-",
+          "gifted": "+20% Bond From Treats"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "tabby",
+      "name": "Tabby Bee",
+      "slug": "tabby-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "This affectionate bee was raised by cats. It becomes a better worker as it warms up to you.",
+      "energy": 28.0,
+      "energyUnlimited": false,
+      "speed": 16.1,
+      "attack": 4.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 160.0,
+      "convertSeconds": 3.0,
+      "giftedHiveBonus": "+50% Critical Power",
+      "ownedStatModifiers": "+40% Energy, +15% Movespeed, +25% Convert Speed, +3 Attack, up to +1680 Convert Amount, up to +100 Gather Amount .",
+      "abilities": [
+        {
+          "name": "Scratch",
+          "description": "Collects 7 (+1 per lvl) Pollen from 3 lines of 4 Flowers . If Gifted, Scratch always does Critical hits.",
+          "gifted": false
+        },
+        {
+          "name": "Tabby Love",
+          "description": "Permanently grants Tabby Bee +1% Gather Amount, Convert Amount, and pollen from Scratch. Stacks up to 1,000 times. If at max stacks, Tabby Love grants Tabby Blessing, giving +1% Critical Chance and +25% Critical Power for 20 seconds (+2s per level). If Gifted, it grants Tabby Blessing+, which adds +1% Super-Crit Chance as well.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Spider Field",
+        "Clover Field"
+      ],
+      "dislikes": [
+        "Cactus Field"
+      ],
+      "obtain": "Tabby Bee is a Colorless Event bee that hatches out of a Tabby Bee Egg, which is currently available in the Ticket Tent for 500 Tickets.",
+      "wikiUpdated": "September 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "4",
+          "speed": "16.1",
+          "energy": "28",
+          "abilities": "Scratch Tabby Love",
+          "passives": "-",
+          "gifted": "+50% Critical Power"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "vicious",
+      "name": "Vicious Bee",
+      "slug": "vicious-bee",
+      "rarity": "Event",
+      "color": "Blue",
+      "event": true,
+      "description": "This cold-blooded bee takes great pleasure in inflicting pain.",
+      "energy": 50.0,
+      "energyUnlimited": false,
+      "speed": 17.5,
+      "attack": 9.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 4.0,
+      "convertAmount": 80.0,
+      "convertSeconds": 4.0,
+      "giftedHiveBonus": "-15% Mob Respawn Time",
+      "ownedStatModifiers": "+150% Energy, +25% Movespeed, +8 Attack .",
+      "abilities": [
+        {
+          "name": "Impale",
+          "description": "Summons spikes (1 per level) to damage enemies equal to 5% of their current health (Increased by Vicious Bee's attack. [Reduced damage if larger than 1000]). Creates a honey token per enemy hit (worth 50 honey plus 50 per bee level). Multiple spikes on the same target deal less damage. Impale can damage mobs that target other players but will not target other players' Tunnel Bear , King Beetle , Stump Snail , or Coconut Crab . If gifted, Impale has +1 level of accuracy.",
+          "gifted": false
+        },
+        {
+          "name": "Blue Bomb+",
+          "description": "Collects 10 pollen from 29 surrounding blue Flowers (+10% pollen per Level). Combo with other bombs to increase power.",
+          "gifted": false
+        },
+        {
+          "name": "Passive: Stinger Seeker",
+          "description": "Having this bee in your hive reduces the Ticket Cost of Stingers by 2 (3 if Gifted). Additionally, it increases the Stingers received from defeating Brambles and from the Rosebud by approximately 50% (100% if Gifted). Mob Normal respawn time Reduced respawn time Difference Ladybug/Rhino Beetle 5:00 4:15 0:45 Mantis/Scorpion 20:00 17:00 3:00 Spider/Cave Monster/Commando Chick 30:00 25:30 4:30 Werewolf 60:00 51:00 9:00 King Beetle 24:00:00 20:24:00 3:36:00 Coconut Crab 36:00:00 30:36:00 5:24:00 Tunnel Bear 48:00:00 40:48:00 7:12:00 Stump Snail 96:00:00 81:36:00 14:24:00",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Cactus Field",
+        "Rose Field"
+      ],
+      "dislikes": [
+        "Dandelion Field"
+      ],
+      "obtain": "Vicious Bee is a Blue Event bee. It can be claimed for 250 Stingers at the Vicious Bee Egg Claim.",
+      "wikiUpdated": "December 25, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "8",
+          "speed": "17.5",
+          "energy": "50",
+          "abilities": "Blue Bomb+ Impale",
+          "passives": "-",
+          "gifted": "-15% Monster Respawn Time"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    },
+    {
+      "id": "windy",
+      "name": "Windy Bee",
+      "slug": "windy-bee",
+      "rarity": "Event",
+      "color": "Colorless",
+      "event": true,
+      "description": "An ethereal bee as powerful and unpredictable as the weather.",
+      "energy": 20.0,
+      "energyUnlimited": false,
+      "speed": 19.6,
+      "attack": 4.0,
+      "gatherAmount": 10.0,
+      "gatherSeconds": 3.0,
+      "convertAmount": 180.0,
+      "convertSeconds": 2.0,
+      "giftedHiveBonus": "+15% Instant White Conversion , x2 Boosts From Clouds",
+      "ownedStatModifiers": "+40% Movespeed, +50% Convert Speed, +25% Gather Speed, +100 Convert Amount, +3 Attack .",
+      "abilities": [
+        {
+          "name": "White Boost",
+          "description": "Grants x1.2 pollen from White Flowers for 15s. Stacks up to 10 times.",
+          "gifted": false
+        },
+        {
+          "name": "Rain Cloud",
+          "description": "Summons a Cloud in a different field that lasts for 60s (+10s per level). Clouds make flowers grow and grant +25% Pollen and 10% Unique Instant Conversion to nearby players (50% Pollen and 20% Unique IC if the player has a gifted Windy Bee). If another player's Windy Bee spawns a cloud in the field the player is on, a message will appear announcing \" 🌧️ [Username]'s Windy Bee summoned a Cloud in this field. 🌧️ \"",
+          "gifted": false
+        },
+        {
+          "name": "Tornado",
+          "description": "Consumes your \" Haste \" stacks to summon a Tornado which damages enemies and collects Tokens and Pollen as it roams the field. Lifespan, speed, and damage are increased by the number of Haste stacks spent and bee level.",
+          "gifted": false
+        }
+      ],
+      "favoriteTreat": null,
+      "likes": [
+        "Dandelion Field",
+        "Coconut Field"
+      ],
+      "dislikes": [
+        "Bamboo Field",
+        "Strawberry Field"
+      ],
+      "obtain": "Windy Bee is a Colorless Event bee that hatches from a Windy Bee Egg, which can be obtained from donating Cloud Vials after having previously donated a Spirit Petal to the Wind Shrine.",
+      "wikiUpdated": "October 16, 2026",
+      "source": "https://beeswarmsimulatorwiki.com/wiki/windy-bee/",
+      "dataset": {
+        "bssmetaHref": null,
+        "reference": {
+          "attack": "3",
+          "speed": "19.6",
+          "energy": "20",
+          "abilities": "White Boost Rain Cloud Tornado",
+          "passives": "-",
+          "gifted": "+15% Instant White Conversion, x2 Boosts From Clouds"
+        }
+      },
+      "notes": "gatherAmount/convertAmount sont les valeurs affichées au niveau 1 sur le wiki (modificateurs propres de l'abeille inclus)."
+    }
+  ],
+  "mutations": [
+    {
+      "id": "convert-percent",
+      "name": "Conversion amount (%)",
+      "effect": "Increases the bee’s conversion amount by a percentage.",
+      "percent": true,
+      "min": 10,
+      "maxByLevel": [
+        15,
+        16,
+        16,
+        17,
+        17,
+        18,
+        19,
+        19,
+        20,
+        21,
+        21,
+        22,
+        22,
+        23,
+        24,
+        24,
+        25,
+        26,
+        26,
+        27,
+        27,
+        28,
+        29,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "convert-flat",
+      "name": "Conversion amount (+)",
+      "effect": "Adds to the bee’s conversion amount.",
+      "percent": false,
+      "min": 20,
+      "maxByLevel": [
+        40,
+        42,
+        43,
+        45,
+        47,
+        48,
+        50,
+        52,
+        53,
+        55,
+        57,
+        58,
+        60,
+        62,
+        63,
+        65,
+        67,
+        68,
+        70,
+        72,
+        73,
+        75,
+        77,
+        78,
+        80
+      ]
+    },
+    {
+      "id": "attack-percent",
+      "name": "Attack (%)",
+      "effect": "Increases the bee’s attack by a percentage.",
+      "percent": true,
+      "min": 5,
+      "maxByLevel": [
+        10,
+        10,
+        11,
+        11,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        15,
+        15,
+        15,
+        16,
+        16,
+        17,
+        17,
+        17,
+        18,
+        18,
+        19,
+        19,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "attack-flat",
+      "name": "Attack (+)",
+      "effect": "Adds to the bee’s attack.",
+      "percent": false,
+      "min": 1,
+      "maxByLevel": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "gather-percent",
+      "name": "Gather amount (%)",
+      "effect": "Increases the bee’s gather amount by a percentage.",
+      "percent": true,
+      "min": 10,
+      "maxByLevel": [
+        20,
+        20,
+        21,
+        21,
+        22,
+        22,
+        22,
+        23,
+        23,
+        24,
+        24,
+        25,
+        25,
+        25,
+        26,
+        26,
+        27,
+        27,
+        27,
+        28,
+        28,
+        29,
+        29,
+        30,
+        30
+      ]
+    },
+    {
+      "id": "gather-flat",
+      "name": "Gather amount (+)",
+      "effect": "Adds to the bee’s gather amount.",
+      "percent": false,
+      "min": 2,
+      "maxByLevel": [
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Energy (%)",
+      "effect": "Increases the bee’s energy by a percentage.",
+      "percent": true,
+      "min": 10,
+      "maxByLevel": [
+        30,
+        30,
+        31,
+        31,
+        32,
+        32,
+        32,
+        33,
+        33,
+        34,
+        34,
+        35,
+        35,
+        35,
+        36,
+        36,
+        37,
+        37,
+        37,
+        38,
+        38,
+        39,
+        39,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "instant",
+      "name": "Instant conversion",
+      "effect": "Adds instant conversion for the bee.",
+      "percent": true,
+      "min": 8,
+      "maxByLevel": [
+        14,
+        14,
+        14,
+        15,
+        15,
+        15,
+        15,
+        16,
+        16,
+        16,
+        16,
+        17,
+        17,
+        17,
+        18,
+        18,
+        18,
+        18,
+        18,
+        19,
+        19,
+        19,
+        19,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "movespeed",
+      "name": "Move speed",
+      "effect": "Adds to the bee’s move speed.",
+      "percent": false,
+      "min": 2,
+      "maxByLevel": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "id": "critical",
+      "name": "Critical chance",
+      "effect": "Adds critical chance for the bee.",
+      "percent": true,
+      "min": 1,
+      "maxByLevel": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "ability",
+      "name": "Ability rate",
+      "effect": "Increases the bee’s ability rate.",
+      "percent": true,
+      "min": 1,
+      "maxByLevel": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "meta": {
+    "count": 46,
+    "source": "https://beeswarmsimulatorwiki.com/wiki/Bees/",
+    "checkedAt": "2026-12-29"
+  }
+}

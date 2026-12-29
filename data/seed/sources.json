@@ -1,0 +1,1295 @@
+{
+  "sources": [
+    {
+      "id": "wiki.home",
+      "title": "Bee Swarm Simulator Wiki (wiki actuel)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/",
+      "publisher": "beeswarmsimulatorwiki.com",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "Wiki communautaire actif, 709 pages indexées ; remplace le wiki Fandom (403).",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.stats",
+      "title": "Stats (bee stats)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/stats/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-05",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.system",
+      "title": "System Page (player stats)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/system-page/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bond",
+      "title": "Bond",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bond/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-17",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.hive",
+      "title": "Hive",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/hive/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.hive-combo",
+      "title": "Hive Combo",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/hive-combo/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.pollen",
+      "title": "Pollen",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/pollen/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.flowers",
+      "title": "Flowers",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/flowers/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.honey",
+      "title": "Honey",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/honey/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.capacity",
+      "title": "Capacity",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/capacity/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.field-capacity",
+      "title": "Field Capacity",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/field-capacity/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.instant",
+      "title": "Instant Conversion",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/instant-conversion/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.micro",
+      "title": "Micro-Converter",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/micro-converter/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.hpp",
+      "title": "Honey Per Pollen",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/honey-per-pollen/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.crit",
+      "title": "Critical Hits",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/critical-hits/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-27",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.field-boost",
+      "title": "Field Boost",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/field-boost/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.buffs",
+      "title": "Buffs & Debuffs",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/buffs-debuffs/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-16",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.tokens",
+      "title": "Ability Tokens",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/ability-tokens/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-10",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.passives",
+      "title": "Passive Abilities",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/passive-abilities/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-26",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gifted",
+      "title": "Gifted Bee",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/gifted-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.mutation",
+      "title": "Mutation",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/mutation/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.nectar",
+      "title": "Nectar",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/nectar/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-26",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.planter",
+      "title": "Planter",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/planter/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-24",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.puffshroom",
+      "title": "Puffshroom",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/puffshroom/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-10-01",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.star-amulet",
+      "title": "Star Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/star-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.amulet",
+      "title": "Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.moon-amulet",
+      "title": "Moon Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/moon-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.ant-amulet",
+      "title": "Ant Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/ant-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.stick-bug-amulet",
+      "title": "Stick Bug Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/stick-bug-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.shell-amulet",
+      "title": "Shell Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/shell-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.cog-amulet",
+      "title": "Cog Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/cog-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.king-beetle-amulet",
+      "title": "King Beetle Amulet",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/king-beetle-amulet/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.beequip",
+      "title": "Beequip",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/beequip/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.tools",
+      "title": "Tools",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/tools/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bags",
+      "title": "Bags",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bags/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.treats",
+      "title": "Treats",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/treats/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.fields",
+      "title": "Fields",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/fields/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.home",
+      "title": "BSSMeta (base de données et guides 2026)",
+      "url": "https://bssmeta.org/",
+      "publisher": "bssmeta.org",
+      "type": "base de données",
+      "updated": "2026-12-27",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.gear",
+      "title": "Gear and hive slots",
+      "url": "https://bssmeta.org/guides/gear",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-22",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.fields",
+      "title": "Fields and bee gates",
+      "url": "https://bssmeta.org/guides/fields",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-24",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.amulets",
+      "title": "Amulets",
+      "url": "https://bssmeta.org/guides/amulets",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-21",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.planters",
+      "title": "Planters",
+      "url": "https://bssmeta.org/guides/planters",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-24",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.hive-meta",
+      "title": "Hive Meta (recommandations par couleur)",
+      "url": "https://bssmeta.org/guides/hive-meta",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-20",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.hive-combos",
+      "title": "Hive Combos",
+      "url": "https://bssmeta.org/guides/hive-combos",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-12-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.mutations",
+      "title": "Mutations and Gifted bees",
+      "url": "https://bssmeta.org/guides/mutations-gifted",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.boosting",
+      "title": "Boosting",
+      "url": "https://bssmeta.org/guides/boosting",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-21",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.quests",
+      "title": "Quests",
+      "url": "https://bssmeta.org/guides/quests",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-12-01",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.mobs",
+      "title": "Mobs & Bosses",
+      "url": "https://bssmeta.org/guides/mobs",
+      "publisher": "BSSMeta",
+      "type": "base de données",
+      "updated": "2026-11-20",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.progression",
+      "title": "Progression Guide",
+      "url": "https://bssmeta.org/guides/progression",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-24",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.beequips",
+      "title": "Beequips",
+      "url": "https://bssmeta.org/guides/beequips",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-21",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.supreme-star",
+      "title": "Supreme Star Amulet data",
+      "url": "https://bssmeta.org/data/supreme-star.json",
+      "publisher": "BSSMeta",
+      "type": "base de données",
+      "updated": "2026-11-24",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.leveling",
+      "title": "Leveling data",
+      "url": "https://bssmeta.org/data/leveling.json",
+      "publisher": "BSSMeta",
+      "type": "base de données",
+      "updated": "2026-11-21",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee-attack",
+      "title": "Bee Attack",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bee-attack/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-20",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.loot-luck",
+      "title": "Loot Luck",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/loot-luck/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.goo",
+      "title": "Goo",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/goo/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.pollination",
+      "title": "Pollination",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/pollination/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.sprout",
+      "title": "Sprout",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/sprout/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-11",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.sticker",
+      "title": "Sticker",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/sticker/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.sticker-stack",
+      "title": "Sticker Stack",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/sticker-stack/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-21",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.movement-collection",
+      "title": "Movement Collection",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/movement-collection/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.instant-converter",
+      "title": "Instant Converter",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/instant-converter/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.micro-converter",
+      "title": "Micro-Converter",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/micro-converter/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.honeyday-candles",
+      "title": "Honeyday Candles",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/honeyday-candles/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.hive-slot",
+      "title": "Hive Slot",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/hive-slot/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-20",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.nectar-vial",
+      "title": "Nectar Vial",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/nectar-vial/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-10-10",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.bubble-mask",
+      "title": "Bubble Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bubble-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.coconut-belt",
+      "title": "Coconut Belt",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/coconut-belt/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.coconut-canister",
+      "title": "Coconut Canister",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/coconut-canister/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-15",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.crimson-guard",
+      "title": "Crimson Guard",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/crimson-guard/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.dark-scythe",
+      "title": "Dark Scythe",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/dark-scythe/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-18",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.demon-mask",
+      "title": "Demon Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/demon-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-01",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.diamond-mask",
+      "title": "Diamond Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/diamond-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-01",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.fire-mask",
+      "title": "Fire Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/fire-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.gummy-boots",
+      "title": "Gummy Boots",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/gummy-boots/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-01",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.gummy-mask",
+      "title": "Gummy Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/gummy-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.gummyballer",
+      "title": "Gummyballer",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/gummyballer/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-10-01",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.honey-mask",
+      "title": "Honey Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/honey-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.mondo-bbm-mask",
+      "title": "Mondo B.B.M. Mask",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/mondo-bbm-mask/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.petal-wand",
+      "title": "Petal Wand",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/petal-wand/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-21",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.porcelain-port-o-hive",
+      "title": "Porcelain Port-O-Hive",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/porcelain-port-o-hive/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.tide-popper",
+      "title": "Tide Popper",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/tide-popper/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bsswiki.stats",
+      "title": "Stats (BSSwiki.org)",
+      "url": "https://www.bsswiki.org/wiki/Stats",
+      "publisher": "BSSwiki.org",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "Base Critical Power 200 %, stacking additif/multiplicatif, Loot Luck, Ability Rate.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bsswiki.bond",
+      "title": "Bond (BSSwiki.org)",
+      "url": "https://www.bsswiki.org/wiki/Bond",
+      "publisher": "BSSwiki.org",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "« Gather reduced from +10% to +5% on April 5, 2019 ».",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bsswiki.critical",
+      "title": "Critical Hits (BSSwiki.org)",
+      "url": "https://www.bsswiki.org/wiki/Critical_Hits",
+      "publisher": "BSSwiki.org",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "Base 200 % Critical Power, Super-Crit ×2 pollen / +33 % dégâts à 100 % SC Power.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bsswiki.bee-attack",
+      "title": "Bee Attack (BSSwiki.org)",
+      "url": "https://www.bsswiki.org/wiki/Bee_Attack",
+      "publisher": "BSSwiki.org",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "Formule de précision 1 / 2^(niveauMob − niveauAbeille).",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.hive-builds",
+      "title": "Hive builds (Blue / Red / White / Mixed)",
+      "url": "https://bssmeta.org/guides/hive-builds",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-12-27",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "bssmeta.activities",
+      "title": "Activities (Honeyday, Beesmas…)",
+      "url": "https://bssmeta.org/guides/activities",
+      "publisher": "BSSMeta",
+      "type": "guide",
+      "updated": "2026-11-22",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bees-list",
+      "title": "Bees (catalogue wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bees/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-29",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.basic",
+      "title": "Basic Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/basic-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-10-20",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.bomber",
+      "title": "Bomber Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bomber-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.brave",
+      "title": "Brave Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/brave-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.bumble",
+      "title": "Bumble Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bumble-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-21",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.cool",
+      "title": "Cool Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/cool-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.hasty",
+      "title": "Hasty Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/hasty-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.looker",
+      "title": "Looker Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/looker-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-13",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.rad",
+      "title": "Rad Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/rad-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.rascal",
+      "title": "Rascal Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/rascal-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.stubborn",
+      "title": "Stubborn Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/stubborn-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.bubble",
+      "title": "Bubble Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bubble-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.bucko",
+      "title": "Bucko Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bucko-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-11",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.commander",
+      "title": "Commander Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/commander-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.demo",
+      "title": "Demo Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/demo-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.exhausted",
+      "title": "Exhausted Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/exhausted-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.fire",
+      "title": "Fire Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/fire-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.frosty",
+      "title": "Frosty Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/frosty-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.honey",
+      "title": "Honey Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/honey-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.rage",
+      "title": "Rage Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/rage-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.riley",
+      "title": "Riley Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/riley-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-11",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.shocked",
+      "title": "Shocked Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/shocked-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.baby",
+      "title": "Baby Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/baby-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.carpenter",
+      "title": "Carpenter Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/carpenter-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.demon",
+      "title": "Demon Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/demon-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.diamond",
+      "title": "Diamond Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/diamond-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.lion",
+      "title": "Lion Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/lion-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.music",
+      "title": "Music Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/music-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.ninja",
+      "title": "Ninja Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/ninja-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.shy",
+      "title": "Shy Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/shy-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.buoyant",
+      "title": "Buoyant Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/buoyant-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-28",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.fuzzy",
+      "title": "Fuzzy Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/fuzzy-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.precise",
+      "title": "Precise Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/precise-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-22",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.spicy",
+      "title": "Spicy Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/spicy-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.tadpole",
+      "title": "Tadpole Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/tadpole-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.vector",
+      "title": "Vector Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/vector-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.bear",
+      "title": "Bear Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/bear-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.cobalt",
+      "title": "Cobalt Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/cobalt-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-29",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.crimson",
+      "title": "Crimson Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/crimson-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-11-27",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.digital",
+      "title": "Digital Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/digital-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-07",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.festive",
+      "title": "Festive Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/festive-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-24",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.gummy",
+      "title": "Gummy Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/gummy-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.photon",
+      "title": "Photon Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/photon-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.puppy",
+      "title": "Puppy Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/puppy-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.tabby",
+      "title": "Tabby Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/tabby-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.vicious",
+      "title": "Vicious Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/vicious-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-12-25",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.bee.windy",
+      "title": "Windy Bee — fiche abeille (wiki)",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/windy-bee/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-10-16",
+      "note": "Statistiques de base (niveau 1), capacités, Gifted Hive Bonus, préférences de champs, obtention.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.cobalt-guard",
+      "title": "Cobalt Guard — page wiki",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/cobalt-guard/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Page consultée le 29 déc. 2026 ; date de dernière modification de la page non vérifiée individuellement.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.petal-belt",
+      "title": "Petal Belt — page wiki",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/petal-belt/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Page consultée le 29 déc. 2026 ; date de dernière modification de la page non vérifiée individuellement.",
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "wiki.gear.coconut-clogs",
+      "title": "Coconut Clogs — page wiki",
+      "url": "https://beeswarmsimulatorwiki.com/wiki/coconut-clogs/",
+      "publisher": "BSS Wiki",
+      "type": "wiki",
+      "updated": "2026-09-25",
+      "note": "Page consultée le 29 déc. 2026 ; date de dernière modification de la page non vérifiée individuellement.",
+      "checkedAt": "2026-12-29"
+    }
+  ],
+  "meta": {
+    "count": 137,
+    "checkedAt": "2026-12-29"
+  }
+}

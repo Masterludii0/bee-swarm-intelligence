@@ -1,0 +1,1114 @@
+{
+  "amulets": [
+    {
+      "id": "moon",
+      "name": "Moon Amulet",
+      "shortName": "Moon",
+      "type": "generator",
+      "description": "Capacity and a small pool of farming or progression bonuses.",
+      "obtain": "Spend 100 Moon Charms at the Moon Amulet Generator.",
+      "reviewedFor": [
+        "Mixed"
+      ],
+      "targets": {
+        "Mixed": [
+          "Honey Per Pollen",
+          "Bond From Treats"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "Moon",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "+25,000 - +250,000"
+        },
+        {
+          "stat": "Ticket Chance",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Movement Collection",
+          "range": "+1 - +3"
+        },
+        {
+          "stat": "Bond From Treats",
+          "range": "+3% - +10%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+20% - +50%"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Honey Per Pollen",
+          "range": "+2% - +8%"
+        },
+        {
+          "stat": "Instant Conversion",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Bond From Battle",
+          "range": "+5% - +12%"
+        },
+        {
+          "stat": "Pollen From Tools",
+          "range": "+10% - +20%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+10% - +25%"
+        },
+        {
+          "stat": "Pineapple Patch Pollen",
+          "range": "+50% - +150%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "ant",
+      "name": "Ant Amulet",
+      "shortName": "Ant",
+      "type": "challenge",
+      "description": "General conversion and critical stats with color-specific pollen options.",
+      "obtain": "Earn an Ant Challenge score. The score determines the tier.",
+      "reviewedFor": [
+        "Blue",
+        "Mixed"
+      ],
+      "targets": {
+        "Blue": [
+          "Blue Pollen",
+          "White Pollen",
+          "Convert Rate",
+          "Critical Chance",
+          "Critical Power"
+        ],
+        "Mixed": [
+          "Critical Chance",
+          "Critical Power"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "Supreme Ant example",
+      "possibleLines": [
+        {
+          "stat": "Convert Rate",
+          "range": "+90% - +110%"
+        },
+        {
+          "stat": "Player Movespeed",
+          "range": "+2 - +3"
+        },
+        {
+          "stat": "Critical Chance",
+          "range": "+2% - +3%"
+        },
+        {
+          "stat": "Critical Power",
+          "range": "+35% - +50%"
+        },
+        {
+          "stat": "Bee Attack",
+          "range": "+1"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+20% - +30%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+20% - +30%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+20% - +30%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "king-beetle",
+      "name": "King Beetle Amulet",
+      "shortName": "King Beetle",
+      "type": "boss",
+      "description": "Conversion, attack, and pollen bonuses for specific fields.",
+      "obtain": "Obtain it as a possible drop from the King Beetle.",
+      "reviewedFor": [
+        "Mixed"
+      ],
+      "targets": {
+        "Mixed": [
+          "Convert Rate",
+          "Bee Attack"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "King Beetle",
+      "possibleLines": [
+        {
+          "stat": "Convert Rate",
+          "range": "+25% - +100%"
+        },
+        {
+          "stat": "Red Bee Attack",
+          "range": "+0 - +1"
+        },
+        {
+          "stat": "Blue Bee Attack",
+          "range": "+0 - +1"
+        },
+        {
+          "stat": "Bee Attack",
+          "range": "+0 - +1"
+        },
+        {
+          "stat": "Mushroom Field Pollen",
+          "range": "+20% - +100%"
+        },
+        {
+          "stat": "Blue Flower Field Pollen",
+          "range": "+20% - +100%"
+        },
+        {
+          "stat": "Clover Field Pollen",
+          "range": "+20% - +100%"
+        },
+        {
+          "stat": "Strawberry Field Pollen",
+          "range": "+20% - +100%"
+        },
+        {
+          "stat": "Bamboo Field Pollen",
+          "range": "+20% - +100%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "shell",
+      "name": "Shell Amulet",
+      "shortName": "Shell",
+      "type": "boss",
+      "description": "Goo, conversion, and bonuses tied to particular fields.",
+      "obtain": "Defeat the Stump Snail to earn a Shell Amulet.",
+      "reviewedFor": [
+        "Blue",
+        "Red",
+        "White",
+        "Mixed"
+      ],
+      "targets": {
+        "Blue": [
+          "Convert Amount",
+          "Goo Conversion"
+        ],
+        "Red": [
+          "Convert Amount",
+          "Goo Conversion"
+        ],
+        "White": [
+          "Convert Amount",
+          "Goo Conversion",
+          "Spider Field Pollen"
+        ],
+        "Mixed": [
+          "Convert Amount",
+          "Goo Conversion"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "Supreme Shell example",
+      "possibleLines": [
+        {
+          "stat": "Goo",
+          "range": "+11% - +15%"
+        },
+        {
+          "stat": "Honey From Tokens",
+          "range": "+41% - +50%"
+        },
+        {
+          "stat": "Bond From Battle",
+          "range": "+16% - +20%"
+        },
+        {
+          "stat": "Convert Amount",
+          "range": "+21 - +25"
+        },
+        {
+          "stat": "Defense",
+          "range": "+5%"
+        },
+        {
+          "stat": "Pollen From Tools",
+          "range": "+16% - +20%"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+4% - +5%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+32% - +40%"
+        },
+        {
+          "stat": "Goo Conversion",
+          "range": "+8% - +10%"
+        },
+        {
+          "stat": "Stump Field Pollen",
+          "range": "+56% - +65%"
+        },
+        {
+          "stat": "Cactus Field Pollen",
+          "range": "+26% - +30%"
+        },
+        {
+          "stat": "Pineapple Patch Pollen",
+          "range": "+26% - +30%"
+        },
+        {
+          "stat": "Pumpkin Patch Pollen",
+          "range": "+26% - +30%"
+        },
+        {
+          "stat": "Dandelion Field Pollen",
+          "range": "+26% - +30%"
+        },
+        {
+          "stat": "Clover Field Pollen",
+          "range": "+26% - +30%"
+        },
+        {
+          "stat": "Spider Field Pollen",
+          "range": "+26% - +30%"
+        },
+        {
+          "stat": "Sunflower Field Pollen",
+          "range": "+26% - +30%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "stick-bug",
+      "name": "Stick Bug Amulet",
+      "shortName": "Stick Bug",
+      "type": "challenge",
+      "description": "Capacity, conversion, and options for bee attack or pollen.",
+      "obtain": "Earn a qualifying score and Stick Bug level in the Stick Bug Challenge.",
+      "reviewedFor": [
+        "Red",
+        "White"
+      ],
+      "targets": {
+        "Red": [
+          "Red Pollen",
+          "Bee Attack"
+        ],
+        "White": [
+          "White Pollen",
+          "Bee Attack",
+          "Honey From Tokens"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "Diamond Stick example",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "+200,000 - +300,000"
+        },
+        {
+          "stat": "Convert Rate",
+          "range": "x1.2 - x1.25"
+        },
+        {
+          "stat": "Pollen From Tools",
+          "range": "+15% - +20%"
+        },
+        {
+          "stat": "Monster Respawn Time",
+          "range": "+5% - +10%"
+        },
+        {
+          "stat": "Bond From Battle",
+          "range": "+8% - +15%"
+        },
+        {
+          "stat": "Bee Attack",
+          "range": "+1"
+        },
+        {
+          "stat": "Red Bee Attack",
+          "range": "+1"
+        },
+        {
+          "stat": "Blue Bee Attack",
+          "range": "+1"
+        },
+        {
+          "stat": "Red Bee Attack",
+          "range": "+2"
+        },
+        {
+          "stat": "Blue Bee Attack",
+          "range": "+2"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+8% - +10%"
+        },
+        {
+          "stat": "Honey From Tokens",
+          "range": "+81% - +100%"
+        },
+        {
+          "stat": "Bee Attack",
+          "range": "+9% - +10%"
+        },
+        {
+          "stat": "Blue Bomb Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Red Bomb Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Buzz Bomb Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Bomb Pollen",
+          "range": "+15%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cog",
+      "name": "Cog Amulet",
+      "shortName": "Cog",
+      "type": "challenge",
+      "description": "Specialized lines for bubbles, flames, marks, and other build mechanics.",
+      "obtain": "Reach the qualifying rounds of the Robo Bear Challenge.",
+      "reviewedFor": [
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "targets": {
+        "Blue": [
+          "Blue Pollen",
+          "Bubble Pollen",
+          "Ability Token Lifespan"
+        ],
+        "Red": [
+          "Super-Crit Power",
+          "Red Pollen",
+          "Event Bee Ability Pollen",
+          "Instant Red Conversion"
+        ],
+        "White": [
+          "Honey From Tokens",
+          "Mark Ability Pollen",
+          "White Pollen",
+          "Instant White Conversion"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "Supreme Cog example",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "+200,000 - +250,000"
+        },
+        {
+          "stat": "Bee Attack",
+          "range": "+10% - +15%"
+        },
+        {
+          "stat": "Red/Colorless/Blue Bee Attack",
+          "range": "+1 - +2"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+6% - +10%"
+        },
+        {
+          "stat": "Bubble Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Flame Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+25% - +30%"
+        },
+        {
+          "stat": "Mark Ability Pollen",
+          "range": "+15% - +20%"
+        },
+        {
+          "stat": "Event Bee Ability Pollen",
+          "range": "+15% - +20%"
+        },
+        {
+          "stat": "Super-Crit Power",
+          "range": "+15% - +25%"
+        },
+        {
+          "stat": "Honey From Tokens",
+          "range": "+50% - +75%"
+        },
+        {
+          "stat": "Nectar",
+          "range": "+5%"
+        },
+        {
+          "stat": "Ability Token Lifespan",
+          "range": "+5% - +10%"
+        },
+        {
+          "stat": "Instant White Conversion",
+          "range": "+4% - +5%"
+        },
+        {
+          "stat": "Instant Red Conversion",
+          "range": "+4% - +5%"
+        },
+        {
+          "stat": "Instant Blue Conversion",
+          "range": "+4% - +5%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bronze-star",
+      "name": "Bronze Star Amulet",
+      "shortName": "Bronze Star",
+      "type": "star",
+      "description": "First Star tier for capacity and a few rolled bonuses.",
+      "obtain": "Discover 5 Gifted bee types and spend 25 million Honey in the Star Hall.",
+      "reviewedFor": [],
+      "targets": {},
+      "communityTip": "Pollen, then Convert Rate",
+      "exampleTier": "Bronze Star",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "x1.25"
+        },
+        {
+          "stat": "Convert Rate",
+          "range": "x1.05 - x1.15"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+5% - +15%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Bee Ability Rate",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Critical Chance",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Instant Conversion",
+          "range": "+3% - +10%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "silver-star",
+      "name": "Silver Star Amulet",
+      "shortName": "Silver Star",
+      "type": "star",
+      "description": "An upgrade with a larger capacity multiplier and a wider roll.",
+      "obtain": "Discover 10 Gifted bee types and spend 50 million Honey in the Star Hall.",
+      "reviewedFor": [],
+      "targets": {},
+      "communityTip": "Pollen, then Convert Rate",
+      "exampleTier": "Silver Star",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "x1.5"
+        },
+        {
+          "stat": "Convert Rate",
+          "range": "x1.05 - x1.15"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+5% - +15%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Bee Ability Rate",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Critical Chance",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Instant Conversion",
+          "range": "+3% - +10%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "gold-star",
+      "name": "Gold Star Amulet",
+      "shortName": "Gold Star",
+      "type": "star",
+      "description": "Mid-tier capacity and pollen, conversion, or other roll lines.",
+      "obtain": "Discover 20 Gifted bee types and spend 250 million Honey in the Star Hall.",
+      "reviewedFor": [],
+      "targets": {},
+      "communityTip": "Pollen, then Convert Rate",
+      "exampleTier": "Gold Star",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "x1.75"
+        },
+        {
+          "stat": "Convert Rate",
+          "range": "x1.05 - x1.15"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+5% - +15%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Bee Ability Rate",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Critical Chance",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Instant Conversion",
+          "range": "+3% - +10%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "diamond-star",
+      "name": "Diamond Star Amulet",
+      "shortName": "Diamond Star",
+      "type": "star",
+      "description": "A higher Star tier while you work toward Supreme access.",
+      "obtain": "Discover 30 Gifted bee types and spend 1 billion Honey in the Star Hall.",
+      "reviewedFor": [],
+      "targets": {},
+      "communityTip": "roll once, then save honey",
+      "exampleTier": "Diamond Star",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "x2"
+        },
+        {
+          "stat": "Convert Rate",
+          "range": "x1.05 - x1.15"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+5% - +15%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Bee Ability Rate",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Critical Chance",
+          "range": "+1% - +5%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+15% - +50%"
+        },
+        {
+          "stat": "Instant Conversion",
+          "range": "+3% - +10%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "supreme-star",
+      "name": "Supreme Star Amulet",
+      "shortName": "Supreme Star",
+      "type": "star",
+      "description": "Five rolled stats, guaranteed capacity, and one or two passives.",
+      "obtain": "Discover 40 Gifted bee types and spend 10 billion Honey for a standard roll. The 500 billion option guarantees two passives.",
+      "reviewedFor": [
+        "Blue",
+        "Red",
+        "White",
+        "Mixed"
+      ],
+      "targets": {
+        "Blue": [
+          "Blue Pollen",
+          "Convert Rate",
+          "Bee Ability Rate",
+          "Critical Chance",
+          "Pollen"
+        ],
+        "Red": [
+          "Red Pollen",
+          "Critical Chance",
+          "Pollen",
+          "Instant Conversion",
+          "Bee Ability Rate"
+        ],
+        "White": [
+          "White Pollen",
+          "Pollen",
+          "Critical Chance",
+          "Bee Ability Rate",
+          "Bee Gather Pollen"
+        ],
+        "Mixed": [
+          "Critical Chance",
+          "Pollen",
+          "Bee Ability Rate",
+          "Convert Rate"
+        ]
+      },
+      "communityTip": null,
+      "exampleTier": "Supreme Star",
+      "possibleLines": [
+        {
+          "stat": "Capacity",
+          "range": "x2.5"
+        },
+        {
+          "stat": "Convert Rate",
+          "range": "x1.05 - x1.25"
+        },
+        {
+          "stat": "Pollen",
+          "range": "+5% - +20%"
+        },
+        {
+          "stat": "White Pollen",
+          "range": "+15% - +70%"
+        },
+        {
+          "stat": "Red Pollen",
+          "range": "+15% - +70%"
+        },
+        {
+          "stat": "Blue Pollen",
+          "range": "+15% - +70%"
+        },
+        {
+          "stat": "Bee Ability Rate",
+          "range": "+1% - +7%"
+        },
+        {
+          "stat": "Critical Chance",
+          "range": "+1% - +7%"
+        },
+        {
+          "stat": "Bee Gather Pollen",
+          "range": "+15% - +70%"
+        },
+        {
+          "stat": "Instant Conversion",
+          "range": "+3% - +12%"
+        }
+      ],
+      "source": "https://bssmeta.org/guides/amulets",
+      "verifiedAt": "2026-12-29"
+    }
+  ],
+  "supremeStar": {
+    "reviewed": "2026-11-24",
+    "about": "Data for the Supreme Star Amulet keep-or-replace tool (js/amulet-check.js). Stat pool, ranges and roll steps come from the game data published on the Fandom wiki (Module:Amulet Stats/data, datamined December 19, 2024) and match NamuWiki's amulet page. Target stats and passive advice come from Meta Bee's 2026 hive guides, with NamuWiki for cases Meta Bee does not cover.",
+    "quality": {
+      "minTypes": 40,
+      "maxTypes": 50,
+      "defaultTypes": 46,
+      "note": "Roll quality is gifted bee types discovered divided by 50 (capped at 1). Higher quality moves the most likely roll toward the top of each range."
+    },
+    "capacity": "x2.5",
+    "extraPassiveNote": "Its other passive isn't one the guides use for this color, so it isn't counted.",
+    "stats": [
+      {
+        "id": "convert-rate",
+        "name": "Convert Rate",
+        "kind": "mul",
+        "min": 1.05,
+        "max": 1.25,
+        "step": 0.01
+      },
+      {
+        "id": "pollen",
+        "name": "Pollen",
+        "kind": "pct",
+        "min": 5,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "id": "white-pollen",
+        "name": "White Pollen",
+        "kind": "pct",
+        "min": 15,
+        "max": 70,
+        "step": 1
+      },
+      {
+        "id": "red-pollen",
+        "name": "Red Pollen",
+        "kind": "pct",
+        "min": 15,
+        "max": 70,
+        "step": 1
+      },
+      {
+        "id": "blue-pollen",
+        "name": "Blue Pollen",
+        "kind": "pct",
+        "min": 15,
+        "max": 70,
+        "step": 1
+      },
+      {
+        "id": "bee-ability-rate",
+        "name": "Bee Ability Rate",
+        "kind": "pct",
+        "min": 1,
+        "max": 7,
+        "step": 1
+      },
+      {
+        "id": "critical-chance",
+        "name": "Critical Chance",
+        "kind": "pct",
+        "min": 1,
+        "max": 7,
+        "step": 1
+      },
+      {
+        "id": "bee-gather-pollen",
+        "name": "Bee Gather Pollen",
+        "kind": "pct",
+        "min": 15,
+        "max": 70,
+        "step": 1,
+        "aka": "Meta Bee's white hive guide calls it Pollen From Bees"
+      },
+      {
+        "id": "instant-conversion",
+        "name": "Instant Conversion",
+        "kind": "pct",
+        "min": 3,
+        "max": 12,
+        "step": 1
+      }
+    ],
+    "passives": [
+      "Guiding Star",
+      "Pop Star",
+      "Star Shower",
+      "Gummy Star",
+      "Scorching Star",
+      "Star Saw"
+    ],
+    "builds": {
+      "Blue": {
+        "targets": [
+          "blue-pollen",
+          "convert-rate",
+          "bee-ability-rate",
+          "critical-chance",
+          "pollen"
+        ],
+        "targetsSource": "metaBeeBlue",
+        "passiveTiers": [
+          {
+            "has": [
+              "Pop Star",
+              "Star Shower"
+            ],
+            "tier": 3,
+            "label": "Pop Star + Star Shower",
+            "why": "Meta Bee's first choice for blue (\"Pop Shower\").",
+            "source": "metaBeeBlue"
+          },
+          {
+            "has": [
+              "Pop Star",
+              "Guiding Star"
+            ],
+            "tier": 2,
+            "label": "Pop Star + Guiding Star",
+            "why": "Meta Bee's second choice for blue (\"Pop Guiding\"), when both amulets are 5/5 with similar stats.",
+            "source": "metaBeeBlue"
+          },
+          {
+            "has": [
+              "Pop Star"
+            ],
+            "tier": 1,
+            "label": "Pop Star",
+            "why": "Meta Bee accepts \"a good Solo Pop\".",
+            "source": "metaBeeBlue"
+          }
+        ],
+        "noPassiveFit": "No Pop Star. Meta Bee and NamuWiki both build blue around Pop Star.",
+        "tradeoffQuote": "Meta Bee (blue): a 3.5/5 Pop Shower or Pop Guiding with high stats beats a 5/5 Solo Pop with average stats.",
+        "tradeoffSource": "metaBeeBlue"
+      },
+      "Red": {
+        "targets": [
+          "critical-chance",
+          "instant-conversion",
+          "pollen",
+          "bee-gather-pollen",
+          "red-pollen"
+        ],
+        "targetsSource": "metaBeeRed",
+        "secondChoice": {
+          "stat": "bee-ability-rate",
+          "instead": "bee-gather-pollen",
+          "note": "Meta Bee ranks Bee Gather Pollen above Bee Ability Rate for red, so Bee Ability Rate doesn't count toward 5/5 here."
+        },
+        "passiveTiers": [
+          {
+            "has": [
+              "Scorching Star",
+              "Star Saw"
+            ],
+            "tier": 3,
+            "label": "Scorching Star + Star Saw",
+            "why": "Meta Bee's red target. NamuWiki: Star Saw handles conversion while boosting.",
+            "source": "metaBeeRed",
+            "source2": "namuAmulet"
+          },
+          {
+            "has": [
+              "Scorching Star"
+            ],
+            "tier": 2,
+            "label": "Scorching Star",
+            "why": "Meta Bee's author lists \"scorch saw, scorch\" in that order. NamuWiki calls Scorching Star indispensable for red.",
+            "source": "metaBeeRed",
+            "source2": "namuAmulet"
+          },
+          {
+            "has": [
+              "Star Saw"
+            ],
+            "tier": 1,
+            "label": "Star Saw without Scorching Star",
+            "why": "NamuWiki: some early red hives with low conversion use Star Saw instead of Scorching Star.",
+            "source": "namuAmulet"
+          }
+        ],
+        "noPassiveFit": "No Scorching Star or Star Saw, the two passives the red guides use.",
+        "tradeoffQuote": "Meta Bee (red): high Convert Rate is nice to have, but other stats higher is favoured. Its author lists Scorching Star + Star Saw first, then Scorching Star alone.",
+        "tradeoffSource": "metaBeeRed"
+      },
+      "White": {
+        "targets": [
+          "white-pollen",
+          "pollen",
+          "bee-gather-pollen",
+          "critical-chance",
+          "bee-ability-rate"
+        ],
+        "targetsSource": "metaBeeWhite",
+        "passiveTiers": [
+          {
+            "has": [
+              "Gummy Star",
+              "Star Saw"
+            ],
+            "tier": 3,
+            "label": "Gummy Star + Star Saw",
+            "why": "Meta Bee's white target.",
+            "source": "metaBeeWhite"
+          },
+          {
+            "has": [
+              "Gummy Star",
+              "Star Shower"
+            ],
+            "tier": 2,
+            "label": "Gummy Star + Star Shower",
+            "why": "Meta Bee: Star Shower works instead of Star Saw if the stats are high.",
+            "source": "metaBeeWhite"
+          },
+          {
+            "has": [
+              "Gummy Star"
+            ],
+            "tier": 1,
+            "label": "Gummy Star without Star Saw or Star Shower",
+            "why": "NamuWiki warns against Gummy Star on its own and pairs it with Star Shower or Star Saw.",
+            "source": "namuAmulet"
+          }
+        ],
+        "noPassiveFit": "No Gummy Star, the passive the white guides build around.",
+        "tradeoffQuote": "Meta Bee (white): Star Shower only replaces Star Saw if the stats are high, so a weaker passive needs clearly better stats to win.",
+        "tradeoffSource": "metaBeeWhite"
+      }
+    },
+    "sources": {
+      "wikiData": {
+        "label": "Fandom wiki game data (datamined December 19, 2024)",
+        "url": "https://bee-swarm-simulator.fandom.com/wiki/Module:Amulet_Stats/data"
+      },
+      "wikiAmulet": {
+        "label": "Fandom wiki: Star Amulet",
+        "url": "https://bee-swarm-simulator.fandom.com/wiki/Star_Amulet"
+      },
+      "wikiGeneration": {
+        "label": "Fandom wiki: how amulets roll",
+        "url": "https://bee-swarm-simulator.fandom.com/wiki/Amulet#Generation"
+      },
+      "namuAmulet": {
+        "label": "NamuWiki: Amulet",
+        "url": "https://en.namu.wiki/w/Bee%20Swarm%20Simulator/%EC%95%84%EB%AE%AC%EB%A0%9B"
+      },
+      "metaBeeBlue": {
+        "label": "Meta Bee: Ultimate Blue Hive Guide 2026",
+        "url": "https://meta-bee.com/ultimate-blue-hive-meta/"
+      },
+      "metaBeeRed": {
+        "label": "Meta Bee: Ultimate Red Hive Guide 2026",
+        "url": "https://meta-bee.com/red-hive-guide/"
+      },
+      "metaBeeWhite": {
+        "label": "Meta Bee: Ultimate Endgame White Hive Guide 2026",
+        "url": "https://meta-bee.com/the-ultimate-white-hive-guide-for-endgame/"
+      }
+    }
+  },
+  "meta": {
+    "count": 11,
+    "source": "https://bssmeta.org/guides/amulets",
+    "checkedAt": "2026-12-29"
+  }
+}

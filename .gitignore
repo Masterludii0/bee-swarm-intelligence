@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Base SQLite générée
+data/bss.db
+data/bss.db-shm
+data/bss.db-wal
+
+# Artefacts bruts de recherche (rangés dans research_raw/)
+research_raw/
+research_*
+research_wiki/
+research_bssmeta/
+bssmeta_*.json
+sitemap.xml
+wiki-urls.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Vercel
+.vercel

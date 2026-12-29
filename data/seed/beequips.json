@@ -1,0 +1,2243 @@
+{
+  "beequips": [
+    {
+      "id": "pinecone",
+      "name": "Pinecone",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "20–30%",
+          "max": "70%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Pine Tree Capacity",
+          "range": "8–15%",
+          "max": "25%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Pine Tree Pollen",
+          "range": "5–10%",
+          "max": "20%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Mandatory",
+          "count": 2,
+          "runOn": "Bear Bee (the one with Ability Rate) and Bumble Bee",
+          "targets": [
+            "15–19% Pine Tree Capacity (HB)",
+            "8–11% Pine Tree Pollen (HB); try for at least 10%",
+            "1–2% Ability Rate on one of the two, for Bear Bee"
+          ],
+          "notes": "The most important beequip for Blue, because it makes Pine Tree the best field to macro in. Pine Tree Pollen helps most in an unboosted Pine Tree. Pine Tree Capacity helps most during Honeyday or a Blessing boost. You only need Ability Rate on one of them. Meta Bee puts the second one on Frosty Bee if you run one, otherwise on Bumble Bee.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "camphor-lip-balm",
+      "name": "Camphor Lip Balm",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Gather Amount",
+          "range": "20–30",
+          "max": "75"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Power",
+          "range": "50–70%",
+          "max": "145%"
+        },
+        {
+          "scope": "hive",
+          "stat": "× Pepper Patch Pollen",
+          "range": "×1.03–1.05",
+          "max": "×1.08"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bubble Pollen",
+          "range": "10–15%",
+          "max": "25%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Gold Bubble Pollen",
+          "range": "wax only",
+          "max": "12%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey From Instant Conversion",
+          "range": "wax only",
+          "max": "1%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Bubble Bee",
+          "targets": [
+            "13–20% Bubble Pollen (HB)",
+            "1–6% Gold Bubble Pollen (HB, Caustic Wax)"
+          ],
+          "notes": "The most impactful fill beequip for Blue. 2% Bubble Pollen is worth about 1% Gold Bubble Pollen. How the two compare depends on how you play: in normal macroing Gold Bubble Pollen is worth about three times as much, and during Robo Bear Challenge or a constant 4x it is about half as much.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Stubborn Bee or Crimson Bee",
+          "targets": [
+            "×1.06 Pepper Patch Pollen (HB)"
+          ],
+          "notes": "×0.01 Pepper Patch Pollen is worth more than 1% Honey from Instant Conversion. Easy to wax yourself from Dapper Bear's shop. Meta Bee calls it the best beequip in the game, and it's one reason Meta Bee boosts Red in Pepper Patch.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "elf-cap",
+      "name": "Elf Cap",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Convert Amount",
+          "range": "25–50",
+          "max": "110"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert Rate at Hive",
+          "range": "10–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Convert Rate at Hive",
+          "range": "1–3%",
+          "max": "13%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey at Hive",
+          "range": "wax only",
+          "max": "20%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Mandatory",
+          "count": 2,
+          "runOn": "Diamond Bees",
+          "targets": [
+            "1–6% Honey at Hive (HB)",
+            "20–30% Convert Rate at Hive",
+            "2–7% Convert Rate at Hive (HB)"
+          ],
+          "notes": "Don't run one without Honey at Hive. A 2% HaH Elf Cap is cheap. Meta Bee's standard Blue hive, which has only one Diamond Bee, puts them on Tabby Bee and Gummy Bee instead. Its Diamond hive puts them on Diamond Bees.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "candy-ring",
+      "name": "Candy Ring",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Energy",
+          "range": "60–80",
+          "max": "240"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "20–30%",
+          "max": "80%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1–2%",
+          "max": "5%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey at Hive",
+          "range": "2–5%",
+          "max": "25%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey Per Goo",
+          "range": "1%",
+          "max": "7%"
+        },
+        {
+          "scope": "hive",
+          "stat": "× Honey From Tokens",
+          "range": "wax only",
+          "max": "×1.01"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Diamond Bee",
+          "targets": [
+            "5–10% Honey at Hive (HB)",
+            "40–50% Convert Amount"
+          ],
+          "notes": "Your largest source of Honey at Hive. A 5% HaH Candy Ring is cheap.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        },
+        "White": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Gummy Bee",
+          "targets": [
+            "Honey From Tokens (HB)",
+            "3%+ Honey Per Goo (HB)"
+          ],
+          "notes": "Only worth running with both stats. Extremely rare and expensive, so not worth chasing. Meta Bee rates it F and says not to run it.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "snow-tiara",
+      "name": "Snow Tiara",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "10–25%",
+          "max": "65%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert at Hive",
+          "range": "10–25%",
+          "max": "65%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Blue Gather Amount",
+          "range": "10–25%",
+          "max": "65%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% White Gather Amount",
+          "range": "10–25%",
+          "max": "65%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "1%",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Blue Field Capacity",
+          "range": "2–5%",
+          "max": "15%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% White Field Capacity",
+          "range": "2–5%",
+          "max": "15%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey From Tokens",
+          "range": "2–5%",
+          "max": "5%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Diamond Bee",
+          "targets": [
+            "5–7% Blue Field Capacity (HB)",
+            "4–5% White Field Capacity (HB)",
+            "25–30% Convert Amount"
+          ],
+          "notes": "Blue Field Capacity beats plain Capacity %, because there are few ways to get it. For an early Blue hive, 1% BFC is worth about 1.3% Capacity. Snow Tiara has the second-highest Convert Amount of any beequip. Meta Bee's standard Blue hive puts it on Shocked Bee. Its Diamond hive puts it on a Diamond Bee.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "reindeer-antlers",
+      "name": "Reindeer Antlers",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "10–15%",
+          "max": "95%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "10–15%",
+          "max": "95%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Focus",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "Reindeer Fetch",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "Baby Love",
+          "range": "wax only (rare)",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Capacity",
+          "range": "wax only",
+          "max": "20%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bond From Treats",
+          "range": "wax only",
+          "max": "3%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Puppy Bee",
+          "targets": [
+            "Focus and Reindeer Fetch (always included)",
+            "1–4% Capacity (HB)"
+          ],
+          "notes": "Reindeer Fetch gives about 1.1x Capacity, and the Focus can let you drop another token producer. Meta Bee says to drop Puppy Bee from the hive if you don't have Antlers.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Puppy Bee",
+          "targets": [
+            "Baby Love"
+          ],
+          "notes": "An expensive extra. Meta Bee rates it S+.",
+          "sourceKeys": [
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Puppy Bee",
+          "targets": [
+            "Baby Love (required)"
+          ],
+          "notes": "Extremely expensive. Your value is usually better spent on other beequips. Meta Bee rates it A+.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "rose-headband",
+      "name": "Rose Headband",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Attack",
+          "range": "2–4",
+          "max": "7"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "40–60%",
+          "max": "140%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Gather Pollination Chance",
+          "range": "10–15%",
+          "max": "20%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "5–10%",
+          "max": "20%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1–2%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "+ Capacity",
+          "range": "20,000–30,000",
+          "max": "55,000"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Rose Field Pollen",
+          "range": "14–20%",
+          "max": "40%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Red Field Capacity",
+          "range": "6–10%",
+          "max": "20%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Instant Rose Field Conversion",
+          "range": "wax only",
+          "max": "6%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Attack",
+          "range": "wax only",
+          "max": "9%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Your best Diamond Bee",
+          "targets": [
+            "60–80% Convert Amount (about 58% or more makes it worth running)"
+          ],
+          "notes": "The highest Convert Amount of any beequip. Nothing else on it matters for Blue. Run it once you have a semi-diamond hive.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def"
+          ]
+        },
+        "Red": {
+          "tier": "For consideration",
+          "count": null,
+          "runOn": null,
+          "targets": [
+            "Rose Field stats"
+          ],
+          "notes": "Less useful since Blooms moved Red boosting to Pepper Patch. Mandatory if you boost in Rose Field.",
+          "sourceKeys": [
+            "red-bsgh"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "toy-drum",
+      "name": "Toy Drum",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Gather Amount",
+          "range": "10–20",
+          "max": "60"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Bee Attack",
+          "range": "1–5%",
+          "max": "25%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "−20 to −10%",
+          "max": ""
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "1%",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Haste",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Ability Pollen",
+          "range": "wax only",
+          "max": "10%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Bucko Bee",
+          "targets": [
+            "Haste (always included)",
+            "1–5% Bee Ability Pollen (HB)"
+          ],
+          "notes": "Toy Drums with more than 4% BAP are rare and expensive. Always run one over a Whistle.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "Mandatory",
+          "count": 2,
+          "runOn": "Riley Bee (first one)",
+          "targets": [
+            "+2% Bee Ability Pollen (HB)"
+          ],
+          "notes": "A Haste source. The BSGH guide says it should have the BAP hive bonus. Meta Bee needs only one, on Riley Bee, and rates a second one B+.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": 2,
+          "runOn": "Demo Bee and Brave Bee",
+          "targets": [
+            "At least +2% Bee Ability Pollen (HB), +4% preferred"
+          ],
+          "notes": "Haste plus a BAP buff. Meta Bee rates it SS+ and runs a Demo Bee if you have two with high BAP.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "autumn-sunhat",
+      "name": "Autumn Sunhat",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Convert Amount",
+          "range": "60–80",
+          "max": "200"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "15–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% White Gather Amount",
+          "range": "40–60%",
+          "max": "110%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "8–15%",
+          "max": "25%"
+        },
+        {
+          "scope": "hive",
+          "stat": "+ Capacity",
+          "range": "40,000–60,000",
+          "max": "100,000"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Sunflower Field Pollen",
+          "range": "18–24%",
+          "max": "44%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Pumpkin Patch Pollen",
+          "range": "18–24%",
+          "max": "44%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% White Field Capacity",
+          "range": "6–10%",
+          "max": "22%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% White Pollen",
+          "range": "wax only",
+          "max": "30%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Diamond Bee (or Looker Bee if you lack Diamonds)",
+          "targets": [
+            "10–14% White Field Capacity (HB)",
+            "15–20% Convert Amount",
+            "10–15% Ability Rate"
+          ],
+          "notes": "A decent source of Capacity and Convert Amount, with very good Ability Rate.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def"
+          ]
+        },
+        "Red": {
+          "tier": "For consideration",
+          "count": null,
+          "runOn": null,
+          "targets": [
+            "White Field Capacity (HB)"
+          ],
+          "notes": "Robo Bear Challenge only.",
+          "sourceKeys": [
+            "red-bsgh"
+          ]
+        },
+        "White": {
+          "tier": "Avoid",
+          "count": null,
+          "runOn": null,
+          "targets": [],
+          "notes": "Meta Bee rates it F, even with White Pollen and Ability Rate. The Definitive White guide doesn't list it.",
+          "sourceKeys": [
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "bead-lizard",
+      "name": "Bead Lizard",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "20–30%",
+          "max": "110%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Flame Chance",
+          "range": "8–12%",
+          "max": "52%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Bubble Chance",
+          "range": "8–12%",
+          "max": "52%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Token Link",
+          "range": "wax only",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bubble Pollen",
+          "range": "wax only",
+          "max": "10%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Flame Pollen",
+          "range": "wax only",
+          "max": "10%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Ability Pollen",
+          "range": "wax only",
+          "max": "5%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Basic Bee or any Rare Bee",
+          "targets": [
+            "Token Link (Caustic Wax)",
+            "1–3% Bubble Pollen (HB)",
+            "10–15% Gathering Bubble Chance (low priority)"
+          ],
+          "notes": "Run it for Token Link. Gathering Bubble Chance barely matters, and 1% more Bubble Pollen is worth more. Token Link is Caustic-only but fairly easy to land, so you can wax one yourself. Meta Bee says a good one (Token Link, Bubble Pollen hive bonus, good Bubble Chance) on Basic Bee can replace the Festive Wreath if you're going for the Common Bee pollen leaderboard.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "For consideration",
+          "count": null,
+          "runOn": "Hasty Bee or Fire Bee",
+          "targets": [
+            "Token Link",
+            "Bee Ability Pollen (HB)"
+          ],
+          "notes": "Needs both, or a Paperclip is better. Meta Bee treats a Token Link Bead Lizard and a Token Link Paperclip as interchangeable.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Any Rare Bee",
+          "targets": [
+            "Bee Ability Pollen (HB)"
+          ],
+          "notes": "A weaker Paperclip. Only run it with the BAP hive bonus.",
+          "sourceKeys": [
+            "white-def"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "paperclip",
+      "name": "Paperclip",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1–3%",
+          "max": "6%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "5–15%",
+          "max": "65%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert Rate at Hive",
+          "range": "wax only",
+          "max": "30%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Token Link",
+          "range": "wax only (very rare)",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Token Lifespan",
+          "range": "1–3%",
+          "max": "9%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Ability Pollen",
+          "range": "wax only",
+          "max": "3%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Exhausted Bee or any Rare Bee",
+          "targets": [
+            "Token Link",
+            "1–3% Ability Token Lifespan (HB)"
+          ],
+          "notes": "Mostly used in Digital Bee hives. Its price is volatile.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def"
+          ]
+        },
+        "Red": {
+          "tier": "Highly recommended",
+          "count": null,
+          "runOn": "Hasty Bee or Fire Bee",
+          "targets": [
+            "Token Link (required)",
+            "+1% Bee Ability Pollen (HB), or failing that +2% Token Lifespan (HB)"
+          ],
+          "notes": "High Token Lifespan helps delay Smiley and duped token line-ups. Meta Bee lists it as optional and rates it S on Hasty Bee.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": 2,
+          "runOn": "Looker Bee and Hasty Bee",
+          "targets": [
+            "+4% Ability Token Lifespan (HB)",
+            "Any amount of Bee Ability Pollen (HB)"
+          ],
+          "notes": "Optional, but great for keeping tokens up. Meta Bee rates it SSS+ and also counts Token Link as a wanted stat.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "beret",
+      "name": "Beret",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Convert Amount",
+          "range": "10–20",
+          "max": "60"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "5–10%",
+          "max": "50%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "1–5%",
+          "max": "5%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Blue Boost",
+          "range": "wax only (rare)",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "+ Capacity",
+          "range": "10,000–35,000",
+          "max": "50,000"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Blue Field Capacity",
+          "range": "wax only",
+          "max": "5%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Capacity",
+          "range": "wax only",
+          "max": "5%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": 2,
+          "runOn": "Diamond Bee (or Buoyant Bee)",
+          "targets": [
+            "1–4% Blue Field Capacity (HB)",
+            "1–2% Capacity (HB)",
+            "10–15% Convert Amount"
+          ],
+          "notes": "Usually run in 15-slot hives. Only better than a Beesmas Tree Hat with about 1–2% Capacity and about 3% BFC. Meta Bee puts two on Buoyant Bees when you have spare slots.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "whistle",
+      "name": "Whistle",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Movespeed",
+          "range": "5–10%",
+          "max": "40%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Power",
+          "range": "15–25%",
+          "max": "85%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "−55 to −45%",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "Haste",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "Melody",
+          "range": "wax only (rare)",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Movespeed",
+          "range": "wax only",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Super-Crit Power",
+          "range": "wax only",
+          "max": "20%"
+        },
+        {
+          "scope": "hive",
+          "stat": "× Player Movespeed",
+          "range": "wax only",
+          "max": "×1.01"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Cool Bee",
+          "targets": [
+            "Haste (always included)"
+          ],
+          "notes": "A free placeholder for when you can't afford better beequips. Whistles with Movespeed are for Tadpole alts. Meta Bee puts it on Commander Bee instead, with Bee Movespeed (HB) or Melody.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Commander Bee",
+          "targets": [
+            "Super-Crit Power (HB)",
+            "Melody, once you can afford it"
+          ],
+          "notes": "Mandatory if you run Commander Bee. Meta Bee's default hive puts it on Rage Bee, with Commander Bee as the swap. A Melody Whistle lets you change one of your Melody bees.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Commander Bee",
+          "targets": [
+            "At least +3% Super-Crit Power (HB)"
+          ],
+          "notes": "The Definitive guide says Melody is unnecessary on it. Meta Bee rates it S+ and lists Super-Crit Power or Melody.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "festive-wreath",
+      "name": "Festive Wreath",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Gather Amount",
+          "range": "5–15",
+          "max": "55"
+        },
+        {
+          "scope": "bee",
+          "stat": "+ Convert Amount",
+          "range": "15–30",
+          "max": "110"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Red Bomb Pollen",
+          "range": "20–40%",
+          "max": "40%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Mark Duration",
+          "range": "2–8%",
+          "max": "13%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1%",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Festive Mark",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "+ Capacity",
+          "range": "10,000–15,000",
+          "max": "110,000"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Ticket Chance",
+          "range": "wax only",
+          "max": "5%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Red Bee Convert Rate",
+          "range": "wax only",
+          "max": "10%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey at Hive",
+          "range": "wax only",
+          "max": "10%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Festive Bee",
+          "targets": [
+            "1–3% Honey at Hive (HB, Caustic Wax)"
+          ],
+          "notes": "Worth running over a Beesmas Tree Hat or Beret with enough Honey at Hive. The BSGH guide puts the bar at 2%, the Definitive guide at about 3%. A good one is expensive, so upgrade your other beequips first. Meta Bee includes it in its standard set, on Festive Bee.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "beesmas-tree-hat",
+      "name": "Beesmas Tree Hat",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "10–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "2–5%",
+          "max": "10%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "2–5%",
+          "max": "10%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "+ Capacity",
+          "range": "10,000–25,000",
+          "max": "35,000"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Convert Rate at Hive",
+          "range": "3–5%",
+          "max": "15%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": "1–3",
+          "runOn": "Diamond Bee (or Buoyant Bee)",
+          "targets": [
+            "4–7% Convert Rate at Hive (HB)",
+            "10–20% Convert Amount"
+          ],
+          "notes": "A cheap placeholder that shortens convert time, which helps most on Honeyday. Start with these, then replace them with a Festive Wreath and Berets. Meta Bee puts two on Buoyant Bees (Diamond Bees in its Diamond hive), with high Convert Rate at Hive.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def",
+            "mb-blue"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "pink-shades",
+      "name": "Pink Shades",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "15–25%",
+          "max": "65%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Power",
+          "range": "25–50%",
+          "max": "50%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "20–30%",
+          "max": "68%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Super-Crit Chance",
+          "range": "10–15%",
+          "max": "55%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Focus",
+          "range": "wax only",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Super-Crit Chance",
+          "range": "wax only",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Super-Crit Power",
+          "range": "wax only",
+          "max": "30%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Basic Bee",
+          "targets": [
+            "Focus (required)"
+          ],
+          "notes": "Only useful for the Focus. It can let you drop Looker Bee for another Diamond, or take the 13th slot in a Digital Bee hive. The BSGH guide says Super-Crit Chance helps. The Definitive guide ignores the crit stats, because Blue can't keep 10x Precision.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "blue-def"
+          ]
+        },
+        "Red": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Rad Bee or Basic Bee",
+          "targets": [
+            "+3% Super-Crit Power (HB) or more",
+            "Super-Crit Chance (HB) is worth more than Focus"
+          ],
+          "notes": "1% Super-Crit Chance is worth about 5.16% Super-Crit Power. Make this your top priority, but only after the beequips that produce abilities. Meta Bee lists it as optional.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Basic Bee (or Honey Bee if Basic Bee holds a Smiley Sticker)",
+          "targets": [
+            "+3% Super-Crit Power (HB)",
+            "Any +1% Super-Crit Chance (HB)"
+          ],
+          "notes": "A high per-bee Super-Crit Chance can help with the Common Bee leaderboard. Meta Bee rates it A++.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "kazoo",
+      "name": "Kazoo",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "20–30%",
+          "max": "90%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Power",
+          "range": "20–30%",
+          "max": "90%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "−55 to −45%",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "Melody",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Critical Power",
+          "range": "2–5%",
+          "max": "10%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Super-Crit Power",
+          "range": "wax only",
+          "max": "5%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Filler",
+          "count": null,
+          "runOn": "Buoyant Bee",
+          "targets": [
+            "Critical Power (HB)"
+          ],
+          "notes": "A guaranteed Melody source, but even with 3 Music Bees you won't need it. Meta Bee includes it in its standard Blue set, with high Critical Power (HB).",
+          "sourceKeys": [
+            "blue-bsgh",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Shocked Bee",
+          "targets": [
+            "+3% Critical Power (HB)",
+            "Super-Crit Power (HB) if you can get it"
+          ],
+          "notes": "Mandatory if you run Shocked Bee. Super-Crit Power is worth more to Red because of Dark Heat. Meta Bee rates it S+ on Shocked or Buoyant Bee.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Shocked Bee",
+          "targets": [
+            "At least +1% Super-Crit Power (HB)",
+            "4–5%+ Critical Power"
+          ],
+          "notes": "Melody plus a crit buff. Meta Bee rates it S+.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "toy-horn",
+      "name": "Toy Horn",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Convert Amount",
+          "range": "30–60",
+          "max": "180"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "1–5%",
+          "max": "25%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "−20 to −10%",
+          "max": ""
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1%",
+          "max": "4%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Melody",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Ability Pollen",
+          "range": "wax only",
+          "max": "5%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Convert Rate",
+          "range": "wax only",
+          "max": "20%"
+        }
+      ],
+      "builds": {
+        "Red": {
+          "tier": "Mandatory",
+          "count": 2,
+          "runOn": "Crimson Bee and Lion Bee",
+          "targets": [
+            "+1% Bee Ability Pollen (HB)"
+          ],
+          "notes": "A fairly cheap Melody source. Meta Bee lists it as optional: on Crimson Bee in its default hive, rated A+ on Lion or Rage Bee, and B for a second one.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Lion Bee",
+          "targets": [
+            "At least +2% Bee Ability Pollen (HB)"
+          ],
+          "notes": "Required for Melody uptime. Meta Bee rates it S+.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "smiley-sticker",
+      "name": "Smiley Sticker",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "15–25%",
+          "max": "85%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Bomb Pollen",
+          "range": "10–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Mark Duration",
+          "range": "5–10%",
+          "max": "30%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Honey Mark",
+          "range": "wax only",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "Blue Bomb",
+          "range": "wax only",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Mark Duration",
+          "range": "1%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Max Bee Energy",
+          "range": "wax only",
+          "max": "3%"
+        }
+      ],
+      "builds": {
+        "Red": {
+          "tier": "Highly recommended",
+          "count": null,
+          "runOn": "Spicy Bee",
+          "targets": [
+            "Honey Mark",
+            "Mark Duration (HB) if you can get it"
+          ],
+          "notes": "Lets you drop a Carpenter Bee. In endgame hives the BSGH guide calls it top priority. Meta Bee rates it SS+: for each one, swap a Carpenter Bee for a Vector Bee.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": 2,
+          "runOn": "Honey Bee and Stubborn Bee",
+          "targets": [
+            "Honey Mark (required)",
+            "Mark Duration (HB), optional"
+          ],
+          "notes": "More marks means more pollen from Triangulate. If you don't have Honey or Stubborn Bee, use your highest-level Vector or Precise Bee with the most Bee Movespeed. Meta Bee rates it SSS+ and also wants Global Mark Duration.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "sweatband",
+      "name": "Sweatband",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "15–20%",
+          "max": "80%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% White Gather Amount",
+          "range": "15–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Red Gather Amount",
+          "range": "15–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Blue Gather Amount",
+          "range": "15–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% White Pollen",
+          "range": "1%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Red Pollen",
+          "range": "1%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Blue Pollen",
+          "range": "1%",
+          "max": "2%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Max Bee Energy",
+          "range": "wax only",
+          "max": "5%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Pollen",
+          "range": "wax only",
+          "max": "1%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Avoid",
+          "count": null,
+          "runOn": "Digital Bee",
+          "targets": [
+            "High White and Red Gather Amount, not Blue"
+          ],
+          "notes": "Almost never worth running. Only useful on Digital Bee for Robo Bear Challenge.",
+          "sourceKeys": [
+            "blue-bsgh"
+          ]
+        },
+        "Red": {
+          "tier": "Mandatory",
+          "count": null,
+          "runOn": "Digital Bee",
+          "targets": [
+            "+24% Red Gather Amount",
+            "+1% Red Pollen (HB)",
+            "+20% White Gather Amount, preferred"
+          ],
+          "notes": "Avoid the White Pollen hive bonus, because it can overflow your bag. Only wax one that already has Red Gather Amount and the Red Pollen hive bonus. For Robo Bear Challenge, the guide wants at least +20% of all three Gather Amounts, ideally +22% White and Blue. Meta Bee rates it SSS+ and asks for 20%+ Red Gather Amount.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Digital Bee",
+          "targets": [
+            "+26% White Gather Amount (required); 28%+ recommended",
+            "White Pollen (HB), optional"
+          ],
+          "notes": "A huge buff to Smiley tokens. Meta Bee rates it SSS+.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "paper-angel",
+      "name": "Paper Angel",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% White Gather Amount",
+          "range": "10–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "1–3%",
+          "max": "23%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Token Link",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Ability Pollen",
+          "range": "wax only",
+          "max": "3%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Token Lifespan",
+          "range": "wax only",
+          "max": "5%"
+        }
+      ],
+      "builds": {
+        "Red": {
+          "tier": "Highly recommended",
+          "count": null,
+          "runOn": "Photon Bee (a second one can go on Shy Bee)",
+          "targets": [
+            "+1% Bee Ability Pollen (HB) (required)",
+            "+1% Token Lifespan (HB), if you can afford it"
+          ],
+          "notes": "A Token Link source. Meta Bee counts it as needed, rates it S+ on Shy Bee, and rates a second one A+.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Recommended",
+          "count": null,
+          "runOn": "Photon Bee",
+          "targets": [
+            "+1% Ability Token Lifespan (HB)",
+            "+2% Bee Ability Pollen (HB)"
+          ],
+          "notes": "Great for lining up Smileys. You can aim higher, but the cost climbs fast. Meta Bee rates it SS+ and runs a Bomber Bee if you have two with high BAP.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "poinsettia",
+      "name": "Poinsettia",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Red Gather Amount",
+          "range": "10–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Pollination Chance",
+          "range": "10–20%",
+          "max": "40%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bee Gather Pollen",
+          "range": "1%",
+          "max": "31%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Red Pollen",
+          "range": "wax only",
+          "max": "25%"
+        }
+      ],
+      "builds": {
+        "Red": {
+          "tier": "Highly recommended",
+          "count": 2,
+          "runOn": "Tadpole Bees",
+          "targets": [
+            "+6% Red Pollen (HB)",
+            "Bee Gather Pollen (HB) is a bonus"
+          ],
+          "notes": "Only run Tadpole Bees to hold these. Otherwise swap back to Baby Bees. For Robo Bear Challenge, Bee Gather Pollen matters more. Meta Bee rates them A+, for Red Pollen and Bee Gather Pollen.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Windy Bee or Tadpole Bees",
+          "targets": [
+            "High Bee Gather Pollen (HB)"
+          ],
+          "notes": "Bee Gather Pollen buffs Digital Bee. If you run these, replace Baby Bees with Tadpoles. Meta Bee rates it B+ and says Bee Gather Pollen doesn't do much.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "peppermint-antennas",
+      "name": "Peppermint Antennas",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "2–4%",
+          "max": "44%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Gather Amount",
+          "range": "2–4%",
+          "max": "44%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Pollen",
+          "range": "1%",
+          "max": "6%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1%",
+          "max": "6%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Movespeed",
+          "range": "1%",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Ability Rate",
+          "range": "wax only",
+          "max": "1%"
+        }
+      ],
+      "builds": {
+        "Red": {
+          "tier": "For consideration",
+          "count": null,
+          "runOn": "Bear Bee",
+          "targets": [
+            "+1% Ability Rate",
+            "+1% Ability Rate (HB)"
+          ],
+          "notes": "Only worth running on Bear Bee. Meta Bee also lists it as optional, on Bear Bee.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": "Windy Bee (or Bear Bee)",
+          "targets": [
+            "Ability Rate, for more back-to-back White Boosts",
+            "Ability Rate (HB)"
+          ],
+          "notes": "A cheap, decent placeholder. On Bear Bee it barely raises your odds of a Bear morph. Meta Bee rates it B+ and also says to use it on Windy Bee, not Bear Bee.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "charm-bracelet",
+      "name": "Charm Bracelet",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Convert Amount",
+          "range": "15–20%",
+          "max": "fixed"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "1–15%",
+          "max": "fixed"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Mark Duration",
+          "range": "4–8%",
+          "max": "fixed"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "3–6%",
+          "max": "fixed"
+        },
+        {
+          "scope": "hive",
+          "stat": "Melody",
+          "range": "wax only",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Loot Luck",
+          "range": "1%",
+          "max": "fixed"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey at Hive",
+          "range": "1%",
+          "max": "fixed"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Honey From Tokens",
+          "range": "1%",
+          "max": "fixed"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Convert Rate at Hive",
+          "range": "1%",
+          "max": "fixed"
+        },
+        {
+          "scope": "hive",
+          "stat": "Field pollen (Mushroom, Blue Flower, Sunflower, Dandelion)",
+          "range": "1%",
+          "max": "41%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Avoid",
+          "count": null,
+          "runOn": null,
+          "targets": [],
+          "notes": "The BSGH guide says never to use it, even with 14 or 15 slots, because a Beret, Beesmas Tree Hat or good Festive Wreath is better. Meta Bee disagrees: with a spare slot, it runs one on Ninja Bee with Honey at Hive (HB) or Melody.",
+          "sourceKeys": [
+            "blue-bsgh",
+            "mb-blue"
+          ]
+        },
+        "Red": {
+          "tier": "Highly recommended",
+          "count": null,
+          "runOn": "Carpenter Bee",
+          "targets": [
+            "Melody"
+          ],
+          "notes": "Lets you swap Lion Bee for another Spicy Bee. A luxury beequip to get after your core set. With 15 slots it becomes mandatory. Meta Bee rates a Melody one SS+, on Carpenter Bee.",
+          "sourceKeys": [
+            "red-bsgh",
+            "mb-red"
+          ]
+        },
+        "White": {
+          "tier": "Optional",
+          "count": null,
+          "runOn": null,
+          "targets": [
+            "Melody"
+          ],
+          "notes": "The Definitive guide calls it pretty mediocre: a second Paper Angel or Peppermint Antennas usually beats it. Meta Bee rates it A+, for Melody or base Ability Rate.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "lei",
+      "name": "Lei",
+      "beesmas": false,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "+ Gather Amount",
+          "range": "10–20",
+          "max": "60"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Gather Amount",
+          "range": "10–20%",
+          "max": "60%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Gather Pollination",
+          "range": "20–30%",
+          "max": "50%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "1%",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Boost token (such as Blue Boost)",
+          "range": "wax only",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Sunflower / Blue Flower / Rose / Coconut Pollen",
+          "range": "3–5%",
+          "max": "25%"
+        }
+      ],
+      "builds": {
+        "Red": {
+          "tier": "For consideration",
+          "count": null,
+          "runOn": "Stubborn Bee",
+          "targets": [
+            "Blue Boost"
+          ],
+          "notes": "Robo Bear Challenge only. Lets you drop a Tadpole Bee.",
+          "sourceKeys": [
+            "red-bsgh"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "snowglobe",
+      "name": "Snowglobe",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Bomb Pollen",
+          "range": "30–50%",
+          "max": "90%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "wax only",
+          "max": "1%"
+        },
+        {
+          "scope": "hive",
+          "stat": "Snowglobe Shake",
+          "range": "always",
+          "max": ""
+        },
+        {
+          "scope": "hive",
+          "stat": "% Bomb Pollen",
+          "range": "wax only",
+          "max": "5%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Alts only",
+          "count": null,
+          "runOn": null,
+          "targets": [
+            "Snowglobe Shake (always included)"
+          ],
+          "notes": "Its snowflake buff gives 1.25x Capacity. Don't use it on your main account.",
+          "sourceKeys": [
+            "blue-bsgh"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    },
+    {
+      "id": "beesmas-top",
+      "name": "Beesmas Top",
+      "beesmas": true,
+      "pool": [
+        {
+          "scope": "bee",
+          "stat": "% Critical Chance",
+          "range": "5–10%",
+          "max": "20%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Energy",
+          "range": "−25 to −15%",
+          "max": "135%"
+        },
+        {
+          "scope": "bee",
+          "stat": "% Ability Rate",
+          "range": "5–10%",
+          "max": "20%"
+        },
+        {
+          "scope": "bee",
+          "stat": "+ Attack",
+          "range": "1",
+          "max": "1"
+        },
+        {
+          "scope": "hive",
+          "stat": "% Critical Power",
+          "range": "2–5%",
+          "max": "15%"
+        }
+      ],
+      "builds": {
+        "Blue": {
+          "tier": "Optional",
+          "count": 2,
+          "runOn": "Buoyant Bees",
+          "targets": [],
+          "notes": "Meta Bee lists two of these as an alternative to Berets or Beesmas Tree Hats when you have spare slots. It doesn't say which stats to look for. The other Blue guides don't mention it.",
+          "sourceKeys": [
+            "mb-blue"
+          ]
+        },
+        "White": {
+          "tier": "Last resort",
+          "count": null,
+          "runOn": null,
+          "targets": [
+            "8%+ Critical Power (HB)"
+          ],
+          "notes": "The Definitive guide says to use it only if you have no other beequips. Meta Bee rates it higher, A+, for Critical Power.",
+          "sourceKeys": [
+            "white-def",
+            "mb-white"
+          ]
+        }
+      },
+      "source": "https://bssmeta.org/guides/beequips",
+      "verifiedAt": "2026-11-21"
+    }
+  ],
+  "glossary": [
+    [
+      "HB",
+      "Hive bonus. Applies to your whole hive, not only the bee wearing it."
+    ],
+    [
+      "HaH",
+      "Honey at Hive. Extra honey when you convert at the hive."
+    ],
+    [
+      "CA",
+      "Convert Amount. How much pollen the wearing bee converts per trip."
+    ],
+    [
+      "CRaH",
+      "Convert Rate at Hive. How fast pollen converts while you stand at the hive."
+    ],
+    [
+      "BFC / WFC",
+      "Blue Field Capacity / White Field Capacity. Extra bag capacity while you are in a blue or white field."
+    ],
+    [
+      "BAP",
+      "Bee Ability Pollen. More pollen from bee abilities."
+    ],
+    [
+      "AR",
+      "Ability Rate. How often the bee uses its abilities."
+    ],
+    [
+      "TL",
+      "Token Link. An ability that pulls in nearby tokens."
+    ],
+    [
+      "ATL",
+      "Ability Token Lifespan. Tokens stay on the ground longer."
+    ],
+    [
+      "SCC / SCP",
+      "Super-Crit Chance / Super-Crit Power."
+    ],
+    [
+      "GA",
+      "Gather Amount for a pollen color, on the bee wearing it."
+    ],
+    [
+      "BGP",
+      "Bee Gather Pollen. More pollen from bees gathering."
+    ]
+  ],
+  "sources": {
+    "blue-bsgh": {
+      "label": "BSGH Blue Hive Guide v1.1.1 (Baspas, PineCheese, zephyr, chomik and others, Jun 2026)",
+      "url": "https://docs.google.com/document/d/1NmaLoyxO-Lb8qTGjGNcXjC-73yInSxhsNTl2f8S4HpQ/edit"
+    },
+    "blue-def": {
+      "label": "The Definitive Blue Hive Guide (Jun 2026)",
+      "url": "https://docs.google.com/document/d/1i9rz9mGYeVQQD7j2PaBB5p2gZPp_PX1HP-0GltTlWgA/edit"
+    },
+    "red-bsgh": {
+      "label": "BSGH Red Hive Guide v1.1 (fortunecookiee, hydraz0k, pinecheese, notzephyr; marked partially outdated)",
+      "url": "https://docs.google.com/document/d/12xa9dllYbmxmLOBoQ_kGCYlWLzNuCJaLSWkGsa6xxQo/edit"
+    },
+    "white-def": {
+      "label": "The Definitive White Hive Guide (riot003 and anthrox0, Mar 2026)",
+      "url": "https://docs.google.com/document/d/1WwpRUvpM7i5LpxVoGzjgjVzy6da3xAOmZ9ZxHHL5qzk/edit"
+    },
+    "early": {
+      "label": "Complete Earlygame Progression Guide (riot003 and anthrox0, Mar 2026)",
+      "url": "https://docs.google.com/document/d/12wvnfNINTc5qElT0T_BcK2i1IWv7_Vv58yTifcFQxc4/edit"
+    },
+    "mb-blue": {
+      "label": "Meta Bee: The Ultimate Blue Hive Guide 2026 (Acid, updated Beesmas 2026)",
+      "url": "https://meta-bee.com/ultimate-blue-hive-meta/"
+    },
+    "mb-red": {
+      "label": "Meta Bee: The Ultimate Red Hive Guide 2026 (Acid, updated Beesmas part 2 2026)",
+      "url": "https://meta-bee.com/red-hive-guide/"
+    },
+    "mb-white": {
+      "label": "Meta Bee: The Ultimate Endgame White Hive Guide 2026 (Acid, updated Beesmas 2026)",
+      "url": "https://meta-bee.com/the-ultimate-white-hive-guide-for-endgame/"
+    },
+    "mb-wax": {
+      "label": "Meta Bee: Beequips Waxing (wax order tips)",
+      "url": "https://meta-bee.com/beequips-waxing-mutations/"
+    },
+    "sheet": {
+      "label": "BSS Hidden Beequip Statistics Breakdown (riot003 and Charcoal, datamined)",
+      "url": "https://docs.google.com/spreadsheets/d/1DFvWFNN7euft6ELtkif0BgORQIppZ3PnrLWwk0dfAEQ/edit"
+    },
+    "wiki": {
+      "label": "Bee Swarm Simulator Wiki: Beequip",
+      "url": "https://bee-swarm-simulator.fandom.com/wiki/Beequip"
+    }
+  },
+  "meta": {
+    "count": 27,
+    "reviewed": "2026-11-21"
+  }
+}

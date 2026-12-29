@@ -1,0 +1,559 @@
+{
+  "fields": [
+    {
+      "id": "sunflower",
+      "name": "Sunflower Field",
+      "colorShares": {
+        "white": 0.7,
+        "red": 0.15,
+        "blue": 0.15
+      },
+      "size": {
+        "label": "20 × 33",
+        "cols": 20,
+        "rows": 33,
+        "flowers": null
+      },
+      "beesRequired": 0,
+      "requirementLabel": "None",
+      "hiveFit": "White",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "dandelion",
+      "name": "Dandelion Field",
+      "colorShares": {
+        "white": 0.85,
+        "red": 0.05,
+        "blue": 0.1
+      },
+      "size": {
+        "label": "36 × 18",
+        "cols": 36,
+        "rows": 18,
+        "flowers": null
+      },
+      "beesRequired": 0,
+      "requirementLabel": "None",
+      "hiveFit": "White",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom Field",
+      "colorShares": {
+        "white": 0.3,
+        "red": 0.7,
+        "blue": 0.0
+      },
+      "size": {
+        "label": "32 × 23",
+        "cols": 32,
+        "rows": 23,
+        "flowers": null
+      },
+      "beesRequired": 0,
+      "requirementLabel": "None",
+      "hiveFit": "Red",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "blue-flower",
+      "name": "Blue Flower Field",
+      "colorShares": {
+        "white": 0.3,
+        "red": 0.0,
+        "blue": 0.7
+      },
+      "size": {
+        "label": "43 × 17",
+        "cols": 43,
+        "rows": 17,
+        "flowers": null
+      },
+      "beesRequired": 0,
+      "requirementLabel": "None",
+      "hiveFit": "Blue",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "clover",
+      "name": "Clover Field",
+      "colorShares": {
+        "white": 0.3333,
+        "red": 0.3333,
+        "blue": 0.3333
+      },
+      "size": {
+        "label": "29 × 26",
+        "cols": 29,
+        "rows": 26,
+        "flowers": null
+      },
+      "beesRequired": 0,
+      "requirementLabel": "None",
+      "hiveFit": "Mixed",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "spider",
+      "name": "Spider Field",
+      "colorShares": {
+        "white": 1.0,
+        "red": 0.0,
+        "blue": 0.0
+      },
+      "size": {
+        "label": "28 × 26",
+        "cols": 28,
+        "rows": 26,
+        "flowers": null
+      },
+      "beesRequired": 5,
+      "requirementLabel": "5 bees",
+      "hiveFit": "White",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo Field",
+      "colorShares": {
+        "white": 0.25,
+        "red": 0.0,
+        "blue": 0.75
+      },
+      "size": {
+        "label": "39 × 18",
+        "cols": 39,
+        "rows": 18,
+        "flowers": null
+      },
+      "beesRequired": 5,
+      "requirementLabel": "5 bees",
+      "hiveFit": "Blue",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry Field",
+      "colorShares": {
+        "white": 0.25,
+        "red": 0.75,
+        "blue": 0.0
+      },
+      "size": {
+        "label": "22 × 26",
+        "cols": 22,
+        "rows": 26,
+        "flowers": null
+      },
+      "beesRequired": 5,
+      "requirementLabel": "5 bees",
+      "hiveFit": "Red",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "pineapple-patch",
+      "name": "Pineapple Patch",
+      "colorShares": {
+        "white": 0.9,
+        "red": 0.05,
+        "blue": 0.05
+      },
+      "size": {
+        "label": "33 × 23",
+        "cols": 33,
+        "rows": 23,
+        "flowers": null
+      },
+      "beesRequired": 10,
+      "requirementLabel": "10 bees",
+      "hiveFit": "White",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "stump",
+      "name": "Stump Field",
+      "colorShares": {
+        "white": 0.1778,
+        "red": 0.0667,
+        "blue": 0.7556
+      },
+      "size": {
+        "label": "563 flowers",
+        "cols": null,
+        "rows": null,
+        "flowers": 563
+      },
+      "beesRequired": 10,
+      "requirementLabel": "10 bees",
+      "hiveFit": "Blue",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cactus",
+      "name": "Cactus Field",
+      "colorShares": {
+        "white": 0.0698,
+        "red": 0.46509999999999996,
+        "blue": 0.46509999999999996
+      },
+      "size": {
+        "label": "33 × 18",
+        "cols": 33,
+        "rows": 18,
+        "flowers": null
+      },
+      "beesRequired": 15,
+      "requirementLabel": "15 bees",
+      "hiveFit": "Mixed",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "pumpkin-patch",
+      "name": "Pumpkin Patch",
+      "colorShares": {
+        "white": 0.6,
+        "red": 0.2,
+        "blue": 0.2
+      },
+      "size": {
+        "label": "33 × 17",
+        "cols": 33,
+        "rows": 17,
+        "flowers": null
+      },
+      "beesRequired": 15,
+      "requirementLabel": "15 bees",
+      "hiveFit": "Mixed",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "pine-tree-forest",
+      "name": "Pine Tree Forest",
+      "colorShares": {
+        "white": 0.15,
+        "red": 0.0,
+        "blue": 0.85
+      },
+      "size": {
+        "label": "31 × 23",
+        "cols": 31,
+        "rows": 23,
+        "flowers": null
+      },
+      "beesRequired": 15,
+      "requirementLabel": "15 bees",
+      "hiveFit": "Blue",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "rose",
+      "name": "Rose Field",
+      "colorShares": {
+        "white": 0.15,
+        "red": 0.85,
+        "blue": 0.0
+      },
+      "size": {
+        "label": "31 × 20",
+        "cols": 31,
+        "rows": 20,
+        "flowers": null
+      },
+      "beesRequired": 15,
+      "requirementLabel": "15 bees",
+      "hiveFit": "Red",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "mountain-top",
+      "name": "Mountain Top Field",
+      "colorShares": {
+        "white": 0.0,
+        "red": 0.5,
+        "blue": 0.5
+      },
+      "size": {
+        "label": "24 × 28",
+        "cols": 24,
+        "rows": 28,
+        "flowers": null
+      },
+      "beesRequired": 25,
+      "requirementLabel": "25 bees",
+      "hiveFit": "Red or blue",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut Field",
+      "colorShares": {
+        "white": 0.8763,
+        "red": 0.0825,
+        "blue": 0.0412
+      },
+      "size": {
+        "label": "30 × 21",
+        "cols": 30,
+        "rows": 21,
+        "flowers": null
+      },
+      "beesRequired": 35,
+      "requirementLabel": "35 bees",
+      "hiveFit": "White",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "pepper-patch",
+      "name": "Pepper Patch",
+      "colorShares": {
+        "white": 0.15,
+        "red": 0.85,
+        "blue": 0.0
+      },
+      "size": {
+        "label": "27 × 21",
+        "cols": 27,
+        "rows": 21,
+        "flowers": null
+      },
+      "beesRequired": 35,
+      "requirementLabel": "35 bees",
+      "hiveFit": "Red",
+      "access": "normal",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "ant",
+      "name": "Ant Field",
+      "colorShares": {
+        "white": 0.2,
+        "red": 0.4,
+        "blue": 0.4
+      },
+      "size": {
+        "label": "32 × 12",
+        "cols": 32,
+        "rows": 12,
+        "flowers": null
+      },
+      "beesRequired": 20,
+      "requirementLabel": "20 bees",
+      "hiveFit": null,
+      "access": "special",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "hub",
+      "name": "Hub Field",
+      "colorShares": {
+        "white": 0.3333,
+        "red": 0.3333,
+        "blue": 0.3333
+      },
+      "size": {
+        "label": "697 flowers",
+        "cols": null,
+        "rows": null,
+        "flowers": 697
+      },
+      "beesRequired": 20,
+      "requirementLabel": "20 bees",
+      "hiveFit": null,
+      "access": "special",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "mixed-brick",
+      "name": "Mixed Brick Field",
+      "colorShares": {
+        "white": 0.3333,
+        "red": 0.3333,
+        "blue": 0.3333
+      },
+      "size": {
+        "label": "19 × 19",
+        "cols": 19,
+        "rows": 19,
+        "flowers": null
+      },
+      "beesRequired": 10,
+      "requirementLabel": "10 bees",
+      "hiveFit": null,
+      "access": "special",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "blue-brick",
+      "name": "Blue Brick Field",
+      "colorShares": {
+        "white": 0.15,
+        "red": 0.0,
+        "blue": 0.85
+      },
+      "size": {
+        "label": "19 × 19",
+        "cols": 19,
+        "rows": 19,
+        "flowers": null
+      },
+      "beesRequired": 10,
+      "requirementLabel": "10 bees",
+      "hiveFit": null,
+      "access": "special",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "red-brick",
+      "name": "Red Brick Field",
+      "colorShares": {
+        "white": 0.15,
+        "red": 0.85,
+        "blue": 0.0
+      },
+      "size": {
+        "label": "19 × 19",
+        "cols": 19,
+        "rows": 19,
+        "flowers": null
+      },
+      "beesRequired": 10,
+      "requirementLabel": "10 bees",
+      "hiveFit": null,
+      "access": "special",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "white-brick",
+      "name": "White Brick Field",
+      "colorShares": {
+        "white": 0.9,
+        "red": 0.05,
+        "blue": 0.05
+      },
+      "size": {
+        "label": "19 × 19",
+        "cols": 19,
+        "rows": 19,
+        "flowers": null
+      },
+      "beesRequired": 10,
+      "requirementLabel": "10 bees",
+      "hiveFit": null,
+      "access": "special",
+      "source": "https://bssmeta.org/guides/fields",
+      "verifiedAt": "2026-12-29"
+    }
+  ],
+  "petals": [
+    {
+      "color": "Red",
+      "effect": "x1.25 to x2 red pollen",
+      "fields": "Mushroom, Strawberry, Rose, Clover, Mountain Top, Pepper Patch"
+    },
+    {
+      "color": "Blue",
+      "effect": "x1.25 to x2 blue pollen",
+      "fields": "Blue Flower, Bamboo, Pine Tree, Stump, Clover, Mountain Top"
+    },
+    {
+      "color": "White",
+      "effect": "x1.25 to x2 white pollen",
+      "fields": "Dandelion, Spider, Coconut, Mushroom, Blue Flower, Clover, Strawberry, Bamboo"
+    },
+    {
+      "color": "Yellow",
+      "effect": "x2 to x3 tool pollen",
+      "fields": "Sunflower, Blue Flower, Pineapple, Pumpkin"
+    },
+    {
+      "color": "Pink",
+      "effect": "x2 to x3 pollen from bees",
+      "fields": "Strawberry"
+    },
+    {
+      "color": "Green",
+      "effect": "+1% to +10% critical chance",
+      "fields": "Clover, Cactus, Pineapple, Pumpkin"
+    },
+    {
+      "color": "Scarlet",
+      "effect": "x2 to x3 flame pollen",
+      "fields": "Pepper Patch (sometimes Rose and Mountain Top)"
+    },
+    {
+      "color": "Cyan",
+      "effect": "x2 to x3 bubble pollen",
+      "fields": "Bamboo, Stump, Pumpkin, Pineapple"
+    },
+    {
+      "color": "Black",
+      "effect": "x2 to x3 bomb pollen",
+      "fields": "Spider, Cactus"
+    },
+    {
+      "color": "Grey",
+      "effect": "x2 to x3 pollen from mark abilities",
+      "fields": "Coconut (sometimes Dandelion, Spider and Rose)"
+    },
+    {
+      "color": "Violet",
+      "effect": "+5% to +10% super-crit chance",
+      "fields": "Uncommon; best odds in Rose and Coconut"
+    },
+    {
+      "color": "Marigold",
+      "effect": "+70% to +90% unique instant conversion",
+      "fields": "Rare; mostly Sunflower Field"
+    },
+    {
+      "color": "Periwinkle",
+      "effect": "x1.25 to x1.5 pollen from Mythic bees",
+      "fields": "Hub Field; rare in Pepper Patch, very rare in Stump and Coconut"
+    }
+  ],
+  "meta": {
+    "count": 23,
+    "source": "https://bssmeta.org/guides/fields",
+    "checkedAt": "2026-12-29"
+  }
+}

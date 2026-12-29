@@ -1,0 +1,2379 @@
+{
+  "mobs": [
+    {
+      "name": "Ladybug",
+      "image": "mobs/ladybug.png",
+      "type": "field",
+      "locations": "Mushroom Field, Clover Field, Strawberry Field",
+      "level": "1–3",
+      "health": "12 / 20 / 28 HP",
+      "respawn": "5 minutes",
+      "giftedVicious": "4 min 15 sec",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "~75",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "1",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "5",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "1 / 5 / 10",
+          "chance": "2%"
+        },
+        {
+          "item": "Strawberries",
+          "icon": "items/strawberry.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "1 / 50",
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": null,
+          "chance": "Uncommon"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Red Extract",
+          "icon": "items/red-extract.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Field Dice",
+          "icon": "items/field-dice.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Honeysuckle",
+          "icon": "items/honeysuckle.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": "1 / 5",
+          "chance": "Rare"
+        },
+        {
+          "item": "Neonberry",
+          "icon": "items/neonberry.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Ant Pass",
+          "icon": "items/ant-pass.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Rascal Bee Egg",
+          "icon": "items/basic-egg.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Pink Balloon",
+          "icon": "items/pink-balloon.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Elf Cap",
+          "icon": "items/elf-cap.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        },
+        {
+          "item": "Gingerbread Bear",
+          "icon": "items/gingerbread-bear.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        }
+      ]
+    },
+    {
+      "name": "Rhino Beetle",
+      "image": "mobs/rhino-beetle.png",
+      "type": "field",
+      "locations": "Clover Field, Blue Flower Field, Bamboo Field, Pineapple Patch",
+      "level": "1–3, 5",
+      "health": "10 / 16 / 22 / 34 HP",
+      "respawn": "5 minutes",
+      "giftedVicious": "4 min 15 sec",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "~75",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "1",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "5",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "1 / 5 / 15",
+          "chance": "2%"
+        },
+        {
+          "item": "Blueberries",
+          "icon": "items/blueberry.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "1 / 5 / 10 / 25 / 50",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "1–25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Blue Extract",
+          "icon": "items/blue-extract.png",
+          "amount": "1 / 3",
+          "chance": "Rare"
+        },
+        {
+          "item": "Whirligig",
+          "icon": "items/whirligig.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Micro-Converter",
+          "icon": "items/micro-converter.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Neonberry",
+          "icon": "items/neonberry.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Bumble Bee Egg",
+          "icon": "bees/bumble.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Snowflakes",
+          "icon": "items/snowflake.png",
+          "amount": "1 / 5 / 25",
+          "chance": "Beesmas – Guaranteed"
+        },
+        {
+          "item": "Single Mitten",
+          "icon": "items/single-mitten.png",
+          "amount": null,
+          "chance": "Beesmas – Uncommon"
+        },
+        {
+          "item": "Bubble Light",
+          "icon": "items/bubble-light.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        }
+      ]
+    },
+    {
+      "name": "Spider",
+      "image": "mobs/spider.png",
+      "type": "field",
+      "locations": "Spider Field",
+      "level": "4",
+      "health": "100 HP",
+      "respawn": "30 minutes",
+      "giftedVicious": "25 min 30 sec",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "1,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "10",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "40",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "1 / 3 / 5 / 10 / 25",
+          "chance": "25%"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": "1 / 3 / 5 / 33",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": "1 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "1 / 5 / 25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "1 / 3 / 33 / 333",
+          "chance": "Possible"
+        },
+        {
+          "item": "Field Dice",
+          "icon": "items/field-dice.png",
+          "amount": "1 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Common"
+        },
+        {
+          "item": "Enzymes",
+          "icon": "items/enzymes.png",
+          "amount": "1 / 3 / 5 / 10 / 25",
+          "chance": "Common"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Stingers",
+          "icon": "items/stinger.png",
+          "amount": "1 / 3 / 5",
+          "chance": "Very rare"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Forward Facing Spider Sticker",
+          "icon": "items/forward-facing-spider-sticker.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "White Balloon",
+          "icon": "items/white-balloon.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Gold Egg",
+          "icon": "items/gold-egg.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Black Balloon",
+          "icon": "items/black-balloon.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Snowflakes",
+          "icon": "items/snowflake.png",
+          "amount": "3 / 33 / 333",
+          "chance": "Beesmas – Possible"
+        },
+        {
+          "item": "Bubble Light",
+          "icon": "items/bubble-light.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        },
+        {
+          "item": "Snow Tiara",
+          "icon": "items/snow-tiara.png",
+          "amount": null,
+          "chance": "Beesmas – Extremely rare"
+        }
+      ]
+    },
+    {
+      "name": "Mantis",
+      "image": "mobs/mantis.png",
+      "type": "field",
+      "locations": "Pineapple Patch, Pine Tree Forest",
+      "level": "4–6",
+      "health": "115 / 140 / 165 HP",
+      "respawn": "20 minutes",
+      "giftedVicious": "17 minutes",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "250",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "5",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "25",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": null,
+          "chance": "20%"
+        },
+        {
+          "item": "Blueberries",
+          "icon": "items/blueberry.png",
+          "amount": "1 / 3 / 5 / 10 / 25 / 50 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "1 / 3 / 5 / 10 / 25 / 50 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "3 / 5 / 10 / 25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "1 / 5 / 10 / 25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Micro-Converters",
+          "icon": "items/micro-converter.png",
+          "amount": "1 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Moon Charm",
+          "icon": "items/moon-charm.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Smooth Dice",
+          "icon": "items/smooth-dice.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Neonberries",
+          "icon": "items/neonberry.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Whirligig",
+          "icon": "items/whirligig.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Rare"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": "1 / 5",
+          "chance": "Rare"
+        },
+        {
+          "item": "Menacing Mantis Sticker",
+          "icon": "items/menacing-mantis-sticker.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Silver Egg",
+          "icon": "items/silver-egg.png",
+          "amount": "1 / 5",
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Gifted Gold Egg",
+          "icon": "items/gifted-gold-egg.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Pink Balloon",
+          "icon": "items/pink-balloon.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Snowflakes",
+          "icon": "items/snowflake.png",
+          "amount": "1 / 5 / 50 / 100",
+          "chance": "Beesmas – Possible"
+        },
+        {
+          "item": "Beesmas Top",
+          "icon": "items/beesmas-top.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        }
+      ]
+    },
+    {
+      "name": "Scorpion",
+      "image": "mobs/scorpion.png",
+      "type": "field",
+      "locations": "Rose Field",
+      "level": "5–6",
+      "health": "170 / 200 HP",
+      "respawn": "20 minutes",
+      "giftedVicious": "17 minutes",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "~1,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "5",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "25",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": null,
+          "chance": "13% (2 in 15)"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "1 / 5 / 10 / 25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "1 / 5 / 10 / 25 / 50",
+          "chance": "Possible"
+        },
+        {
+          "item": "Strawberries",
+          "icon": "items/strawberry.png",
+          "amount": "1 / 3 / 5 / 10 / 25 / 50 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "1 / 3 / 5 / 10 / 25 / 50 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Stingers",
+          "icon": "items/stinger.png",
+          "amount": "1 / 3 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Field Dice",
+          "icon": "items/field-dice.png",
+          "amount": "1 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": "1 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Red Extract",
+          "icon": "items/red-extract.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Rare"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Enzymes",
+          "icon": "items/enzymes.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Gold Egg",
+          "icon": "items/gold-egg.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Red Balloon",
+          "icon": "items/red-balloon.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Little Scorpion Sticker",
+          "icon": "items/little-scorpion-sticker.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Gifted Silver Egg",
+          "icon": "items/gifted-silver-egg.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Gingerbread Bears",
+          "icon": "items/gingerbread-bear.png",
+          "amount": "1 / 5",
+          "chance": "Beesmas – Rare"
+        },
+        {
+          "item": "Warm Scarf",
+          "icon": "items/warm-scarf.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        }
+      ]
+    },
+    {
+      "name": "Werewolf",
+      "image": "mobs/werewolf.png",
+      "type": "field",
+      "locations": "Cactus Field, Pumpkin Patch",
+      "level": "7",
+      "health": "250 HP",
+      "respawn": "1 hour",
+      "giftedVicious": "51 minutes",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "50,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "50",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "750",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "1 / 3 / 5 / 10 / 15 / 20 / 25",
+          "chance": "50%"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "1 / 3 / 5 / 10 / 15",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "5 / 10 / 50",
+          "chance": "Possible"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": "5 / 10 / 50 / 250",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "1 / 20",
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": "1 / 5 / 10 / 25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Micro-Converters",
+          "icon": "items/micro-converter.png",
+          "amount": "1 / 5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": "1 / 3 / 5 / 10 / 25",
+          "chance": "Common"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Loaded Dice",
+          "icon": "items/loaded-dice.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Night Bell",
+          "icon": "items/night-bell.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Gifted Silver Egg",
+          "icon": "items/gifted-silver-egg.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Gingerbread Bears",
+          "icon": "items/gingerbread-bear.png",
+          "amount": "1 / 5",
+          "chance": "Beesmas – Possible"
+        },
+        {
+          "item": "Pinecone",
+          "icon": "items/pinecone.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        }
+      ]
+    },
+    {
+      "name": "Cave Monster",
+      "image": "mobs/cave-monster.png",
+      "type": "field",
+      "locations": "Inside the Werewolf's Cave",
+      "level": "11",
+      "health": "400 HP",
+      "respawn": "30 minutes",
+      "giftedVicious": null,
+      "drops": [
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "1",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Honey Bee Egg",
+          "icon": "bees/honey.png",
+          "amount": null,
+          "chance": "Somewhat rare"
+        }
+      ],
+      "notes": "Hits for 10,000 damage, so avoid getting touched. Drops no honey and gives no Bond."
+    },
+    {
+      "name": "Aphid",
+      "image": "mobs/aphid.png",
+      "type": "field",
+      "locations": "Leaves in most fields (not Ant, Hub or Stump Field)",
+      "level": "1–20",
+      "health": "Varies by level and type",
+      "respawn": "0.93% chance (1 in 107) to spawn from leaves",
+      "giftedVicious": null,
+      "drops": [
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "10 (20 for Rage, Armored, Diamond)",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "Varies with level",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Soft Wax",
+          "icon": "items/soft-wax.png",
+          "amount": null,
+          "chance": "Normal – Guaranteed"
+        },
+        {
+          "item": "Micro-Converters",
+          "icon": "items/micro-converter.png",
+          "amount": "1 / 5 (Armored)",
+          "chance": "All types – Possible"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "All types – Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "3 (Armored)",
+          "chance": "All types – Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": null,
+          "chance": "Normal, Armored, Diamond – Possible"
+        },
+        {
+          "item": "Hard Wax",
+          "icon": "items/hard-wax.png",
+          "amount": null,
+          "chance": "Rage, Armored, Diamond – Possible"
+        },
+        {
+          "item": "Stingers",
+          "icon": "items/stinger.png",
+          "amount": null,
+          "chance": "Rage, Armored – Possible"
+        },
+        {
+          "item": "Enzymes",
+          "icon": "items/enzymes.png",
+          "amount": null,
+          "chance": "Rage, Armored – Possible"
+        },
+        {
+          "item": "Field Dice",
+          "icon": "items/field-dice.png",
+          "amount": null,
+          "chance": "Normal – Rare; Diamond – Possible"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": null,
+          "chance": "Normal – Rare; Diamond – Possible"
+        },
+        {
+          "item": "Strawberries",
+          "icon": "items/strawberry.png",
+          "amount": null,
+          "chance": "Rage – Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": null,
+          "chance": "Rage – Possible"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": null,
+          "chance": "Rage – Possible"
+        },
+        {
+          "item": "Red Extract",
+          "icon": "items/red-extract.png",
+          "amount": "1–5",
+          "chance": "Rage – Possible"
+        },
+        {
+          "item": "Ant Pass",
+          "icon": "items/ant-pass.png",
+          "amount": null,
+          "chance": "Rage – Possible"
+        },
+        {
+          "item": "Caustic Wax",
+          "icon": "items/caustic-wax.png",
+          "amount": null,
+          "chance": "Rage – Possible"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": null,
+          "chance": "Armored – Possible"
+        },
+        {
+          "item": "Coconuts",
+          "icon": "items/coconut.png",
+          "amount": "1 / 5",
+          "chance": "Armored – Possible"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": "1 / 3",
+          "chance": "Armored – Possible"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": null,
+          "chance": "Armored – Possible"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Armored – Possible"
+        },
+        {
+          "item": "Blue Extract",
+          "icon": "items/blue-extract.png",
+          "amount": null,
+          "chance": "Diamond – Possible"
+        },
+        {
+          "item": "Blueberries",
+          "icon": "items/blueberry.png",
+          "amount": null,
+          "chance": "Diamond – Possible"
+        },
+        {
+          "item": "Moon Charm",
+          "icon": "items/moon-charm.png",
+          "amount": null,
+          "chance": "Diamond – Possible"
+        },
+        {
+          "item": "Forward Facing Aphid Sticker",
+          "icon": "items/forward-facing-aphid-sticker.png",
+          "amount": null,
+          "chance": "Normal – Rare"
+        },
+        {
+          "item": "Purple Potion",
+          "icon": "items/purple-potion.png",
+          "amount": null,
+          "chance": "Rage, Diamond – Rare"
+        },
+        {
+          "item": "Tropical Drink",
+          "icon": "items/tropical-drink.png",
+          "amount": null,
+          "chance": "Armored – Rare"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": null,
+          "chance": "Diamond – Rare"
+        },
+        {
+          "item": "Swirled Wax",
+          "icon": "items/swirled-wax.png",
+          "amount": null,
+          "chance": "Diamond – Rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Diamond – Rare"
+        },
+        {
+          "item": "Diamond Trim Sticker",
+          "icon": "items/diamond-trim-sticker.png",
+          "amount": null,
+          "chance": "Diamond – Uncommon"
+        },
+        {
+          "item": "Super Smoothie",
+          "icon": "items/super-smoothie.png",
+          "amount": null,
+          "chance": "Diamond – Very rare"
+        },
+        {
+          "item": "Diamond Cluster Sticker",
+          "icon": "items/diamond-cluster-sticker.png",
+          "amount": null,
+          "chance": "Diamond – Very rare"
+        },
+        {
+          "item": "Red Wailing Cry Sticker",
+          "icon": "items/red-wailing-cry-sticker.png",
+          "amount": null,
+          "chance": "Rage – Extremely rare"
+        },
+        {
+          "item": "Small Shield Sticker",
+          "icon": "items/small-shield-sticker.png",
+          "amount": null,
+          "chance": "Armored – Extremely rare"
+        },
+        {
+          "item": "Wavy Cyan Hive Skin",
+          "icon": "items/wavy-cyan-hive-skin.png",
+          "amount": null,
+          "chance": "Diamond – Unbelievably rare"
+        },
+        {
+          "item": "Gingerbread Bear",
+          "icon": "items/gingerbread-bear.png",
+          "amount": null,
+          "chance": "Beesmas – Normal, Rage, Armored"
+        },
+        {
+          "item": "Snowflakes",
+          "icon": "items/snowflake.png",
+          "amount": null,
+          "chance": "Beesmas – Armored, Diamond"
+        }
+      ],
+      "notes": "Four types: normal, Rage, Armored and Diamond. You have 30 seconds to defeat one before it leaves. Some rewards have a cooldown after you get them. The wiki says this list may be incomplete."
+    },
+    {
+      "name": "King Beetle",
+      "image": "mobs/king-beetle.png",
+      "type": "boss",
+      "locations": "King Beetle's Lair",
+      "level": "7",
+      "health": "2,500 HP",
+      "respawn": "24 hours",
+      "giftedVicious": "20 hr 24 min",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "1,000,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "150",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "500",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "5",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "100",
+          "chance": "First defeat"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": "1–5 (first) / 3",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "5",
+          "chance": "Guaranteed (repeat kills)"
+        },
+        {
+          "item": "Moon Charms",
+          "icon": "items/moon-charm.png",
+          "amount": "5 / 10 / 15 / 20 / 25 / 50 / 100",
+          "chance": "Guaranteed (repeat kills)"
+        },
+        {
+          "item": "King Beetle Amulet",
+          "icon": "amulets/king-beetle.webp",
+          "amount": "1",
+          "chance": "14% (1 in 7)"
+        },
+        {
+          "item": "Tickets (bonus)",
+          "icon": "items/ticket.png",
+          "amount": "5–25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly (bonus)",
+          "icon": "items/royal-jelly.png",
+          "amount": "1–25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Ant Pass",
+          "icon": "items/ant-pass.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops (bonus)",
+          "icon": "items/gumdrops.png",
+          "amount": "5–250",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats (bonus)",
+          "icon": "items/treat.png",
+          "amount": "5–250",
+          "chance": "Possible"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": "25 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Strawberries",
+          "icon": "items/strawberry.png",
+          "amount": "25 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Blueberries",
+          "icon": "items/blueberry.png",
+          "amount": "25 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "25 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Neonberries",
+          "icon": "items/neonberry.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Red Extract",
+          "icon": "items/red-extract.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Blue Extract",
+          "icon": "items/blue-extract.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": "1–10",
+          "chance": "Common"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Enzymes",
+          "icon": "items/enzymes.png",
+          "amount": "1 / 5",
+          "chance": "Common"
+        },
+        {
+          "item": "Smooth Dice",
+          "icon": "items/smooth-dice.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Purple Potion",
+          "icon": "items/purple-potion.png",
+          "amount": "1 / 3",
+          "chance": "Rare"
+        },
+        {
+          "item": "Silver Egg",
+          "icon": "items/silver-egg.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Gold Egg",
+          "icon": "items/gold-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Basic Blue Hive Skin",
+          "icon": "items/basic-blue-hive-skin.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Basic Red Hive Skin",
+          "icon": "items/basic-red-hive-skin.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Night Bell",
+          "icon": "items/night-bell.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Star Egg",
+          "icon": "items/star-egg.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Peppermint Antennas",
+          "icon": "items/peppermint-antennas.png",
+          "amount": null,
+          "chance": "Beesmas – Possible"
+        },
+        {
+          "item": "Gingerbread Bear",
+          "icon": "items/gingerbread-bear.png",
+          "amount": null,
+          "chance": "Beesmas – Possible"
+        }
+      ]
+    },
+    {
+      "name": "Tunnel Bear",
+      "image": "mobs/tunnel-bear.png",
+      "type": "boss",
+      "locations": "White Tunnel",
+      "level": "9",
+      "health": "10,000 HP",
+      "respawn": "48 hours",
+      "giftedVicious": "40 hr 48 min",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "5,000,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "200",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "1,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Gifted Silver, Gold or Diamond Egg, or Star Egg",
+          "icon": "items/gifted-gold-egg.png",
+          "amount": "1",
+          "chance": "First defeat"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": "5",
+          "chance": "Guaranteed (repeat kills)"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "10",
+          "chance": "Guaranteed (repeat kills)"
+        },
+        {
+          "item": "Moon Charms",
+          "icon": "items/moon-charm.png",
+          "amount": "20",
+          "chance": "Guaranteed (repeat kills)"
+        },
+        {
+          "item": "Royal Jelly (bonus)",
+          "icon": "items/royal-jelly.png",
+          "amount": "5 / 10 / 20 / 50",
+          "chance": "Possible"
+        },
+        {
+          "item": "Tickets (bonus)",
+          "icon": "items/ticket.png",
+          "amount": "10 / 15 / 20 / 25 / 50 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "25–250",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "15–50 / 100 / 500 / 5,000 / 50,000",
+          "chance": "Possible"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": "50–500",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "50–500",
+          "chance": "Possible"
+        },
+        {
+          "item": "Micro-Converters",
+          "icon": "items/micro-converter.png",
+          "amount": "1 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Enzymes",
+          "icon": "items/enzymes.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Magic Beans",
+          "icon": "items/magic-bean.png",
+          "amount": "1 / 3 / 5 / 10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Moon Charms (bonus)",
+          "icon": "items/moon-charm.png",
+          "amount": "5 / 20 / 40 / 100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Ant Pass",
+          "icon": "items/ant-pass.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": "1 / 5 / 10 / 25",
+          "chance": "Common"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Loaded Dice",
+          "icon": "items/loaded-dice.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Gifted Silver Egg",
+          "icon": "items/gifted-silver-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Gifted Gold Egg",
+          "icon": "items/gifted-gold-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Gifted Diamond Egg",
+          "icon": "items/gifted-diamond-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Black Balloon",
+          "icon": "items/black-balloon.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Night Bell",
+          "icon": "items/night-bell.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Purple Potion",
+          "icon": "items/purple-potion.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Basic Black Hive Skin",
+          "icon": "items/basic-black-hive-skin.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Baby Bee Egg",
+          "icon": "bees/baby.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Black Diamond Sticker",
+          "icon": "items/black-diamond-sticker.png",
+          "amount": null,
+          "chance": "Unbelievably rare"
+        },
+        {
+          "item": "Black Star Sticker",
+          "icon": "items/black-star-sticker.png",
+          "amount": null,
+          "chance": "Unbelievably rare"
+        },
+        {
+          "item": "Super Smoothie",
+          "icon": "items/super-smoothie.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Star Egg",
+          "icon": "items/star-egg.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Bear Bee Voucher",
+          "icon": "items/bear-bee-voucher.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Gingerbread Bears",
+          "icon": "items/gingerbread-bear.png",
+          "amount": "1 / 5",
+          "chance": "Beesmas – Possible"
+        },
+        {
+          "item": "Beesmas Tree Hat",
+          "icon": "items/beesmas-tree-hat.png",
+          "amount": null,
+          "chance": "Beesmas – Possible"
+        }
+      ],
+      "notes": "Drops its tokens in a straight line. Can instantly defeat players who get too close. You can get more than one stack of the same bonus drop in one defeat."
+    },
+    {
+      "name": "Stump Snail",
+      "image": "mobs/stump-snail.png",
+      "type": "boss",
+      "locations": "Stump Field",
+      "level": "6",
+      "health": "30,000,000 HP",
+      "respawn": "96 hours (4 days)",
+      "giftedVicious": "81 hr 36 min",
+      "drops": [
+        {
+          "item": "Shell Amulet (Bronze or better)",
+          "icon": "amulets/shell.webp",
+          "amount": "1",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "30,000,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "500",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "2,000",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": "1–100",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": "1–10",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "50–250",
+          "chance": "Possible"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": "10–1,000",
+          "chance": "Possible"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": "25–10,000",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gumdrops",
+          "icon": "items/gumdrops.png",
+          "amount": "100–2,500",
+          "chance": "Possible"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": "10–500",
+          "chance": "Possible"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "10–500",
+          "chance": "Possible"
+        },
+        {
+          "item": "Neonberries",
+          "icon": "items/neonberry.png",
+          "amount": "1–100",
+          "chance": "Possible"
+        },
+        {
+          "item": "Magic Beans",
+          "icon": "items/magic-bean.png",
+          "amount": "1–25",
+          "chance": "Possible"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": "1–10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Enzymes",
+          "icon": "items/enzymes.png",
+          "amount": "1–10",
+          "chance": "Possible"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": "1–5",
+          "chance": "Possible"
+        },
+        {
+          "item": "Gold Egg",
+          "icon": "items/gold-egg.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Right Facing Stump Snail Sticker",
+          "icon": "items/right-facing-stump-snail-sticker.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Gifted Silver Egg",
+          "icon": "items/gifted-silver-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Gifted Gold Egg",
+          "icon": "items/gifted-gold-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Gifted Diamond Egg",
+          "icon": "items/gifted-diamond-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Mythic Egg",
+          "icon": "items/mythic-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Basic Green Hive Skin",
+          "icon": "items/basic-green-hive-skin.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Left / Right Gold Swirl Fleuron Sticker",
+          "icon": "items/gold-swirl-fleuron-sticker.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Star Egg",
+          "icon": "items/star-egg.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Gingerbread Bears",
+          "icon": "items/gingerbread-bear.png",
+          "amount": "5–25",
+          "chance": "Beesmas – Guaranteed"
+        }
+      ],
+      "notes": "Its health saves if you leave and come back."
+    },
+    {
+      "name": "Coconut Crab",
+      "image": "mobs/coconut-crab.png",
+      "type": "boss",
+      "locations": "Coconut Field",
+      "level": "12",
+      "health": "250,000 HP",
+      "respawn": "36 hours",
+      "giftedVicious": "30 hr 36 min",
+      "drops": [
+        {
+          "item": "Battle Points",
+          "icon": "items/battle-points.png",
+          "amount": "400",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "2,500",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Coconuts",
+          "icon": "items/coconut.png",
+          "amount": "More the faster you win",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Micro-Converters",
+          "icon": "items/micro-converter.png",
+          "amount": "More the faster you win",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tropical Drinks",
+          "icon": "items/tropical-drink.png",
+          "amount": "More the faster you win",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": "More the faster you win",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": "More the faster you win",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Magic Beans",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Robo Pass",
+          "icon": "items/robo-pass.png",
+          "amount": null,
+          "chance": "Uncommon"
+        },
+        {
+          "item": "Neonberry",
+          "icon": "items/neonberry.png",
+          "amount": null,
+          "chance": "Somewhat rare"
+        },
+        {
+          "item": "Silver Egg",
+          "icon": "items/silver-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Diamond Egg",
+          "icon": "items/diamond-egg.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Night Bell",
+          "icon": "items/night-bell.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Atomic Treat",
+          "icon": "items/atomic-treat.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Super Smoothie",
+          "icon": "items/super-smoothie.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Gifted Gold Egg",
+          "icon": "items/gifted-gold-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Gifted Diamond Egg",
+          "icon": "items/gifted-diamond-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Mythic Egg",
+          "icon": "items/mythic-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Basic White Hive Skin",
+          "icon": "items/basic-white-hive-skin.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Star Treat",
+          "icon": "items/star-treat.png",
+          "amount": null,
+          "chance": "Exceptionally rare"
+        },
+        {
+          "item": "Cyan Hilted Sword Sticker",
+          "icon": "items/cyan-hilted-sword-sticker.png",
+          "amount": null,
+          "chance": "Unbelievably rare"
+        },
+        {
+          "item": "Gingerbread Bears",
+          "icon": "items/gingerbread-bear.png",
+          "amount": null,
+          "chance": "Beesmas – Guaranteed"
+        }
+      ],
+      "notes": "Drops no honey. Faster kills give more and better loot. Health does NOT save if you leave Coconut Field."
+    },
+    {
+      "name": "Commando Chick",
+      "image": "mobs/commando-chick.png",
+      "type": "special",
+      "locations": "Commando Chick's Hideout",
+      "level": "3–25",
+      "health": "150 up to 10,000,000 (grows with each capture)",
+      "respawn": "30 minutes",
+      "giftedVicious": "25 min 30 sec",
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "2,400 up to billions",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "5",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "1",
+          "chance": "Most captures"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": "2 at first, rising to 18",
+          "chance": "Every capture"
+        },
+        {
+          "item": "Pineapples",
+          "icon": "items/pineapple.png",
+          "amount": "2 at first, rising to 18",
+          "chance": "Every capture"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": "2–4",
+          "chance": "Every capture"
+        },
+        {
+          "item": "Ant Pass",
+          "icon": "items/ant-pass.png",
+          "amount": "1",
+          "chance": "Some captures from #27"
+        },
+        {
+          "item": "Glue",
+          "icon": "items/glue.png",
+          "amount": "1",
+          "chance": "Capture #5"
+        },
+        {
+          "item": "Red Extract",
+          "icon": "items/red-extract.png",
+          "amount": "2",
+          "chance": "Capture #9"
+        },
+        {
+          "item": "Gold Egg",
+          "icon": "items/gold-egg.png",
+          "amount": "1",
+          "chance": "Capture #10"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": "1",
+          "chance": "Capture #15"
+        },
+        {
+          "item": "Blue Extract",
+          "icon": "items/blue-extract.png",
+          "amount": "3",
+          "chance": "Capture #20"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "100",
+          "chance": "Capture #25"
+        },
+        {
+          "item": "Stingers",
+          "icon": "items/stinger.png",
+          "amount": "10",
+          "chance": "Capture #30"
+        },
+        {
+          "item": "Ant Passes + Stingers",
+          "icon": "items/ant-pass.png",
+          "amount": "10 + 10",
+          "chance": "Capture #40"
+        },
+        {
+          "item": "Mythic Egg",
+          "icon": "items/mythic-egg.png",
+          "amount": "1",
+          "chance": "Capture #50"
+        },
+        {
+          "item": "Star Treat",
+          "icon": "items/star-treat.png",
+          "amount": "1",
+          "chance": "Capture #100"
+        },
+        {
+          "item": "Commander Bee Egg",
+          "icon": "bees/commander.png",
+          "amount": "1",
+          "chance": "Capture #200"
+        }
+      ],
+      "notes": "Rewards are fixed for each capture number rather than random, and Loot Luck doesn't affect them. Its shell blocks attacks."
+    },
+    {
+      "name": "Mondo Chick",
+      "image": "mobs/mondo-chick.png",
+      "type": "special",
+      "locations": "Mountain Top Field",
+      "level": "8",
+      "health": "300,000 HP",
+      "respawn": "45 minutes – 1 hour",
+      "giftedVicious": null,
+      "drops": [
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": null,
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Treats",
+          "icon": "items/treat.png",
+          "amount": null,
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bitterberries",
+          "icon": "items/bitterberry.png",
+          "amount": "More the faster you win",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Neonberries",
+          "icon": "items/neonberry.png",
+          "amount": "Up to 2",
+          "chance": "Very common"
+        },
+        {
+          "item": "Field Dice",
+          "icon": "items/field-dice.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Micro-Converters",
+          "icon": "items/micro-converter.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Small Blue Chick Sticker",
+          "icon": "items/small-blue-chick-sticker.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Mythic Egg",
+          "icon": "items/mythic-egg.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Basic Pink Hive Skin",
+          "icon": "items/basic-pink-hive-skin.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Star Treat",
+          "icon": "items/star-treat.png",
+          "amount": null,
+          "chance": "Unfathomably rare"
+        },
+        {
+          "item": "Snowflakes",
+          "icon": "items/snowflake.png",
+          "amount": "More the faster you win",
+          "chance": "Beesmas – Guaranteed"
+        },
+        {
+          "item": "Snowglobe",
+          "icon": "items/snowglobe.png",
+          "amount": null,
+          "chance": "Beesmas – Rare"
+        }
+      ]
+    },
+    {
+      "name": "Rogue Vicious Bee",
+      "image": "mobs/rogue-vicious-bee.png",
+      "type": "special",
+      "locations": "Clover, Spider, Cactus, Rose, Mountain Top Field, Pepper Patch",
+      "level": "1–12",
+      "health": "Scales with level (higher if Gifted)",
+      "respawn": "Every 10–30 minutes",
+      "giftedVicious": null,
+      "drops": [
+        {
+          "item": "Stingers",
+          "icon": "items/stinger.png",
+          "amount": "1 / 2 / 3 / 4 (levels 1–3 / 4–6 / 7–9 / 10–12)",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Stingers (Gifted)",
+          "icon": "items/stinger.png",
+          "amount": "6 / 9 / 12 / 15",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Stingers (daily bonus)",
+          "icon": "items/stinger.png",
+          "amount": "5",
+          "chance": "First kill each day"
+        },
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "Based on damage dealt",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Bond",
+          "icon": null,
+          "amount": "50 + 50 per level above 2",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Icicles Beequip",
+          "icon": "items/icicles.png",
+          "amount": null,
+          "chance": "Beesmas – Rarer at low levels"
+        }
+      ],
+      "notes": "You get stingers for dealing any damage, even if you leave or get knocked out. About 1 in 30–40 spawn Gifted. The daily stinger bonus has a 22-hour cooldown. Spikes hit for 40 (50 if Gifted)."
+    },
+    {
+      "name": "Wild Windy Bee",
+      "image": "mobs/wild-windy-bee.png",
+      "type": "special",
+      "locations": "Any field except Stump Field, Ant Field and the Hive Hub",
+      "level": "1+ (levels up each defeat)",
+      "health": "500 HP base, grows with level",
+      "respawn": null,
+      "giftedVicious": null,
+      "drops": [
+        {
+          "item": "Pollen cloud (+25% pollen, +10% instant conversion)",
+          "icon": null,
+          "amount": "10 sec",
+          "chance": "Guaranteed"
+        },
+        {
+          "item": "Honey",
+          "icon": "items/honey.png",
+          "amount": "Based on damage dealt",
+          "chance": "Possible"
+        },
+        {
+          "item": "Cloud Vial",
+          "icon": "items/cloud-vial.png",
+          "amount": null,
+          "chance": "Better odds at higher levels"
+        },
+        {
+          "item": "Royal Jelly",
+          "icon": "items/royal-jelly.png",
+          "amount": null,
+          "chance": "Possible"
+        },
+        {
+          "item": "Sunflower Seeds",
+          "icon": "items/sunflower-seed.png",
+          "amount": "Limited per day",
+          "chance": "Possible"
+        },
+        {
+          "item": "Tickets",
+          "icon": "items/ticket.png",
+          "amount": "Up to 20 per day",
+          "chance": "Possible"
+        },
+        {
+          "item": "Field Dice",
+          "icon": "items/field-dice.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Oil",
+          "icon": "items/oil.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Magic Bean",
+          "icon": "items/magic-bean.png",
+          "amount": null,
+          "chance": "Common"
+        },
+        {
+          "item": "Glitter",
+          "icon": "items/glitter.png",
+          "amount": null,
+          "chance": "Uncommon"
+        },
+        {
+          "item": "Star Jelly",
+          "icon": "items/star-jelly.png",
+          "amount": null,
+          "chance": "Uncommon"
+        },
+        {
+          "item": "Simple Cloud Sticker",
+          "icon": "items/simple-cloud-sticker.png",
+          "amount": null,
+          "chance": "Uncommon"
+        },
+        {
+          "item": "Blowing Leaf Sticker",
+          "icon": "items/blowing-leaf-sticker.png",
+          "amount": null,
+          "chance": "Rare"
+        },
+        {
+          "item": "Tropical Drink",
+          "icon": "items/tropical-drink.png",
+          "amount": null,
+          "chance": "Very rare (better in Coconut Field)"
+        },
+        {
+          "item": "Grey Raining Cloud Sticker",
+          "icon": "items/grey-raining-cloud-sticker.png",
+          "amount": null,
+          "chance": "Very rare"
+        },
+        {
+          "item": "Night Bell",
+          "icon": "items/night-bell.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Tornado Sticker",
+          "icon": "items/tornado-sticker.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "Stretched Head Bear Sticker",
+          "icon": "items/stretched-head-bear-sticker.png",
+          "amount": null,
+          "chance": "Extremely rare"
+        },
+        {
+          "item": "x2 Bee Gather Voucher",
+          "icon": "items/x2-bee-gather-voucher.png",
+          "amount": null,
+          "chance": "Nearly impossible"
+        },
+        {
+          "item": "Snowflakes",
+          "icon": "items/snowflake.png",
+          "amount": "Limited per day",
+          "chance": "Beesmas – Possible"
+        }
+      ],
+      "notes": "Moves to a new field after each defeat and leaves after 5 minutes. Drops depend on how much of the damage you dealt, and get much weaker if you defeat it too many times in one day."
+    },
+    {
+      "name": "Stick Bug",
+      "image": "mobs/stick-bug.png",
+      "type": "special",
+      "locations": "Top of the tallest mushroom, Mushroom Field",
+      "level": "1+ (no limit)",
+      "health": "Scales with level",
+      "respawn": "36 hours (or anytime for 50 Tickets)",
+      "giftedVicious": null,
+      "drops": [],
+      "notes": "Rewards come from the Stick Bug Challenge and its Stick Nymphs rather than a fixed drop table."
+    }
+  ],
+  "note": "Respawn: standard time; 'giftedVicious' = time with a Gifted Vicious Bee in your hive. Chance words follow the community wiki's rarity scale. Loot Luck raises the odds of most possible drops. Amounts written as 1 / 5 / 10 are the exact stack sizes a drop can come in; 1–25 is a range.",
+  "sources": "Bee Swarm Simulator Fandom wiki mob pages (drops sections and infoboxes), read 2026-11-20: https://bee-swarm-simulator.fandom.com/wiki/Mobs. Commando Chick per-capture rewards: https://bee-swarm-simulator.fandom.com/wiki/Commando_Chick/Drops. Icons: the wiki's image CDN, hosted locally under /assets/img/.",
+  "verifiedAt": "2026-11-20"
+}

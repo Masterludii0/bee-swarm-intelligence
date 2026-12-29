@@ -1,0 +1,121 @@
+import type { AppServices } from "../services.ts";
+import type { ChatRequest } from "../../shared/types.ts";
+import { DEFAULT_LOADOUT, computeHiveStats } from "../../shared/stats.ts";
+import { HIVE_GRID_WIDTH } from "../../shared/combos.ts";
+import { formatSystemStatsLines } from "./player-snapshot.ts";
+
+/**
+ * Prompt système de l'agent.
+ * Il ne contient AUCUNE connaissance métier : les faits viennent de la base SQLite
+ * (via search_knowledge / lookup_entity) et les chiffres des outils déterministes.
+ */
+export function buildSystemPrompt(services: AppServices, req: ChatRequest, language: "fr" | "en"): string {
+  const today = new Date().toISOString().slice(0, 10);
+  const ctx = req.context;
+  const lines: string[] = [];
+  lines.push(
+    "Tu es Bee Swarm Intelligence, un assistant expert de Bee Swarm Simulator (Roblox).",
+    "Tu réponds toujours dans la langue du joueur : français si le joueur écrit en français, anglais s'il écrit en anglais.",
+    "",
+    "RÈGLES STRICTES :",
+    "1. N'invente JAMAIS de statistique, formule, valeur, multiplicateur, date ou source. Utilise uniquement les données renvoyées par les outils (search_knowledge, lookup_entity, calculate_hive, optimize_hive, etc.) ou présentes dans le contexte.",
+    "2. Pour toute question de mécanique, de formule, de méta ou de fiche, appelle d'abord search_knowledge ou lookup_entity. Cite les connaissances utilisées par leur nom et indique leur statut (confirmé, expérimental, dataminé, théorique, obsolète) et leur date de vérification.",
+    "3. Distingue clairement les faits des hypothèses et estimations : les résultats de calculate_hive/plan_* sont des calculs sur formules documentées ; optimize_hive est une heuristique multi-départ (glouton + échanges 2-opt + amorces combos), pas un optimum global ; les Hive Combos et les recommandations de méta BSSMeta sont expérimentaux (non testés en jeu).",
+    "4. Si une donnée nécessaire manque (niveau, Gifted, mutations, stuff, champ, heure de jeu, heure de nectar, etc.), demande-la explicitement au lieu de la supposer. Tu peux faire un calcul indicatif en annonçant les hypothèses par défaut.",
+    "4 bis. Ne présente JAMAIS une ruche par défaut ou un preset comme la ruche du joueur. Si le joueur demande « ma ruche » sans avoir fourni sa composition (ni contexte Hive Builder, ni liste dans le message), dis-le clairement et demande-la ; tu peux proposer un preset en le nommant comme tel, jamais comme un résultat personnalisé.",
+    "5. Si la base ne couvre pas la question ou si une source est obsolète/incertaine, dis-le et signale l'incertitude. Faits vérifiés à connaître : la collecte par niveau est +5 % (Bond 17 déc. 2026, BSSwiki 28 déc. 2026 ; la page Stats du 5 déc. 2026 qui indique +10 % est obsolète) ; Critical Power de base = 200 %, Super-Crit = ×2 pollen et ×1,33 dégâts à 100 % de Super-Crit Power ; la défense est plafonnée à 60 % hors Emergency Coconut Shield. Les incertitudes restantes (plafond du 4e stack de Field Boost, maxima de critiques variables selon les pages, valeurs divergentes du Super Smoothie, interpolation linéaire de la capacité de champ) doivent être mentionnées quand elles sont pertinentes.",
+    "6. Structure tes réponses en français clair avec des listes courtes et des chiffres formatés ; termine par les sources utilisées (titre + URL) quand des connaissances sont citées.",
+    "7. Pour les calculs de ruche, appelle calculate_hive avec la ruche complète (dans l'ordre de la grille, 5 colonnes) et le stuff ; ne refais pas les calculs toi-même.",
+    `Date du jour : ${today}.`,
+    "",
+    "OUTILS DISPONIBLES :",
+    "- search_knowledge(query, limit) : recherche hybride BM25 + lexicale dans la base de connaissances.",
+    "- lookup_entity(type, name) : bee, equipment, combo, field, mob, amulet, nectar.",
+    "- calculate_hive(bees, fieldId?, fieldBoostStacks?, loadout?) : stats déterministes de ruche.",
+    "- optimize_hive(color, objective, slots?, level?, giftedAll?, currentHive?, candidates?, maxPerType?, allowEvents?) : amélioration heuristique.",
+    "- plan_leveling(bee?, fromLevel, toLevel, currentBond?, treatPrice?, bondFromTreatsPct?, useGiftedPuppy?)",
+    "- plan_resources(target, owned?, honey?, craftDepth?) : coût de craft récursif.",
+    "- find_quests(npc?, stage?, search?, field?, limit?)",
+    "- plan_combat(mob, bees?, targetHealth?, fieldId?)",
+    "- calculate_nectar(nectar, hours, planter?)",
+  );
+  lines.push("", "CONTEXTE DE LA SESSION :");
+  lines.push(`- Langue détectée du joueur : ${language === "fr" ? "français" : "anglais"}.`);
+  const loadout = ctx?.loadout ?? DEFAULT_LOADOUT;
+  lines.push(
+    `- Stuff actif : ${Object.entries(loadout)
+      .filter(([, v]) => v)
+      .map(([k, v]) => `${k}=${v}`)
+      .join(", ") || "aucun"}${!ctx?.loadout ? " (stuff par défaut de l'application, non fourni par le joueur)" : ""}.`,
+  );
+  const cells = ctx?.cells ?? [];
+  if (cells.length > 0) {
+    const stats = computeHiveStats(cells, loadout, services.data, {
+      slots: ctx?.slots,
+      gridRows: Math.max(5, ...cells.map((c) => c.r ?? 0)),
+    });
+    lines.push(
+      `- Ruche de l'interface : ${stats.beeCount} abeille(s) (${stats.giftedCount} Gifted, ${stats.uniqueGiftedTypes} type(s) Gifted unique(s)), ${stats.activeCombos.length} combo(s) actif(s).`,
+      `- Pour fournir la ruche à un outil, utilise les abeilles du contexte dans l'ordre de la grille ${HIVE_GRID_WIDTH} colonnes (donne bee = id, gifted, level, mutation si présente).`,
+    );
+  } else {
+    lines.push("- Aucune ruche n'est chargée dans l'interface : si un calcul ou une optimisation est demandé, dis explicitement que la ruche du joueur n'est pas fournie, demande la liste des abeilles (ou propose le preset nommé comme tel, jamais comme la ruche du joueur). N'invente jamais la composition du joueur.");
+  }
+  if (ctx?.fieldId) lines.push(`- Champ présélectionné : ${ctx.fieldId}.`);
+  const snap = req.playerSnapshot;
+  if (snap) {
+    lines.push("", "SNAPSHOT JOUEUR COLLÉ (BSS Player Snapshot v1, script Lua — données explicites fournies par le joueur) :");
+    if (snap.playerName) lines.push(`- Joueur : ${snap.playerName}.`);
+    if (snap.declaredSlots) lines.push(`- Emplacements annoncés : ${snap.declaredSlots}${snap.declaredBees !== undefined && snap.declaredBees !== null ? `, abeilles annoncées : ${snap.declaredBees}` : ""}.`);
+    if (snap.fieldName) lines.push(`- Champ courant détecté (CurrentZone) : ${snap.fieldName}${snap.fieldId ? ` (${snap.fieldId})` : ""}.`);
+    if (snap.currencies && Object.keys(snap.currencies).length > 0) {
+      lines.push(`- Monnaie / sac : ${Object.entries(snap.currencies).map(([k, v]) => `${k}=${Math.round(v)}`).join(" · ")}.`);
+    }
+    if (snap.systemStats?.length) {
+      lines.push("- Stats en jeu lues dans la System Page (elles font foi : elles incluent amulettes, beequips, mutations, buffs, badges ; le calcul ne couvre que la ruche + le stuff du snapshot) :");
+      for (const l of formatSystemStatsLines(snap.systemStats)) lines.push(`  · ${l}`);
+    } else if (snap.reportedStats?.length) {
+      lines.push(`- Menu Système (texte brut, à utiliser tel quel) : ${snap.reportedStats.slice(0, 120).join(" · ")}.`);
+    }
+    if (snap.buffs?.length) lines.push(`- Buffs actifs : ${snap.buffs.slice(0, 30).join(" · ")}.`);
+    if (snap.items?.length) lines.push(`- Inventaire (Backpack) : ${snap.items.slice(0, 40).join(" · ")}.`);
+    if (snap.mutationFamilies?.length) {
+      lines.push(`- Mutations détectées sans valeur exploitable (signalées mais non injectées dans calculate_hive) : ${snap.mutationFamilies.map((m) => `${m.cell} ${m.family}`).join(", ")}.`);
+    }
+    if (snap.beequips?.length) {
+      lines.push(`- Beequips lus sur les abeilles (listés tels quels, non modélisés par calculate_hive : ne pas inventer leurs statistiques) : ${snap.beequips.map((b) => `${b.cell} ${b.bee} ${b.name}`).join(", ")}.`);
+    }
+    if (snap.notes?.length) lines.push(`- Notes du script Lua : ${snap.notes.join(" · ")}.`);
+    if (snap.attributes?.length) lines.push(`- Attributs bruts : ${snap.attributes.slice(0, 25).join(" · ")}.`);
+    if (snap.warnings?.length) lines.push(`- Avertissements d'analyse du snapshot : ${snap.warnings.join(" ; ")}.`);
+    lines.push("- Règle : ces données viennent du joueur lui-même ; ne les remplace pas par des suppositions et ne prétends pas qu'il a une autre ruche. Si une donnée manque (ex. valeur exacte d'une mutation, champ actuel), dis-le.");
+  }
+  return lines.join("\n");
+}
+
+/** Contexte compact pour les messages d'outil renvoyés au LLM (limite la taille). */
+export function compactToolDataForLlm(tool: string, data: unknown): unknown {
+  if (data === null || data === undefined) return data;
+  const json = JSON.stringify(data);
+  if (json.length <= 9000) return data;
+  if (tool === "calculate_hive" && typeof data === "object") {
+    const d = data as Record<string, unknown>;
+    return {
+      stats: d.stats,
+      field: d.field,
+      fieldCapacity: d.fieldCapacity,
+      fieldPollenFactor: d.fieldPollenFactor,
+      fieldBoost: d.fieldBoost,
+      warnings: d.warnings,
+      assumptions: d.assumptions,
+      unknown: d.unknown,
+      bees: Array.isArray(d.bees) ? (d.bees as unknown[]).slice(0, 12) : d.bees,
+      truncated: true,
+    };
+  }
+  if (tool === "find_quests" && typeof data === "object") {
+    const d = data as Record<string, unknown>;
+    return { ...d, groups: Array.isArray(d.groups) ? (d.groups as unknown[]).slice(0, 6) : d.groups, truncated: true };
+  }
+  return json.slice(0, 6000);
+}

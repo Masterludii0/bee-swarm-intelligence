@@ -1,0 +1,542 @@
+{
+  "recipes": {
+    "Red Extract": {
+      "Royal Jelly": 10,
+      "Strawberries": 50
+    },
+    "Blue Extract": {
+      "Royal Jelly": 10,
+      "Blueberries": 50
+    },
+    "Enzymes": {
+      "Royal Jelly": 10,
+      "Pineapples": 50
+    },
+    "Oil": {
+      "Royal Jelly": 10,
+      "Sunflower Seeds": 50
+    },
+    "Glue": {
+      "Royal Jelly": 10,
+      "Gumdrops": 50
+    },
+    "Tropical Drink": {
+      "Coconuts": 10,
+      "Enzymes": 2,
+      "Oil": 2
+    },
+    "Gumdrops": {
+      "Pineapples": 3,
+      "Strawberries": 3,
+      "Blueberries": 3
+    },
+    "Moon Charm": {
+      "Royal Jelly": 1,
+      "Pineapples": 5,
+      "Gumdrops": 5
+    },
+    "Glitter": {
+      "Moon Charm": 25,
+      "Magic Bean": 1
+    },
+    "Star Jelly": {
+      "Royal Jelly": 100,
+      "Glitter": 3
+    },
+    "Purple Potion": {
+      "Neonberries": 3,
+      "Red Extract": 3,
+      "Blue Extract": 3,
+      "Glue": 3
+    },
+    "Soft Wax": {
+      "Honeysuckles": 5,
+      "Oil": 1,
+      "Enzymes": 1,
+      "Royal Jelly": 10
+    },
+    "Hard Wax": {
+      "Soft Wax": 3,
+      "Enzymes": 3,
+      "Bitterberries": 33,
+      "Royal Jelly": 33
+    },
+    "Swirled Wax": {
+      "Hard Wax": 3,
+      "Soft Wax": 9,
+      "Purple Potion": 6,
+      "Royal Jelly": 3333
+    },
+    "Caustic Wax": {
+      "Hard Wax": 5,
+      "Enzymes": 5,
+      "Neonberries": 25,
+      "Royal Jelly": 5252
+    },
+    "Field Dice": {
+      "Soft Wax": 1,
+      "Whirligig": 1,
+      "Red Extract": 1,
+      "Blue Extract": 1
+    },
+    "Smooth Dice": {
+      "Field Dice": 3,
+      "Soft Wax": 3,
+      "Whirligig": 3,
+      "Oil": 3
+    },
+    "Loaded Dice": {
+      "Smooth Dice": 3,
+      "Hard Wax": 3,
+      "Oil": 3,
+      "Glue": 1
+    },
+    "Super Smoothie": {
+      "Neonberries": 3,
+      "Star Jelly": 3,
+      "Purple Potion": 3,
+      "Tropical Drink": 6
+    },
+    "Turpentine": {
+      "Super Smoothie": 10,
+      "Caustic Wax": 10,
+      "Star Jelly": 100,
+      "Honeysuckles": 1000
+    }
+  },
+  "equipmentCosts": {
+    "Helmet": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 30000,
+        "Pineapples": 5,
+        "Moon Charm": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Helmet"
+    },
+    "Propeller Hat": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 2500000,
+        "Gumdrops": 25,
+        "Pineapples": 100,
+        "Moon Charm": 5
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Propeller_Hat"
+    },
+    "Beekeeper's Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 20000000,
+        "Enzymes": 5,
+        "Glue": 3,
+        "Glitter": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Beekeeper's_Mask"
+    },
+    "Fire Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 100000000,
+        "Strawberries": 500,
+        "Red Extract": 50,
+        "Enzymes": 25,
+        "Glue": 15
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Fire_Mask"
+    },
+    "Bubble Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 100000000,
+        "Blueberries": 500,
+        "Blue Extract": 50,
+        "Oil": 25,
+        "Glitter": 15
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Bubble_Mask"
+    },
+    "Honey Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 100000000,
+        "Treats": 9999,
+        "Oil": 50,
+        "Enzymes": 25,
+        "Gold Eggs": 5
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Honey_Mask"
+    },
+    "Strange Goggles": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 77,
+        "Micro-Converter": 1,
+        "7-Pronged Cogs": 7
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Strange_Goggles"
+    },
+    "Demon Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 5000000000,
+        "Stingers": 500,
+        "Red Extract": 250,
+        "Enzymes": 150,
+        "Glue": 100,
+        "Invigorating Vial": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Demon_Mask"
+    },
+    "Diamond Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 5000000000,
+        "Blue Extract": 250,
+        "Oil": 150,
+        "Glitter": 100,
+        "Diamond Eggs": 5,
+        "Comforting Vial": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Diamond_Mask"
+    },
+    "Gummy Mask": {
+      "category": "Hats and masks",
+      "ingredients": {
+        "Honey": 5000000000,
+        "Glue": 250,
+        "Enzymes": 100,
+        "Oil": 100,
+        "Glitter": 100,
+        "Satisfying Vial": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Gummy_Mask"
+    },
+    "Red Port-O-Hive": {
+      "category": "Bags",
+      "ingredients": {
+        "Honey": 12500000,
+        "Red Extract": 2,
+        "Soft Wax": 2
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Red_Port-O-Hive"
+    },
+    "Blue Port-O-Hive": {
+      "category": "Bags",
+      "ingredients": {
+        "Honey": 12500000,
+        "Blue Extract": 2,
+        "Soft Wax": 2
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Blue_Port-O-Hive"
+    },
+    "Porcelain Port-O-Hive": {
+      "category": "Bags",
+      "ingredients": {
+        "Honey": 250000000,
+        "Glitter": 3,
+        "Soft Wax": 3,
+        "Moon Charm": 10
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Porcelain_Port-O-Hive"
+    },
+    "Coconut Canister": {
+      "category": "Bags",
+      "ingredients": {
+        "Honey": 25000000000,
+        "Coconuts": 250,
+        "Tropical Drink": 150,
+        "Red Extract": 150,
+        "Blue Extract": 150,
+        "Refreshing Vial": 2
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Canister"
+    },
+    "Belt Pocket": {
+      "category": "Belts",
+      "ingredients": {
+        "Honey": 14000,
+        "Sunflower Seeds": 10
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Belt_Pocket"
+    },
+    "Belt Bag": {
+      "category": "Belts",
+      "ingredients": {
+        "Honey": 440000,
+        "Pineapples": 50,
+        "Sunflower Seeds": 50,
+        "Stingers": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Belt_Bag"
+    },
+    "Mondo Belt Bag": {
+      "category": "Belts",
+      "ingredients": {
+        "Honey": 12400000,
+        "Soft Wax": 1,
+        "Pineapples": 150,
+        "Sunflower Seeds": 150,
+        "Stingers": 10
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Mondo_Belt_Bag"
+    },
+    "Honeycomb Belt": {
+      "category": "Belts",
+      "ingredients": {
+        "Honey": 75000000,
+        "Enzymes": 50,
+        "Glue": 50,
+        "Oil": 25
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Honeycomb_Belt"
+    },
+    "Petal Belt": {
+      "category": "Belts",
+      "ingredients": {
+        "Honey": 15000000000,
+        "Star Jelly": 25,
+        "Glitter": 50,
+        "Glue": 100,
+        "Spirit Petal": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Petal_Belt"
+    },
+    "Coconut Belt": {
+      "category": "Belts",
+      "ingredients": {
+        "Honey": 7500000000000,
+        "Coconuts": 500,
+        "Tropical Drink": 1500,
+        "Purple Potion": 200,
+        "Hard Wax": 200,
+        "Turpentine": 3,
+        "Refreshing Vial": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Belt"
+    },
+    "Basic Boots": {
+      "category": "Boots",
+      "ingredients": {
+        "Honey": 4400,
+        "Sunflower Seeds": 3,
+        "Blueberries": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Basic_Boots"
+    },
+    "Hiking Boots": {
+      "category": "Boots",
+      "ingredients": {
+        "Honey": 2200000,
+        "Blueberries": 50,
+        "Strawberries": 50
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Hiking_Boots"
+    },
+    "Beekeeper's Boots": {
+      "category": "Boots",
+      "ingredients": {
+        "Honey": 15000000,
+        "Oil": 5,
+        "Red Extract": 3,
+        "Blue Extract": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Beekeeper's_Boots"
+    },
+    "Coconut Clogs": {
+      "category": "Boots",
+      "ingredients": {
+        "Honey": 10000000000,
+        "Coconuts": 150,
+        "Tropical Drink": 50,
+        "Glue": 100,
+        "Oil": 100,
+        "Refreshing Vial": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Coconut_Clogs"
+    },
+    "Gummy Boots": {
+      "category": "Boots",
+      "ingredients": {
+        "Honey": 100000000000,
+        "Glue": 500,
+        "Glitter": 250,
+        "Red Extract": 250,
+        "Blue Extract": 250,
+        "Satisfying Vial": 1,
+        "Motivating Vial": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Gummy_Boots"
+    },
+    "Bomber Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 300000,
+        "Sunflower Seeds": 25
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Bomber_Guard"
+    },
+    "Brave Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 300000,
+        "Stingers": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Brave_Guard"
+    },
+    "Hasty Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 300000,
+        "Moon Charm": 5
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Hasty_Guard"
+    },
+    "Looker Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 300000,
+        "Sunflower Seeds": 25
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Looker_Guard"
+    },
+    "Red Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 750000,
+        "Strawberries": 50,
+        "Royal Jelly": 1,
+        "Stingers": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Red_Guard"
+    },
+    "Blue Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 1000000,
+        "Blueberries": 50,
+        "Royal Jelly": 1,
+        "Moon Charm": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Blue_Guard"
+    },
+    "Elite Red Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 5000000,
+        "Red Extract": 3,
+        "Strawberries": 50,
+        "Royal Jelly": 5,
+        "Stingers": 5
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Elite_Red_Guard"
+    },
+    "Elite Blue Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 5000000,
+        "Blue Extract": 3,
+        "Blueberries": 50,
+        "Royal Jelly": 5,
+        "Moon Charm": 15
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Elite_Blue_Guard"
+    },
+    "Riley Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 30000000,
+        "Red Extract": 10,
+        "Strawberries": 100,
+        "Glue": 5,
+        "Stingers": 25
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Riley_Guard"
+    },
+    "Bucko Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 30000000,
+        "Blue Extract": 10,
+        "Blueberries": 100,
+        "Glue": 5,
+        "Moon Charm": 75
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Bucko_Guard"
+    },
+    "Crimson Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 200000000,
+        "Red Extract": 100,
+        "Stingers": 100,
+        "Oil": 50,
+        "Glitter": 25
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Crimson_Guard"
+    },
+    "Cobalt Guard": {
+      "category": "Guards",
+      "ingredients": {
+        "Honey": 200000000,
+        "Blue Extract": 100,
+        "Stingers": 100,
+        "Enzymes": 50,
+        "Glitter": 25
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Cobalt_Guard"
+    },
+    "Petal Wand": {
+      "category": "Tools",
+      "ingredients": {
+        "Honey": 1500000000,
+        "Star Jelly": 10,
+        "Glitter": 25,
+        "Enzymes": 75,
+        "Spirit Petal": 1
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Petal_Wand"
+    },
+    "Dark Scythe": {
+      "category": "Tools",
+      "ingredients": {
+        "Honey": 2500000000000,
+        "Red Extract": 1500,
+        "Stingers": 150,
+        "Hard Wax": 100,
+        "Caustic Wax": 50,
+        "Super Smoothie": 50,
+        "Invigorating Vial": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Dark_Scythe"
+    },
+    "Tide Popper": {
+      "category": "Tools",
+      "ingredients": {
+        "Honey": 2500000000000,
+        "Blue Extract": 1500,
+        "Stingers": 150,
+        "Tropical Drink": 150,
+        "Swirled Wax": 75,
+        "Super Smoothie": 50,
+        "Comforting Vial": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Tide_Popper"
+    },
+    "Gummyballer": {
+      "category": "Tools",
+      "ingredients": {
+        "Honey": 10000000000000,
+        "Glue": 1500,
+        "Gumdrops": 2000,
+        "Caustic Wax": 50,
+        "Super Smoothie": 50,
+        "Turpentine": 5,
+        "Satisfying Vial": 3
+      },
+      "source": "https://bee-swarm-simulator.fandom.com/wiki/Gummyballer"
+    }
+  },
+  "reviewed": "2026-11-20",
+  "source": "https://beeswarmsimulatorwiki.com/wiki/blender/"
+}

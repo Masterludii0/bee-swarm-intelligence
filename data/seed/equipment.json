@@ -1,0 +1,4165 @@
+{
+  "equipment": [
+    {
+      "id": "scooper",
+      "name": "Scooper",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "5 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 5.0,
+          "raw": "5 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "0 Honey(Default tool)"
+      ],
+      "honey": 0.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "rake",
+      "name": "Rake",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "8.57 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 8.57,
+          "raw": "8.57 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "800 Honey"
+      ],
+      "honey": 800.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "clippers",
+      "name": "Clippers",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "15 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 15.0,
+          "raw": "15 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "2,200 Honey"
+      ],
+      "honey": 2200.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "magnet",
+      "name": "Magnet",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "22.5 pollen per second (average)"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 22.5,
+          "raw": "22.5 pollen per second (average)"
+        }
+      ],
+      "costRaw": [
+        "5,500 Honey"
+      ],
+      "honey": 5500.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "vacuum",
+      "name": "Vacuum",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "32.5 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 32.5,
+          "raw": "32.5 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "14,000 Honey"
+      ],
+      "honey": 14000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "super-scooper",
+      "name": "Super-Scooper",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "40 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 40.0,
+          "raw": "40 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "40,000 Honey"
+      ],
+      "honey": 40000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "pulsar",
+      "name": "Pulsar",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "58 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 58.0,
+          "raw": "58 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "125,000 Honey"
+      ],
+      "honey": 125000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "electro-magnet",
+      "name": "Electro-Magnet",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "72 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 72.0,
+          "raw": "72 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "300,000 Honey"
+      ],
+      "honey": 300000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "scissors",
+      "name": "Scissors",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "Up to 60 pollen per second from single flowers, rising to 180 from star flowers (digs the whole flower)"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRateNote",
+          "mode": "text",
+          "value": "Up to 60 pollen per second from single flowers, rising to 180 from star flowers (digs the whole flower)",
+          "raw": "Up to 60 pollen per second from single flowers, rising to 180 from star flowers (digs the whole flower)"
+        }
+      ],
+      "costRaw": [
+        "850,000 Honey"
+      ],
+      "honey": 850000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "honey-dipper",
+      "name": "Honey Dipper",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "108.89 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 108.89,
+          "raw": "108.89 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "1,500,000 Honey"
+      ],
+      "honey": 1500000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bubble-wand",
+      "name": "Bubble Wand",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "Blue flowers: 240 pollen a second. White and red flowers: 120."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRateNote",
+          "mode": "text",
+          "value": "Blue flowers: 240 pollen a second. White and red flowers: 120",
+          "raw": "Blue flowers: 240 pollen a second. White and red flowers: 120"
+        }
+      ],
+      "costRaw": [
+        "3,500,000 Honey"
+      ],
+      "honey": 3500000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "scythe",
+      "name": "Scythe",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "139.01 pollen per second on average: 208.51 from red flowers, 104.26 from white and blue flowers."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 139.01,
+          "raw": "139.01 pollen per second on average: 208.51 from red flowers, 104.26 from white and blue flowers"
+        }
+      ],
+      "costRaw": [
+        "3,500,000 Honey"
+      ],
+      "honey": 3500000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "sticker-seeker",
+      "name": "Sticker-Seeker",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "130 pollen per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 130.0,
+          "raw": "130 pollen per second"
+        }
+      ],
+      "costRaw": [
+        "7,000,000 Honey",
+        "1 Glue",
+        "1 Oil",
+        "5 Soft Waxes",
+        "5 Neonberries",
+        "10 Micro-Converters"
+      ],
+      "honey": 7000000.0,
+      "ingredients": [
+        {
+          "item": "Glue",
+          "quantity": 1.0
+        },
+        {
+          "item": "Oil",
+          "quantity": 1.0
+        },
+        {
+          "item": "Soft Waxes",
+          "quantity": 5.0
+        },
+        {
+          "item": "Neonberries",
+          "quantity": 5.0
+        },
+        {
+          "item": "Micro-Converters",
+          "quantity": 10.0
+        }
+      ],
+      "requirements": [],
+      "source": "Hub Field Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "golden-rake",
+      "name": "Golden Rake",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "About 149.33 pollen a second, or 238.93 when a scoop is supercharged."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRateNote",
+          "mode": "text",
+          "value": "About 149.33 pollen a second, or 238.93 when a scoop is supercharged",
+          "raw": "About 149.33 pollen a second, or 238.93 when a scoop is supercharged"
+        }
+      ],
+      "costRaw": [
+        "20,000,000 Honey"
+      ],
+      "honey": 20000000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Mountain Top Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "spark-staff",
+      "name": "Spark Staff",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "Up to 216 pollen per second from single flowers, rising to 648 from star flowers (digs the 3 fullest nearby flowers, +20%)."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRateNote",
+          "mode": "text",
+          "value": "Up to 216 pollen per second from single flowers, rising to 648 from star flowers (digs the 3 fullest nearby flowers, +20%)",
+          "raw": "Up to 216 pollen per second from single flowers, rising to 648 from star flowers (digs the 3 fullest nearby flowers, +20%)"
+        }
+      ],
+      "costRaw": [
+        "60,000,000 Honey"
+      ],
+      "honey": 60000000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Mountain Top Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "porcelain-dipper",
+      "name": "Porcelain Dipper",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "245 pollen per second on average: 315 from white flowers, 210 from red and blue flowers."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 245.0,
+          "raw": "245 pollen per second on average: 315 from white flowers, 210 from red and blue flowers"
+        }
+      ],
+      "costRaw": [
+        "150,000,000 Honey"
+      ],
+      "honey": 150000000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Mountain Top Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "petal-wand",
+      "name": "Petal Wand",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "634.29 pollen per second on average. Every third swing fires a Petal Shuriken that can trigger instant conversion from bees."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "toolRate",
+          "mode": "flat",
+          "value": 634.29,
+          "raw": "634.29 pollen per second on average. Every third swing fires a Petal Shuriken that can trigger instant conversion from bees"
+        }
+      ],
+      "costRaw": [
+        "1.5B Honey",
+        "1 Spirit Petal",
+        "10 Star Jellies",
+        "25 Glitter",
+        "75 Enzymes"
+      ],
+      "honey": 1500000000.0,
+      "ingredients": [
+        {
+          "item": "Spirit Petal",
+          "quantity": 1.0
+        },
+        {
+          "item": "Star Jellies",
+          "quantity": 10.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 25.0
+        },
+        {
+          "item": "Enzymes",
+          "quantity": 75.0
+        }
+      ],
+      "requirements": [],
+      "source": "Petal Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "tide-popper",
+      "name": "Tide Popper",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "Spike pattern, up to 22 flowers per second"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "text",
+          "mode": "text",
+          "value": "Spike pattern, up to 22 flowers per second",
+          "raw": "Spike pattern, up to 22 flowers per second"
+        }
+      ],
+      "costRaw": [
+        "250 Gifted Bucko Bee quests",
+        "2.5T Honey",
+        "1,500 Blue Extracts",
+        "150 Stingers",
+        "150 Tropical Drinks",
+        "75 Swirled Waxes",
+        "50 Super Smoothies",
+        "3 Comforting Vials"
+      ],
+      "honey": 2500000000000.0,
+      "ingredients": [
+        {
+          "item": "Blue Extracts",
+          "quantity": 1500.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 150.0
+        },
+        {
+          "item": "Tropical Drinks",
+          "quantity": 150.0
+        },
+        {
+          "item": "Swirled Waxes",
+          "quantity": 75.0
+        },
+        {
+          "item": "Super Smoothies",
+          "quantity": 50.0
+        },
+        {
+          "item": "Comforting Vials",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [
+        "250 Gifted Bucko Bee quests"
+      ],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "dark-scythe",
+      "name": "Dark Scythe",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "Crescent pattern, 30–36 flowers per half-second swing"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "text",
+          "mode": "text",
+          "value": "Crescent pattern, 30–36 flowers per half-second swing",
+          "raw": "Crescent pattern, 30–36 flowers per half-second swing"
+        }
+      ],
+      "costRaw": [
+        "250 Gifted Riley Bee quests",
+        "2.5T Honey",
+        "1,500 Red Extracts",
+        "150 Stingers",
+        "100 Hard Waxes",
+        "50 Caustic Waxes",
+        "50 Super Smoothies",
+        "3 Invigorating Vials"
+      ],
+      "honey": 2500000000000.0,
+      "ingredients": [
+        {
+          "item": "Red Extracts",
+          "quantity": 1500.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 150.0
+        },
+        {
+          "item": "Hard Waxes",
+          "quantity": 100.0
+        },
+        {
+          "item": "Caustic Waxes",
+          "quantity": 50.0
+        },
+        {
+          "item": "Super Smoothies",
+          "quantity": 50.0
+        },
+        {
+          "item": "Invigorating Vials",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [
+        "250 Gifted Riley Bee quests"
+      ],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "gummyballer",
+      "name": "Gummyballer",
+      "kind": "tool",
+      "category": "Tools",
+      "slotDetail": null,
+      "stats": [
+        "Gummy projectiles interact with marks and Honey Tokens."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "text",
+          "mode": "text",
+          "value": "Gummy projectiles interact with marks and Honey Tokens",
+          "raw": "Gummy projectiles interact with marks and Honey Tokens"
+        }
+      ],
+      "costRaw": [
+        "10T Honey",
+        "1,500 Glues",
+        "2,000 Gumdrops",
+        "50 Caustic Waxes",
+        "50 Super Smoothies",
+        "5 Turpentines",
+        "3 Satisfying Vials"
+      ],
+      "honey": 10000000000000.0,
+      "ingredients": [
+        {
+          "item": "Glues",
+          "quantity": 1500.0
+        },
+        {
+          "item": "Gumdrops",
+          "quantity": 2000.0
+        },
+        {
+          "item": "Caustic Waxes",
+          "quantity": 50.0
+        },
+        {
+          "item": "Super Smoothies",
+          "quantity": 50.0
+        },
+        {
+          "item": "Turpentines",
+          "quantity": 5.0
+        },
+        {
+          "item": "Satisfying Vials",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Gummy Bear's Lair",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "pouch",
+      "name": "Pouch",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "200 pollen capacity"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 200.0,
+          "raw": "200 pollen capacity"
+        }
+      ],
+      "costRaw": [
+        "0 Honey(Default bag)"
+      ],
+      "honey": 0.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "jar",
+      "name": "Jar",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "750 pollen capacity"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 750.0,
+          "raw": "750 pollen capacity"
+        }
+      ],
+      "costRaw": [
+        "650 Honey"
+      ],
+      "honey": 650.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "backpack",
+      "name": "Backpack",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "3,500 pollen capacity"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 3500.0,
+          "raw": "3,500 pollen capacity"
+        }
+      ],
+      "costRaw": [
+        "5,500 Honey"
+      ],
+      "honey": 5500.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "canister",
+      "name": "Canister",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 10,000 pollen",
+        "+30% Convert Rate"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 10000.0,
+          "raw": "Holds 10,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 30.0,
+          "label": "Convert Rate",
+          "raw": "+30% Convert Rate"
+        }
+      ],
+      "costRaw": [
+        "22,000 Honey"
+      ],
+      "honey": 22000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "mega-jug",
+      "name": "Mega-Jug",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 25,000 pollen",
+        "+40% Convert Rate"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 25000.0,
+          "raw": "Holds 25,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 40.0,
+          "label": "Convert Rate",
+          "raw": "+40% Convert Rate"
+        }
+      ],
+      "costRaw": [
+        "50,000 Honey"
+      ],
+      "honey": 50000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "compressor",
+      "name": "Compressor",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 50,000 pollen",
+        "+55% Convert Rate"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 50000.0,
+          "raw": "Holds 50,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 55.0,
+          "label": "Convert Rate",
+          "raw": "+55% Convert Rate"
+        }
+      ],
+      "costRaw": [
+        "160,000 Honey"
+      ],
+      "honey": 160000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "elite-barrel",
+      "name": "Elite Barrel",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 125,000 pollen",
+        "+70% Convert Rate"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 125000.0,
+          "raw": "Holds 125,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 70.0,
+          "label": "Convert Rate",
+          "raw": "+70% Convert Rate"
+        }
+      ],
+      "costRaw": [
+        "650,000 Honey"
+      ],
+      "honey": 650000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "port-o-hive",
+      "name": "Port-O-Hive",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 250,000 pollen",
+        "+100% Convert Rate",
+        "+5% Instant Conversion."
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 250000.0,
+          "raw": "Holds 250,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 100.0,
+          "label": "Convert Rate",
+          "raw": "+100% Convert Rate"
+        },
+        {
+          "stat": "instantConversion",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "Instant Conversion",
+          "raw": "+5% Instant Conversion"
+        }
+      ],
+      "costRaw": [
+        "1,250,000 Honey"
+      ],
+      "honey": 1250000.0,
+      "ingredients": [],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "blue-port-o-hive",
+      "name": "Blue Port-O-Hive",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 400,000 pollen",
+        "+150% Convert Rate",
+        "+10% Blue Bee Convert Rate",
+        "+10% Instant Blue Conversion",
+        "+10% Blue Pollen"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 400000.0,
+          "raw": "Holds 400,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 150.0,
+          "label": "Convert Rate",
+          "raw": "+150% Convert Rate"
+        },
+        {
+          "stat": "blueConvertRate",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Blue Bee Convert Rate",
+          "raw": "+10% Blue Bee Convert Rate"
+        },
+        {
+          "stat": "instantBlueConversion",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Instant Blue Conversion",
+          "raw": "+10% Instant Blue Conversion"
+        },
+        {
+          "stat": "bluePollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Blue Pollen",
+          "raw": "+10% Blue Pollen"
+        }
+      ],
+      "costRaw": [
+        "12,500,000 Honey",
+        "2 Blue Extracts",
+        "2 Soft Waxes"
+      ],
+      "honey": 12500000.0,
+      "ingredients": [
+        {
+          "item": "Blue Extracts",
+          "quantity": 2.0
+        },
+        {
+          "item": "Soft Waxes",
+          "quantity": 2.0
+        }
+      ],
+      "requirements": [],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "red-port-o-hive",
+      "name": "Red Port-O-Hive",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 400,000 pollen",
+        "+150% Convert Rate",
+        "+10% Red Bee Convert Rate",
+        "+10% Instant Red Conversion",
+        "+10% Red Pollen"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 400000.0,
+          "raw": "Holds 400,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 150.0,
+          "label": "Convert Rate",
+          "raw": "+150% Convert Rate"
+        },
+        {
+          "stat": "redConvertRate",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Red Bee Convert Rate",
+          "raw": "+10% Red Bee Convert Rate"
+        },
+        {
+          "stat": "instantRedConversion",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Instant Red Conversion",
+          "raw": "+10% Instant Red Conversion"
+        },
+        {
+          "stat": "redPollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Red Pollen",
+          "raw": "+10% Red Pollen"
+        }
+      ],
+      "costRaw": [
+        "12,500,000 Honey",
+        "2 Red Extracts",
+        "2 Soft Waxes"
+      ],
+      "honey": 12500000.0,
+      "ingredients": [
+        {
+          "item": "Red Extracts",
+          "quantity": 2.0
+        },
+        {
+          "item": "Soft Waxes",
+          "quantity": 2.0
+        }
+      ],
+      "requirements": [],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "porcelain-port-o-hive",
+      "name": "Porcelain Port-O-Hive",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 600,000 pollen",
+        "+250% Convert Rate",
+        "x1.25 Convert Rate at Hive",
+        "+10% Instant Conversion",
+        "+50% White Pollen"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 600000.0,
+          "raw": "Holds 600,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 250.0,
+          "label": "Convert Rate",
+          "raw": "+250% Convert Rate"
+        },
+        {
+          "stat": "hiveConvertRate",
+          "mode": "mul",
+          "value": 1.25,
+          "label": "Convert Rate at Hive",
+          "raw": "x1.25 Convert Rate at Hive"
+        },
+        {
+          "stat": "instantConversion",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Instant Conversion",
+          "raw": "+10% Instant Conversion"
+        },
+        {
+          "stat": "whitePollen",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "White Pollen",
+          "raw": "+50% White Pollen"
+        }
+      ],
+      "costRaw": [
+        "250,000,000 Honey",
+        "3 Glitter",
+        "3 Soft Waxes",
+        "10 Moon Charms"
+      ],
+      "honey": 250000000.0,
+      "ingredients": [
+        {
+          "item": "Glitter",
+          "quantity": 3.0
+        },
+        {
+          "item": "Soft Waxes",
+          "quantity": 3.0
+        },
+        {
+          "item": "Moon Charms",
+          "quantity": 10.0
+        }
+      ],
+      "requirements": [],
+      "source": "Mountain Top Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "coconut-canister",
+      "name": "Coconut Canister",
+      "kind": "bag",
+      "category": "Bags",
+      "slotDetail": null,
+      "stats": [
+        "Holds 1,000,000 pollen",
+        "+400% Convert Rate",
+        "x1.5 Convert Rate at Hive",
+        "+10% Instant Conversion",
+        "+10% Instant White Conversion",
+        "+100% White Pollen",
+        "+Passive: Inspire Coconuts",
+        "+Passive: Emergency Coconut Shield"
+      ],
+      "passives": [
+        {
+          "name": "Inspire Coconuts",
+          "requirement": null
+        },
+        {
+          "name": "Emergency Coconut Shield",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 1000000.0,
+          "raw": "Holds 1,000,000 pollen"
+        },
+        {
+          "stat": "convertRate",
+          "mode": "pct",
+          "value": 400.0,
+          "label": "Convert Rate",
+          "raw": "+400% Convert Rate"
+        },
+        {
+          "stat": "hiveConvertRate",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Convert Rate at Hive",
+          "raw": "x1.5 Convert Rate at Hive"
+        },
+        {
+          "stat": "instantConversion",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Instant Conversion",
+          "raw": "+10% Instant Conversion"
+        },
+        {
+          "stat": "instantWhiteConversion",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Instant White Conversion",
+          "raw": "+10% Instant White Conversion"
+        },
+        {
+          "stat": "whitePollen",
+          "mode": "pct",
+          "value": 100.0,
+          "label": "White Pollen",
+          "raw": "+100% White Pollen"
+        }
+      ],
+      "costRaw": [
+        "25B Honey",
+        "150 Tropical Drinks",
+        "250 Coconuts",
+        "150 Red Extracts",
+        "150 Blue Extracts",
+        "2 Refreshing Vials"
+      ],
+      "honey": 25000000000.0,
+      "ingredients": [
+        {
+          "item": "Tropical Drinks",
+          "quantity": 150.0
+        },
+        {
+          "item": "Coconuts",
+          "quantity": 250.0
+        },
+        {
+          "item": "Red Extracts",
+          "quantity": 150.0
+        },
+        {
+          "item": "Blue Extracts",
+          "quantity": 150.0
+        },
+        {
+          "item": "Refreshing Vials",
+          "quantity": 2.0
+        }
+      ],
+      "requirements": [],
+      "source": "Coconut Cave",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "helmet",
+      "name": "Helmet",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "+10% Pollen",
+        "+25% Defense"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Pollen",
+          "raw": "+10% Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Defense",
+          "raw": "+25% Defense"
+        }
+      ],
+      "costRaw": [
+        "30,000 Honey",
+        "5 Pineapples",
+        "1 Moon Charm"
+      ],
+      "honey": 30000.0,
+      "ingredients": [
+        {
+          "item": "Pineapples",
+          "quantity": 5.0
+        },
+        {
+          "item": "Moon Charm",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "propeller-hat",
+      "name": "Propeller Hat",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "+15% Pollen",
+        "+5% Bee Ability Rate",
+        "+10% Defense",
+        "+10 Jump Power"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Pollen",
+          "raw": "+15% Pollen"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "Bee Ability Rate",
+          "raw": "+5% Bee Ability Rate"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Defense",
+          "raw": "+10% Defense"
+        },
+        {
+          "stat": "jumpPower",
+          "mode": "flat",
+          "value": 10.0,
+          "label": "Jump Power",
+          "raw": "+10 Jump Power"
+        }
+      ],
+      "costRaw": [
+        "2,500,000 Honey",
+        "25 Gumdrops",
+        "100 Pineapples",
+        "5 Moon Charms"
+      ],
+      "honey": 2500000.0,
+      "ingredients": [
+        {
+          "item": "Gumdrops",
+          "quantity": 25.0
+        },
+        {
+          "item": "Pineapples",
+          "quantity": 100.0
+        },
+        {
+          "item": "Moon Charms",
+          "quantity": 5.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "beekeeper-s-mask",
+      "name": "Beekeeper's Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "+20% Pollen",
+        "+20% Bee Gather Pollen",
+        "+10% Bee Ability Rate",
+        "+25% Defense"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Pollen",
+          "raw": "+20% Pollen"
+        },
+        {
+          "stat": "beeGatherPollen",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Bee Gather Pollen",
+          "raw": "+20% Bee Gather Pollen"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Bee Ability Rate",
+          "raw": "+10% Bee Ability Rate"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Defense",
+          "raw": "+25% Defense"
+        }
+      ],
+      "costRaw": [
+        "20,000,000 Honey",
+        "5 Enzymes",
+        "3 Glues",
+        "1 Glitter"
+      ],
+      "honey": 20000000.0,
+      "ingredients": [
+        {
+          "item": "Enzymes",
+          "quantity": 5.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 3.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Mountain Top Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "honey-mask",
+      "name": "Honey Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "+25% Pollen",
+        "+25% Bee Gather Pollen",
+        "x1.25 Capacity",
+        "+50% Honey From Tokens",
+        "+80 Convert Amount",
+        "+30% Defense",
+        "+15% Bee Ability Rate",
+        "+Passive: Coin Scatter"
+      ],
+      "passives": [
+        {
+          "name": "Coin Scatter",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Pollen",
+          "raw": "+25% Pollen"
+        },
+        {
+          "stat": "beeGatherPollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Bee Gather Pollen",
+          "raw": "+25% Bee Gather Pollen"
+        },
+        {
+          "stat": "capacity",
+          "mode": "mul",
+          "value": 1.25,
+          "label": "Capacity",
+          "raw": "x1.25 Capacity"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Honey From Tokens",
+          "raw": "+50% Honey From Tokens"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 80.0,
+          "label": "Convert Amount",
+          "raw": "+80 Convert Amount"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 30.0,
+          "label": "Defense",
+          "raw": "+30% Defense"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Bee Ability Rate",
+          "raw": "+15% Bee Ability Rate"
+        }
+      ],
+      "costRaw": [
+        "100,000,000 Honey",
+        "9,999 Treats",
+        "50 Oils",
+        "25 Enzymes",
+        "5 Gold Eggs"
+      ],
+      "honey": 100000000.0,
+      "ingredients": [
+        {
+          "item": "Treats",
+          "quantity": 9999.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 50.0
+        },
+        {
+          "item": "Enzymes",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [
+        "5 Gold Eggs"
+      ],
+      "source": "Badge Bearer's Guild",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "fire-mask",
+      "name": "Fire Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "x1.5 Red Pollen",
+        "+15% Instant Red Conversion",
+        "x1.5 Capacity",
+        "+50% Instant Flame Conversion",
+        "+15% Bee Attack",
+        "+35% Defense",
+        "+15% Bee Ability Rate",
+        "+Passive: Ignite"
+      ],
+      "passives": [
+        {
+          "name": "Ignite",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "redPollen",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Red Pollen",
+          "raw": "x1.5 Red Pollen"
+        },
+        {
+          "stat": "instantRedConversion",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Instant Red Conversion",
+          "raw": "+15% Instant Red Conversion"
+        },
+        {
+          "stat": "capacity",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Capacity",
+          "raw": "x1.5 Capacity"
+        },
+        {
+          "stat": "instantFlameConversion",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Instant Flame Conversion",
+          "raw": "+50% Instant Flame Conversion"
+        },
+        {
+          "stat": "attackMult",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Bee Attack",
+          "raw": "+15% Bee Attack"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 35.0,
+          "label": "Defense",
+          "raw": "+35% Defense"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Bee Ability Rate",
+          "raw": "+15% Bee Ability Rate"
+        }
+      ],
+      "costRaw": [
+        "100,000,000 Honey",
+        "500 Strawberries",
+        "50 Red Extracts",
+        "25 Enzymes",
+        "15 Glues"
+      ],
+      "honey": 100000000.0,
+      "ingredients": [
+        {
+          "item": "Strawberries",
+          "quantity": 500.0
+        },
+        {
+          "item": "Red Extracts",
+          "quantity": 50.0
+        },
+        {
+          "item": "Enzymes",
+          "quantity": 25.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 15.0
+        }
+      ],
+      "requirements": [],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bubble-mask",
+      "name": "Bubble Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "x1.5 Blue Pollen",
+        "x1.5 Capacity",
+        "x1.25 Blue Field Capacity",
+        "x1.25 Bubble Pollen",
+        "+30% Defense",
+        "+15% Bee Ability Rate",
+        "+Passive: Bubble Bombs"
+      ],
+      "passives": [
+        {
+          "name": "Bubble Bombs",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "bluePollen",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Blue Pollen",
+          "raw": "x1.5 Blue Pollen"
+        },
+        {
+          "stat": "capacity",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Capacity",
+          "raw": "x1.5 Capacity"
+        },
+        {
+          "stat": "blueFieldCapacity",
+          "mode": "mul",
+          "value": 1.25,
+          "label": "Blue Field Capacity",
+          "raw": "x1.25 Blue Field Capacity"
+        },
+        {
+          "stat": "bubblePollen",
+          "mode": "mul",
+          "value": 1.25,
+          "label": "Bubble Pollen",
+          "raw": "x1.25 Bubble Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 30.0,
+          "label": "Defense",
+          "raw": "+30% Defense"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Bee Ability Rate",
+          "raw": "+15% Bee Ability Rate"
+        }
+      ],
+      "costRaw": [
+        "100,000,000 Honey",
+        "500 Blueberries",
+        "50 Blue Extracts",
+        "25 Oils",
+        "15 Glitter"
+      ],
+      "honey": 100000000.0,
+      "ingredients": [
+        {
+          "item": "Blueberries",
+          "quantity": 500.0
+        },
+        {
+          "item": "Blue Extracts",
+          "quantity": 50.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 25.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 15.0
+        }
+      ],
+      "requirements": [],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "gummy-mask",
+      "name": "Gummy Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "+75% Goo",
+        "+10% Goo Conversion",
+        "x1.25 White Pollen",
+        "+25% Pollen",
+        "x1.5 Capacity",
+        "x1.5 White Field Capacity",
+        "+30% Defense",
+        "+20% Bee Ability Rate",
+        "+Passive: Coin Scatter (Need Honey Mask)",
+        "+Passive: Gummy Morph"
+      ],
+      "passives": [
+        {
+          "name": "Coin Scatter",
+          "requirement": "Honey Mask"
+        },
+        {
+          "name": "Gummy Morph",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "goo",
+          "mode": "pct",
+          "value": 75.0,
+          "label": "Goo",
+          "raw": "+75% Goo"
+        },
+        {
+          "stat": "gooConversion",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Goo Conversion",
+          "raw": "+10% Goo Conversion"
+        },
+        {
+          "stat": "whitePollen",
+          "mode": "mul",
+          "value": 1.25,
+          "label": "White Pollen",
+          "raw": "x1.25 White Pollen"
+        },
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Pollen",
+          "raw": "+25% Pollen"
+        },
+        {
+          "stat": "capacity",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Capacity",
+          "raw": "x1.5 Capacity"
+        },
+        {
+          "stat": "whiteFieldCapacity",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "White Field Capacity",
+          "raw": "x1.5 White Field Capacity"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 30.0,
+          "label": "Defense",
+          "raw": "+30% Defense"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Bee Ability Rate",
+          "raw": "+20% Bee Ability Rate"
+        }
+      ],
+      "costRaw": [
+        "5B Honey",
+        "250 Glues",
+        "100 Enzymes",
+        "100 Oils",
+        "100 Glitter",
+        "1 Satisfying Vial"
+      ],
+      "honey": 5000000000.0,
+      "ingredients": [
+        {
+          "item": "Glues",
+          "quantity": 250.0
+        },
+        {
+          "item": "Enzymes",
+          "quantity": 100.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 100.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 100.0
+        },
+        {
+          "item": "Satisfying Vial",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Gummy Bear's Lair",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "demon-mask",
+      "name": "Demon Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "x1.5 Red Pollen",
+        "+25% Pollen",
+        "x1.5 Capacity",
+        "x1.5 Red Field Capacity",
+        "+20% Instant Red Conversion",
+        "+50% Instant Flame Conversion",
+        "x1.25 Flame Pollen",
+        "+25% Bee Attack",
+        "+35% Defense",
+        "+20% Bee Ability Rate",
+        "+Passive: Ignite (Need Fire Mask)",
+        "+Passive: X-Flame"
+      ],
+      "passives": [
+        {
+          "name": "Ignite",
+          "requirement": "Fire Mask"
+        },
+        {
+          "name": "X-Flame",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "redPollen",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Red Pollen",
+          "raw": "x1.5 Red Pollen"
+        },
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Pollen",
+          "raw": "+25% Pollen"
+        },
+        {
+          "stat": "capacity",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Capacity",
+          "raw": "x1.5 Capacity"
+        },
+        {
+          "stat": "redFieldCapacity",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Red Field Capacity",
+          "raw": "x1.5 Red Field Capacity"
+        },
+        {
+          "stat": "instantRedConversion",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Instant Red Conversion",
+          "raw": "+20% Instant Red Conversion"
+        },
+        {
+          "stat": "instantFlameConversion",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Instant Flame Conversion",
+          "raw": "+50% Instant Flame Conversion"
+        },
+        {
+          "stat": "flamePollen",
+          "mode": "mul",
+          "value": 1.25,
+          "label": "Flame Pollen",
+          "raw": "x1.25 Flame Pollen"
+        },
+        {
+          "stat": "attackMult",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Bee Attack",
+          "raw": "+25% Bee Attack"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 35.0,
+          "label": "Defense",
+          "raw": "+35% Defense"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Bee Ability Rate",
+          "raw": "+20% Bee Ability Rate"
+        }
+      ],
+      "costRaw": [
+        "5B Honey",
+        "500 Stingers",
+        "250 Red Extracts",
+        "150 Enzymes",
+        "100 Glues",
+        "1 Invigorating Vial"
+      ],
+      "honey": 5000000000.0,
+      "ingredients": [
+        {
+          "item": "Stingers",
+          "quantity": 500.0
+        },
+        {
+          "item": "Red Extracts",
+          "quantity": 250.0
+        },
+        {
+          "item": "Enzymes",
+          "quantity": 150.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 100.0
+        },
+        {
+          "item": "Invigorating Vial",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Lava Obby",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "diamond-mask",
+      "name": "Diamond Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "x1.5 Blue Pollen",
+        "+25% Pollen",
+        "+15% Instant Blue Conversion",
+        "x1.5 Bubble Pollen",
+        "x3 Capacity",
+        "+35% Defense",
+        "+20% Bee Ability Rate",
+        "+Passive: Bubble Bombs (Needs Bubble Mask)",
+        "+Passive: Diamond Drain"
+      ],
+      "passives": [
+        {
+          "name": "Bubble Bombs",
+          "requirement": "Bubble Mask"
+        },
+        {
+          "name": "Diamond Drain",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "bluePollen",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Blue Pollen",
+          "raw": "x1.5 Blue Pollen"
+        },
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Pollen",
+          "raw": "+25% Pollen"
+        },
+        {
+          "stat": "instantBlueConversion",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Instant Blue Conversion",
+          "raw": "+15% Instant Blue Conversion"
+        },
+        {
+          "stat": "bubblePollen",
+          "mode": "mul",
+          "value": 1.5,
+          "label": "Bubble Pollen",
+          "raw": "x1.5 Bubble Pollen"
+        },
+        {
+          "stat": "capacity",
+          "mode": "mul",
+          "value": 3.0,
+          "label": "Capacity",
+          "raw": "x3 Capacity"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 35.0,
+          "label": "Defense",
+          "raw": "+35% Defense"
+        },
+        {
+          "stat": "beeAbilityRate",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Bee Ability Rate",
+          "raw": "+20% Bee Ability Rate"
+        }
+      ],
+      "costRaw": [
+        "5B Honey",
+        "250 Blue Extracts",
+        "150 Oils",
+        "100 Glitter",
+        "5 Diamond Eggs",
+        "1 Comforting Vial"
+      ],
+      "honey": 5000000000.0,
+      "ingredients": [
+        {
+          "item": "Blue Extracts",
+          "quantity": 250.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 150.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 100.0
+        },
+        {
+          "item": "Comforting Vial",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [
+        "5 Diamond Eggs"
+      ],
+      "source": "Cloud Obby",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bubble-bee-man-mask",
+      "name": "Bubble Bee Man Mask",
+      "kind": "mask",
+      "category": "Hats and masks",
+      "slotDetail": null,
+      "stats": [
+        "+75,000 Capacity",
+        "+25 Convert Amount",
+        "+50% Honey From Tokens",
+        "+1 Blue Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 75000.0,
+          "label": "Capacity",
+          "raw": "+75,000 Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 25.0,
+          "label": "Convert Amount",
+          "raw": "+25 Convert Amount"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Honey From Tokens",
+          "raw": "+50% Honey From Tokens"
+        },
+        {
+          "stat": "blueBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Blue Bee Attack",
+          "raw": "+1 Blue Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "No longer obtainable. It was the reward for Bubble Bee Man's \"Helping B.B.M.\" quest in Beesmas 2018; past owners can re-equip it by talking to Bubble Bee Man."
+      ],
+      "honey": null,
+      "ingredients": [],
+      "requirements": [
+        "No longer obtainable. It was the reward for Bubble Bee Man's \"Helping B.B.M.\" quest in Beesmas 2018; past owners can re-equip it by talking to Bubble Bee Man."
+      ],
+      "source": "Bubble Bee Man",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "brave-guard",
+      "name": "Brave Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Right Shoulder",
+      "stats": [
+        "+15,000 Capacity",
+        "+5% White Pollen",
+        "+1 Colorless Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 15000.0,
+          "label": "Capacity",
+          "raw": "+15,000 Capacity"
+        },
+        {
+          "stat": "whitePollen",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "White Pollen",
+          "raw": "+5% White Pollen"
+        },
+        {
+          "stat": "colorlessBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Colorless Bee Attack",
+          "raw": "+1 Colorless Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "300,000 Honey",
+        "3 Stingers"
+      ],
+      "honey": 300000.0,
+      "ingredients": [
+        {
+          "item": "Stingers",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "hasty-guard",
+      "name": "Hasty Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Right Shoulder",
+      "stats": [
+        "+15,000 Capacity",
+        "+1% Bee Movespeed",
+        "x1.1 Player Movespeed"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 15000.0,
+          "label": "Capacity",
+          "raw": "+15,000 Capacity"
+        },
+        {
+          "stat": "beeMovespeed",
+          "mode": "pct",
+          "value": 1.0,
+          "label": "Bee Movespeed",
+          "raw": "+1% Bee Movespeed"
+        },
+        {
+          "stat": "playerMovespeed",
+          "mode": "mul",
+          "value": 1.1,
+          "label": "Player Movespeed",
+          "raw": "x1.1 Player Movespeed"
+        }
+      ],
+      "costRaw": [
+        "300,000 Honey",
+        "5 Moon Charms"
+      ],
+      "honey": 300000.0,
+      "ingredients": [
+        {
+          "item": "Moon Charms",
+          "quantity": 5.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bomber-guard",
+      "name": "Bomber Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Left Shoulder",
+      "stats": [
+        "+15,000 Capacity",
+        "+5% White Pollen",
+        "+15% Bomb Pollen"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 15000.0,
+          "label": "Capacity",
+          "raw": "+15,000 Capacity"
+        },
+        {
+          "stat": "whitePollen",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "White Pollen",
+          "raw": "+5% White Pollen"
+        },
+        {
+          "stat": "bombPollen",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Bomb Pollen",
+          "raw": "+15% Bomb Pollen"
+        }
+      ],
+      "costRaw": [
+        "300,000 Honey",
+        "25 Sunflower Seeds"
+      ],
+      "honey": 300000.0,
+      "ingredients": [
+        {
+          "item": "Sunflower Seeds",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "looker-guard",
+      "name": "Looker Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Left Shoulder",
+      "stats": [
+        "+15,000 Capacity",
+        "+1% Critical Chance",
+        "+25% Critical Power"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 15000.0,
+          "label": "Capacity",
+          "raw": "+15,000 Capacity"
+        },
+        {
+          "stat": "criticalChance",
+          "mode": "pct",
+          "value": 1.0,
+          "label": "Critical Chance",
+          "raw": "+1% Critical Chance"
+        },
+        {
+          "stat": "criticalPower",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Critical Power",
+          "raw": "+25% Critical Power"
+        }
+      ],
+      "costRaw": [
+        "300,000 Honey",
+        "25 Sunflower Seeds"
+      ],
+      "honey": 300000.0,
+      "ingredients": [
+        {
+          "item": "Sunflower Seeds",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "blue-guard",
+      "name": "Blue Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Right Shoulder",
+      "stats": [
+        "+25,000 Capacity",
+        "+15% Blue Pollen",
+        "+5% Defense",
+        "+1 Blue Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 25000.0,
+          "label": "Capacity",
+          "raw": "+25,000 Capacity"
+        },
+        {
+          "stat": "bluePollen",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Blue Pollen",
+          "raw": "+15% Blue Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "Defense",
+          "raw": "+5% Defense"
+        },
+        {
+          "stat": "blueBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Blue Bee Attack",
+          "raw": "+1 Blue Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "1,000,000 Honey",
+        "50 Blueberries",
+        "1 Royal Jelly",
+        "3 Moon Charms"
+      ],
+      "honey": 1000000.0,
+      "ingredients": [
+        {
+          "item": "Blueberries",
+          "quantity": 50.0
+        },
+        {
+          "item": "Royal Jelly",
+          "quantity": 1.0
+        },
+        {
+          "item": "Moon Charms",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "elite-blue-guard",
+      "name": "Elite Blue Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Right Shoulder",
+      "stats": [
+        "+75,000 Capacity",
+        "+25% Blue Pollen",
+        "+7% Defense",
+        "+50% Critical Power",
+        "+1 Blue Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 75000.0,
+          "label": "Capacity",
+          "raw": "+75,000 Capacity"
+        },
+        {
+          "stat": "bluePollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Blue Pollen",
+          "raw": "+25% Blue Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 7.0,
+          "label": "Defense",
+          "raw": "+7% Defense"
+        },
+        {
+          "stat": "criticalPower",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Critical Power",
+          "raw": "+50% Critical Power"
+        },
+        {
+          "stat": "blueBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Blue Bee Attack",
+          "raw": "+1 Blue Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "5,000,000 Honey",
+        "3 Blue Extracts",
+        "50 Blueberries",
+        "5 Royal Jellies",
+        "15 Moon Charms"
+      ],
+      "honey": 5000000.0,
+      "ingredients": [
+        {
+          "item": "Blue Extracts",
+          "quantity": 3.0
+        },
+        {
+          "item": "Blueberries",
+          "quantity": 50.0
+        },
+        {
+          "item": "Royal Jellies",
+          "quantity": 5.0
+        },
+        {
+          "item": "Moon Charms",
+          "quantity": 15.0
+        }
+      ],
+      "requirements": [],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "bucko-guard",
+      "name": "Bucko Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Right Shoulder",
+      "stats": [
+        "+150,000 Capacity",
+        "+35% Blue Pollen",
+        "+10% Defense",
+        "+75% Critical Power",
+        "+2 Blue Bee Attack",
+        "+10% Blue Bomb Pollen"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 150000.0,
+          "label": "Capacity",
+          "raw": "+150,000 Capacity"
+        },
+        {
+          "stat": "bluePollen",
+          "mode": "pct",
+          "value": 35.0,
+          "label": "Blue Pollen",
+          "raw": "+35% Blue Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Defense",
+          "raw": "+10% Defense"
+        },
+        {
+          "stat": "criticalPower",
+          "mode": "pct",
+          "value": 75.0,
+          "label": "Critical Power",
+          "raw": "+75% Critical Power"
+        },
+        {
+          "stat": "blueBeeAttack",
+          "mode": "flat",
+          "value": 2.0,
+          "label": "Blue Bee Attack",
+          "raw": "+2 Blue Bee Attack"
+        },
+        {
+          "stat": "blueBombPollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Blue Bomb Pollen",
+          "raw": "+10% Blue Bomb Pollen"
+        }
+      ],
+      "costRaw": [
+        "30,000,000 Honey",
+        "10 Blue Extracts",
+        "100 Blueberries",
+        "5 Glues",
+        "75 Moon Charms"
+      ],
+      "honey": 30000000.0,
+      "ingredients": [
+        {
+          "item": "Blue Extracts",
+          "quantity": 10.0
+        },
+        {
+          "item": "Blueberries",
+          "quantity": 100.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 5.0
+        },
+        {
+          "item": "Moon Charms",
+          "quantity": 75.0
+        }
+      ],
+      "requirements": [],
+      "source": "Blue HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "red-guard",
+      "name": "Red Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Left Shoulder",
+      "stats": [
+        "+25,000 Capacity",
+        "+15% Red Pollen",
+        "+5% Defense",
+        "+1 Red Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 25000.0,
+          "label": "Capacity",
+          "raw": "+25,000 Capacity"
+        },
+        {
+          "stat": "redPollen",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Red Pollen",
+          "raw": "+15% Red Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "Defense",
+          "raw": "+5% Defense"
+        },
+        {
+          "stat": "redBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Red Bee Attack",
+          "raw": "+1 Red Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "750,000 Honey",
+        "50 Strawberries",
+        "1 Royal Jelly",
+        "1 Stinger"
+      ],
+      "honey": 750000.0,
+      "ingredients": [
+        {
+          "item": "Strawberries",
+          "quantity": 50.0
+        },
+        {
+          "item": "Royal Jelly",
+          "quantity": 1.0
+        },
+        {
+          "item": "Stinger",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "elite-red-guard",
+      "name": "Elite Red Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Left Shoulder",
+      "stats": [
+        "+75,000 Capacity",
+        "+25% Red Pollen",
+        "+7% Defense",
+        "+5% Critical Chance",
+        "+1 Red Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 75000.0,
+          "label": "Capacity",
+          "raw": "+75,000 Capacity"
+        },
+        {
+          "stat": "redPollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Red Pollen",
+          "raw": "+25% Red Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 7.0,
+          "label": "Defense",
+          "raw": "+7% Defense"
+        },
+        {
+          "stat": "criticalChance",
+          "mode": "pct",
+          "value": 5.0,
+          "label": "Critical Chance",
+          "raw": "+5% Critical Chance"
+        },
+        {
+          "stat": "redBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Red Bee Attack",
+          "raw": "+1 Red Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "5,000,000 Honey",
+        "3 Red Extracts",
+        "50 Strawberries",
+        "5 Royal Jellies",
+        "5 Stingers"
+      ],
+      "honey": 5000000.0,
+      "ingredients": [
+        {
+          "item": "Red Extracts",
+          "quantity": 3.0
+        },
+        {
+          "item": "Strawberries",
+          "quantity": 50.0
+        },
+        {
+          "item": "Royal Jellies",
+          "quantity": 5.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 5.0
+        }
+      ],
+      "requirements": [],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "riley-guard",
+      "name": "Riley Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Left Shoulder",
+      "stats": [
+        "+150,000 Capacity",
+        "+35% Red Pollen",
+        "+10% Defense",
+        "+8% Critical Chance",
+        "+2 Red Bee Attack",
+        "+10% Red Bomb Pollen"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 150000.0,
+          "label": "Capacity",
+          "raw": "+150,000 Capacity"
+        },
+        {
+          "stat": "redPollen",
+          "mode": "pct",
+          "value": 35.0,
+          "label": "Red Pollen",
+          "raw": "+35% Red Pollen"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Defense",
+          "raw": "+10% Defense"
+        },
+        {
+          "stat": "criticalChance",
+          "mode": "pct",
+          "value": 8.0,
+          "label": "Critical Chance",
+          "raw": "+8% Critical Chance"
+        },
+        {
+          "stat": "redBeeAttack",
+          "mode": "flat",
+          "value": 2.0,
+          "label": "Red Bee Attack",
+          "raw": "+2 Red Bee Attack"
+        },
+        {
+          "stat": "redBombPollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Red Bomb Pollen",
+          "raw": "+10% Red Bomb Pollen"
+        }
+      ],
+      "costRaw": [
+        "30,000,000 Honey",
+        "10 Red Extracts",
+        "100 Strawberries",
+        "5 Glues",
+        "25 Stingers"
+      ],
+      "honey": 30000000.0,
+      "ingredients": [
+        {
+          "item": "Red Extracts",
+          "quantity": 10.0
+        },
+        {
+          "item": "Strawberries",
+          "quantity": 100.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 5.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [],
+      "source": "Red HQ",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "cobalt-guard",
+      "name": "Cobalt Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Right Shoulder",
+      "stats": [
+        "+250,000 Capacity",
+        "+50% Blue Pollen",
+        "+20% Blue Bomb Pollen",
+        "+3 Blue Bee Attack",
+        "+10% Defense",
+        "+100% Critical Power",
+        "+Passive: Haste Pulser"
+      ],
+      "passives": [
+        {
+          "name": "Haste Pulser",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 250000.0,
+          "label": "Capacity",
+          "raw": "+250,000 Capacity"
+        },
+        {
+          "stat": "bluePollen",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Blue Pollen",
+          "raw": "+50% Blue Pollen"
+        },
+        {
+          "stat": "blueBombPollen",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Blue Bomb Pollen",
+          "raw": "+20% Blue Bomb Pollen"
+        },
+        {
+          "stat": "blueBeeAttack",
+          "mode": "flat",
+          "value": 3.0,
+          "label": "Blue Bee Attack",
+          "raw": "+3 Blue Bee Attack"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Defense",
+          "raw": "+10% Defense"
+        },
+        {
+          "stat": "criticalPower",
+          "mode": "pct",
+          "value": 100.0,
+          "label": "Critical Power",
+          "raw": "+100% Critical Power"
+        }
+      ],
+      "costRaw": [
+        "200,000,000 Honey",
+        "100 Blue Extracts",
+        "100 Stingers",
+        "50 Enzymes",
+        "25 Glitter"
+      ],
+      "honey": 200000000.0,
+      "ingredients": [
+        {
+          "item": "Blue Extracts",
+          "quantity": 100.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 100.0
+        },
+        {
+          "item": "Enzymes",
+          "quantity": 50.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [],
+      "source": "Badge Bearer's Guild",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "crimson-guard",
+      "name": "Crimson Guard",
+      "kind": "guard",
+      "category": "Guards",
+      "slotDetail": "Left Shoulder",
+      "stats": [
+        "+250,000 Capacity",
+        "+50% Red Pollen",
+        "+20% Red Bomb Pollen",
+        "+3 Red Bee Attack",
+        "+10% Defense",
+        "+10% Critical Chance",
+        "+Passive: Focus Pulser"
+      ],
+      "passives": [
+        {
+          "name": "Focus Pulser",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 250000.0,
+          "label": "Capacity",
+          "raw": "+250,000 Capacity"
+        },
+        {
+          "stat": "redPollen",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Red Pollen",
+          "raw": "+50% Red Pollen"
+        },
+        {
+          "stat": "redBombPollen",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Red Bomb Pollen",
+          "raw": "+20% Red Bomb Pollen"
+        },
+        {
+          "stat": "redBeeAttack",
+          "mode": "flat",
+          "value": 3.0,
+          "label": "Red Bee Attack",
+          "raw": "+3 Red Bee Attack"
+        },
+        {
+          "stat": "defense",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Defense",
+          "raw": "+10% Defense"
+        },
+        {
+          "stat": "criticalChance",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Critical Chance",
+          "raw": "+10% Critical Chance"
+        }
+      ],
+      "costRaw": [
+        "200,000,000 Honey",
+        "100 Red Extracts",
+        "100 Stingers",
+        "50 Oils",
+        "25 Glitter"
+      ],
+      "honey": 200000000.0,
+      "ingredients": [
+        {
+          "item": "Red Extracts",
+          "quantity": 100.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 100.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 50.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [],
+      "source": "Badge Bearer's Guild",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "belt-pocket",
+      "name": "Belt Pocket",
+      "kind": "belt",
+      "category": "Belts",
+      "slotDetail": null,
+      "stats": [
+        "+5,000 Capacity",
+        "+10 Convert Amount",
+        "+25% Loot Luck"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 5000.0,
+          "label": "Capacity",
+          "raw": "+5,000 Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 10.0,
+          "label": "Convert Amount",
+          "raw": "+10 Convert Amount"
+        },
+        {
+          "stat": "lootLuck",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Loot Luck",
+          "raw": "+25% Loot Luck"
+        }
+      ],
+      "costRaw": [
+        "14,000 Honey",
+        "10 Sunflower Seeds"
+      ],
+      "honey": 14000.0,
+      "ingredients": [
+        {
+          "item": "Sunflower Seeds",
+          "quantity": 10.0
+        }
+      ],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "belt-bag",
+      "name": "Belt Bag",
+      "kind": "belt",
+      "category": "Belts",
+      "slotDetail": null,
+      "stats": [
+        "+25,000 Capacity",
+        "+20 Convert Amount",
+        "+50% Loot Luck"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 25000.0,
+          "label": "Capacity",
+          "raw": "+25,000 Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 20.0,
+          "label": "Convert Amount",
+          "raw": "+20 Convert Amount"
+        },
+        {
+          "stat": "lootLuck",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Loot Luck",
+          "raw": "+50% Loot Luck"
+        }
+      ],
+      "costRaw": [
+        "440,000 Honey",
+        "50 Pineapples",
+        "50 Sunflower Seeds",
+        "3 Stingers"
+      ],
+      "honey": 440000.0,
+      "ingredients": [
+        {
+          "item": "Pineapples",
+          "quantity": 50.0
+        },
+        {
+          "item": "Sunflower Seeds",
+          "quantity": 50.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop or Sun Bear",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "mondo-belt-bag",
+      "name": "Mondo Belt Bag",
+      "kind": "belt",
+      "category": "Belts",
+      "slotDetail": null,
+      "stats": [
+        "+100,000 Capacity",
+        "+50 Convert Amount",
+        "+75% Loot Luck",
+        "+10% Buzz Bomb Pollen",
+        "+1 Colorless Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 100000.0,
+          "label": "Capacity",
+          "raw": "+100,000 Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 50.0,
+          "label": "Convert Amount",
+          "raw": "+50 Convert Amount"
+        },
+        {
+          "stat": "lootLuck",
+          "mode": "pct",
+          "value": 75.0,
+          "label": "Loot Luck",
+          "raw": "+75% Loot Luck"
+        },
+        {
+          "stat": "buzzBombPollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Buzz Bomb Pollen",
+          "raw": "+10% Buzz Bomb Pollen"
+        },
+        {
+          "stat": "colorlessBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Colorless Bee Attack",
+          "raw": "+1 Colorless Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "12,400,000 Honey",
+        "1 Soft Wax",
+        "150 Pineapples",
+        "150 Sunflower Seeds",
+        "10 Stingers"
+      ],
+      "honey": 12400000.0,
+      "ingredients": [
+        {
+          "item": "Soft Wax",
+          "quantity": 1.0
+        },
+        {
+          "item": "Pineapples",
+          "quantity": 150.0
+        },
+        {
+          "item": "Sunflower Seeds",
+          "quantity": 150.0
+        },
+        {
+          "item": "Stingers",
+          "quantity": 10.0
+        }
+      ],
+      "requirements": [],
+      "source": "Mountain Top Shop or Sun Bear",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "honeycomb-belt",
+      "name": "Honeycomb Belt",
+      "kind": "belt",
+      "category": "Belts",
+      "slotDetail": null,
+      "stats": [
+        "+150,000 Capacity",
+        "+25% Capacity",
+        "+75 Convert Amount",
+        "+100% Loot Luck",
+        "+20% Buzz Bomb Pollen",
+        "+50% Honey From Tokens",
+        "+1 Colorless Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 150000.0,
+          "label": "Capacity",
+          "raw": "+150,000 Capacity"
+        },
+        {
+          "stat": "capacity",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Capacity",
+          "raw": "+25% Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 75.0,
+          "label": "Convert Amount",
+          "raw": "+75 Convert Amount"
+        },
+        {
+          "stat": "lootLuck",
+          "mode": "pct",
+          "value": 100.0,
+          "label": "Loot Luck",
+          "raw": "+100% Loot Luck"
+        },
+        {
+          "stat": "buzzBombPollen",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Buzz Bomb Pollen",
+          "raw": "+20% Buzz Bomb Pollen"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Honey From Tokens",
+          "raw": "+50% Honey From Tokens"
+        },
+        {
+          "stat": "colorlessBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Colorless Bee Attack",
+          "raw": "+1 Colorless Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "75,000,000 Honey",
+        "50 Enzymes",
+        "50 Glues",
+        "25 Oils"
+      ],
+      "honey": 75000000.0,
+      "ingredients": [
+        {
+          "item": "Enzymes",
+          "quantity": 50.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 50.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 25.0
+        }
+      ],
+      "requirements": [],
+      "source": "Badge Bearer's Guild",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "petal-belt",
+      "name": "Petal Belt",
+      "kind": "belt",
+      "category": "Belts",
+      "slotDetail": null,
+      "stats": [
+        "+250,000 Capacity",
+        "+50% Capacity",
+        "+100 Convert Amount",
+        "+101% Loot Luck",
+        "+75% Honey From Tokens",
+        "+30% Buzz Bomb Pollen",
+        "+1 Colorless Bee Attack",
+        "+Passive: Petal Storm"
+      ],
+      "passives": [
+        {
+          "name": "Petal Storm",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 250000.0,
+          "label": "Capacity",
+          "raw": "+250,000 Capacity"
+        },
+        {
+          "stat": "capacity",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Capacity",
+          "raw": "+50% Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 100.0,
+          "label": "Convert Amount",
+          "raw": "+100 Convert Amount"
+        },
+        {
+          "stat": "lootLuck",
+          "mode": "pct",
+          "value": 101.0,
+          "label": "Loot Luck",
+          "raw": "+101% Loot Luck"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 75.0,
+          "label": "Honey From Tokens",
+          "raw": "+75% Honey From Tokens"
+        },
+        {
+          "stat": "buzzBombPollen",
+          "mode": "pct",
+          "value": 30.0,
+          "label": "Buzz Bomb Pollen",
+          "raw": "+30% Buzz Bomb Pollen"
+        },
+        {
+          "stat": "colorlessBeeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Colorless Bee Attack",
+          "raw": "+1 Colorless Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "15B Honey",
+        "25 Star Jellies",
+        "50 Glitter",
+        "100 Glues",
+        "1 Spirit Petal"
+      ],
+      "honey": 15000000000.0,
+      "ingredients": [
+        {
+          "item": "Star Jellies",
+          "quantity": 25.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 50.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 100.0
+        },
+        {
+          "item": "Spirit Petal",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Petal Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "coconut-belt",
+      "name": "Coconut Belt",
+      "kind": "belt",
+      "category": "Belts",
+      "slotDetail": null,
+      "stats": [
+        "+350,000 Capacity",
+        "+75% Capacity",
+        "+120 Convert Amount",
+        "+102% Loot Luck",
+        "+100% Honey From Tokens",
+        "x1.1 Coconut Field Pollen",
+        "+10% Gifted Bee Pollen",
+        "+1 Bee Attack",
+        "+Passive Petal Storm (Needs Petal Belt)",
+        "+Passive Combo Coconuts"
+      ],
+      "passives": [
+        {
+          "name": "Petal Storm",
+          "requirement": "Petal Belt"
+        },
+        {
+          "name": "Combo Coconuts",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "capacity",
+          "mode": "flat",
+          "value": 350000.0,
+          "label": "Capacity",
+          "raw": "+350,000 Capacity"
+        },
+        {
+          "stat": "capacity",
+          "mode": "pct",
+          "value": 75.0,
+          "label": "Capacity",
+          "raw": "+75% Capacity"
+        },
+        {
+          "stat": "convertAmount",
+          "mode": "flat",
+          "value": 120.0,
+          "label": "Convert Amount",
+          "raw": "+120 Convert Amount"
+        },
+        {
+          "stat": "lootLuck",
+          "mode": "pct",
+          "value": 102.0,
+          "label": "Loot Luck",
+          "raw": "+102% Loot Luck"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 100.0,
+          "label": "Honey From Tokens",
+          "raw": "+100% Honey From Tokens"
+        },
+        {
+          "stat": "fieldPollen.coconut",
+          "mode": "mul",
+          "value": 1.1,
+          "label": "Coconut Field Pollen",
+          "raw": "x1.1 Coconut Field Pollen"
+        },
+        {
+          "stat": "giftedBeePollen",
+          "mode": "pct",
+          "value": 10.0,
+          "label": "Gifted Bee Pollen",
+          "raw": "+10% Gifted Bee Pollen"
+        },
+        {
+          "stat": "beeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Bee Attack",
+          "raw": "+1 Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "7.5T Honey",
+        "500 Coconuts",
+        "1,500 Tropical Drinks",
+        "200 Purple Potions",
+        "200 Hard Waxes",
+        "3 Turpentines",
+        "3 Refreshing Vials"
+      ],
+      "honey": 7500000000000.0,
+      "ingredients": [
+        {
+          "item": "Coconuts",
+          "quantity": 500.0
+        },
+        {
+          "item": "Tropical Drinks",
+          "quantity": 1500.0
+        },
+        {
+          "item": "Purple Potions",
+          "quantity": 200.0
+        },
+        {
+          "item": "Hard Waxes",
+          "quantity": 200.0
+        },
+        {
+          "item": "Turpentines",
+          "quantity": 3.0
+        },
+        {
+          "item": "Refreshing Vials",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Coconut Cave",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "basic-boots",
+      "name": "Basic Boots",
+      "kind": "boots",
+      "category": "Boots",
+      "slotDetail": null,
+      "stats": [
+        "+4 Player Movespeed",
+        "+2 Movement Collection"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "playerMovespeed",
+          "mode": "flat",
+          "value": 4.0,
+          "label": "Player Movespeed",
+          "raw": "+4 Player Movespeed"
+        },
+        {
+          "stat": "movementCollection",
+          "mode": "flat",
+          "value": 2.0,
+          "label": "Movement Collection",
+          "raw": "+2 Movement Collection"
+        }
+      ],
+      "costRaw": [
+        "4,400 Honey",
+        "3 Sunflower Seeds",
+        "3 Blueberries"
+      ],
+      "honey": 4400.0,
+      "ingredients": [
+        {
+          "item": "Sunflower Seeds",
+          "quantity": 3.0
+        },
+        {
+          "item": "Blueberries",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Noob Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "hiking-boots",
+      "name": "Hiking Boots",
+      "kind": "boots",
+      "category": "Boots",
+      "slotDetail": null,
+      "stats": [
+        "+5 Player Movespeed",
+        "+10 Jump Power",
+        "+6 Movement Collection",
+        "+1 Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "playerMovespeed",
+          "mode": "flat",
+          "value": 5.0,
+          "label": "Player Movespeed",
+          "raw": "+5 Player Movespeed"
+        },
+        {
+          "stat": "jumpPower",
+          "mode": "flat",
+          "value": 10.0,
+          "label": "Jump Power",
+          "raw": "+10 Jump Power"
+        },
+        {
+          "stat": "movementCollection",
+          "mode": "flat",
+          "value": 6.0,
+          "label": "Movement Collection",
+          "raw": "+6 Movement Collection"
+        },
+        {
+          "stat": "beeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Bee Attack",
+          "raw": "+1 Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "2,200,000 Honey",
+        "50 Blueberries",
+        "50 Strawberries"
+      ],
+      "honey": 2200000.0,
+      "ingredients": [
+        {
+          "item": "Blueberries",
+          "quantity": 50.0
+        },
+        {
+          "item": "Strawberries",
+          "quantity": 50.0
+        }
+      ],
+      "requirements": [],
+      "source": "Pro Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "beekeeper-s-boots",
+      "name": "Beekeeper's Boots",
+      "kind": "boots",
+      "category": "Boots",
+      "slotDetail": null,
+      "stats": [
+        "+25% Bee Gather Pollen",
+        "+6 Player Movespeed",
+        "+20 Jump Power",
+        "+10 Movement Collection",
+        "+1 Bee Attack"
+      ],
+      "passives": [],
+      "effects": [
+        {
+          "stat": "beeGatherPollen",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Bee Gather Pollen",
+          "raw": "+25% Bee Gather Pollen"
+        },
+        {
+          "stat": "playerMovespeed",
+          "mode": "flat",
+          "value": 6.0,
+          "label": "Player Movespeed",
+          "raw": "+6 Player Movespeed"
+        },
+        {
+          "stat": "jumpPower",
+          "mode": "flat",
+          "value": 20.0,
+          "label": "Jump Power",
+          "raw": "+20 Jump Power"
+        },
+        {
+          "stat": "movementCollection",
+          "mode": "flat",
+          "value": 10.0,
+          "label": "Movement Collection",
+          "raw": "+10 Movement Collection"
+        },
+        {
+          "stat": "beeAttack",
+          "mode": "flat",
+          "value": 1.0,
+          "label": "Bee Attack",
+          "raw": "+1 Bee Attack"
+        }
+      ],
+      "costRaw": [
+        "15,000,000 Honey",
+        "5 Oils",
+        "3 Red Extracts",
+        "3 Blue Extracts"
+      ],
+      "honey": 15000000.0,
+      "ingredients": [
+        {
+          "item": "Oils",
+          "quantity": 5.0
+        },
+        {
+          "item": "Red Extracts",
+          "quantity": 3.0
+        },
+        {
+          "item": "Blue Extracts",
+          "quantity": 3.0
+        }
+      ],
+      "requirements": [],
+      "source": "Mountain Top Shop",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "coconut-clogs",
+      "name": "Coconut Clogs",
+      "kind": "boots",
+      "category": "Boots",
+      "slotDetail": null,
+      "stats": [
+        "+15% Pollen",
+        "x1.15 Coconut Field Pollen",
+        "+25% Honey From Tokens",
+        "+2 Bee Attack",
+        "+7 Player Movespeed",
+        "+22 Jump Power",
+        "+14 Movement Collection",
+        "+Passive: Coconut Haste"
+      ],
+      "passives": [
+        {
+          "name": "Coconut Haste",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 15.0,
+          "label": "Pollen",
+          "raw": "+15% Pollen"
+        },
+        {
+          "stat": "fieldPollen.coconut",
+          "mode": "mul",
+          "value": 1.15,
+          "label": "Coconut Field Pollen",
+          "raw": "x1.15 Coconut Field Pollen"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Honey From Tokens",
+          "raw": "+25% Honey From Tokens"
+        },
+        {
+          "stat": "beeAttack",
+          "mode": "flat",
+          "value": 2.0,
+          "label": "Bee Attack",
+          "raw": "+2 Bee Attack"
+        },
+        {
+          "stat": "playerMovespeed",
+          "mode": "flat",
+          "value": 7.0,
+          "label": "Player Movespeed",
+          "raw": "+7 Player Movespeed"
+        },
+        {
+          "stat": "jumpPower",
+          "mode": "flat",
+          "value": 22.0,
+          "label": "Jump Power",
+          "raw": "+22 Jump Power"
+        },
+        {
+          "stat": "movementCollection",
+          "mode": "flat",
+          "value": 14.0,
+          "label": "Movement Collection",
+          "raw": "+14 Movement Collection"
+        }
+      ],
+      "costRaw": [
+        "10B Honey",
+        "150 Coconuts",
+        "50 Tropical Drinks",
+        "100 Glues",
+        "100 Oils",
+        "1 Refreshing Vial"
+      ],
+      "honey": 10000000000.0,
+      "ingredients": [
+        {
+          "item": "Coconuts",
+          "quantity": 150.0
+        },
+        {
+          "item": "Tropical Drinks",
+          "quantity": 50.0
+        },
+        {
+          "item": "Glues",
+          "quantity": 100.0
+        },
+        {
+          "item": "Oils",
+          "quantity": 100.0
+        },
+        {
+          "item": "Refreshing Vial",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Coconut Cave",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "id": "gummy-boots",
+      "name": "Gummy Boots",
+      "kind": "boots",
+      "category": "Boots",
+      "slotDetail": null,
+      "stats": [
+        "+25% Goo",
+        "+20% Pollen",
+        "+3 Bee Attack",
+        "+50% Honey From Tokens",
+        "+9 Player Movespeed",
+        "+22 Jump Power",
+        "+16 Movement Collection",
+        "+Passive: Coconut Haste",
+        "+Passive: Goo Trail"
+      ],
+      "passives": [
+        {
+          "name": "Coconut Haste",
+          "requirement": null
+        },
+        {
+          "name": "Goo Trail",
+          "requirement": null
+        }
+      ],
+      "effects": [
+        {
+          "stat": "goo",
+          "mode": "pct",
+          "value": 25.0,
+          "label": "Goo",
+          "raw": "+25% Goo"
+        },
+        {
+          "stat": "pollen",
+          "mode": "pct",
+          "value": 20.0,
+          "label": "Pollen",
+          "raw": "+20% Pollen"
+        },
+        {
+          "stat": "beeAttack",
+          "mode": "flat",
+          "value": 3.0,
+          "label": "Bee Attack",
+          "raw": "+3 Bee Attack"
+        },
+        {
+          "stat": "honeyFromTokens",
+          "mode": "pct",
+          "value": 50.0,
+          "label": "Honey From Tokens",
+          "raw": "+50% Honey From Tokens"
+        },
+        {
+          "stat": "playerMovespeed",
+          "mode": "flat",
+          "value": 9.0,
+          "label": "Player Movespeed",
+          "raw": "+9 Player Movespeed"
+        },
+        {
+          "stat": "jumpPower",
+          "mode": "flat",
+          "value": 22.0,
+          "label": "Jump Power",
+          "raw": "+22 Jump Power"
+        },
+        {
+          "stat": "movementCollection",
+          "mode": "flat",
+          "value": 16.0,
+          "label": "Movement Collection",
+          "raw": "+16 Movement Collection"
+        }
+      ],
+      "costRaw": [
+        "100B Honey",
+        "500 Glues",
+        "250 Glitter",
+        "250 Red Extracts",
+        "250 Blue Extracts",
+        "1 Satisfying Vial",
+        "1 Motivating Vial"
+      ],
+      "honey": 100000000000.0,
+      "ingredients": [
+        {
+          "item": "Glues",
+          "quantity": 500.0
+        },
+        {
+          "item": "Glitter",
+          "quantity": 250.0
+        },
+        {
+          "item": "Red Extracts",
+          "quantity": 250.0
+        },
+        {
+          "item": "Blue Extracts",
+          "quantity": 250.0
+        },
+        {
+          "item": "Satisfying Vial",
+          "quantity": 1.0
+        },
+        {
+          "item": "Motivating Vial",
+          "quantity": 1.0
+        }
+      ],
+      "requirements": [],
+      "source": "Gummy Bear's Lair",
+      "url": "https://bssmeta.org/guides/gear",
+      "verifiedAt": "2026-12-29"
+    }
+  ],
+  "hiveSlots": [
+    {
+      "slot": 26,
+      "price": 3000000.0,
+      "total": 3000000.0
+    },
+    {
+      "slot": 27,
+      "price": 7750000.0,
+      "total": 10750000.0
+    },
+    {
+      "slot": 28,
+      "price": 14562500.0,
+      "total": 25312500.0
+    },
+    {
+      "slot": 29,
+      "price": 24057292.0,
+      "total": 49369792.0
+    },
+    {
+      "slot": 30,
+      "price": 37085938.0,
+      "total": 86455730.0
+    },
+    {
+      "slot": 31,
+      "price": 54774609.0,
+      "total": 141230339.0
+    },
+    {
+      "slot": 32,
+      "price": 78597363.0,
+      "total": 219827702.0
+    },
+    {
+      "slot": 33,
+      "price": 110474899.0,
+      "total": 330302601.0
+    },
+    {
+      "slot": 34,
+      "price": 152902986.0,
+      "total": 483205587.0
+    },
+    {
+      "slot": 35,
+      "price": 209117953.0,
+      "total": 692323540.0
+    },
+    {
+      "slot": 36,
+      "price": 283309237.0,
+      "total": 975632777.0
+    },
+    {
+      "slot": 37,
+      "price": 380891931.0,
+      "total": 1356524708.0
+    },
+    {
+      "slot": 38,
+      "price": 508855908.0,
+      "total": 1865380616.0
+    },
+    {
+      "slot": 39,
+      "price": 676212647.0,
+      "total": 2541593263.0
+    },
+    {
+      "slot": 40,
+      "price": 894566712.0,
+      "total": 3436159975.0
+    },
+    {
+      "slot": 41,
+      "price": 1327768458.0,
+      "total": 4763928433.0
+    },
+    {
+      "slot": 42,
+      "price": 2375844017.0,
+      "total": 7139772450.0
+    },
+    {
+      "slot": 43,
+      "price": 4554611273.0,
+      "total": 11694383723.0
+    },
+    {
+      "slot": 44,
+      "price": 9296140310.0,
+      "total": 20990524033.0
+    },
+    {
+      "slot": 45,
+      "price": 20132877003.0,
+      "total": 41123401036.0
+    },
+    {
+      "slot": 46,
+      "price": 46154052716.0,
+      "total": 87277453752.0
+    },
+    {
+      "slot": 47,
+      "price": 111775127496.0,
+      "total": 199052581248.0
+    },
+    {
+      "slot": 48,
+      "price": 285456003884.0,
+      "total": 484508585132.0
+    },
+    {
+      "slot": 49,
+      "price": 767503162196.0,
+      "total": 1252011747328.0
+    },
+    {
+      "slot": 50,
+      "price": 2169203229760.0,
+      "total": 3421214977088.0
+    }
+  ],
+  "meta": {
+    "count": 65,
+    "source": "https://bssmeta.org/guides/gear",
+    "checkedAt": "2026-12-29"
+  }
+}
