@@ -79,6 +79,9 @@ Copier `.env.example` vers `.env` et ajuster si besoin :
 | `LLM_MODEL` | Modèle utilisé pour la rédaction / le choix d'outils | `gpt-4.1-mini` |
 | `LLM_TEMPERATURE` | Température de génération | `0.2` |
 | `LLM_TIMEOUT_MS` | Délai maximal d'un appel LLM (repli déterministe au-delà) | `45000` |
+| `LLM_FALLBACK_MODELS` | Modèles de repli séparés par des virgules, essayés en cas de 429/5xx du fournisseur | — |
+| `LLM_MAX_STEPS` | Nombre maximal de tours de l'agent (outils + conclusion forcée) | `12` |
+| `LLM_LOOP_TIMEOUT_MS` | Budget total d'une réponse LLM en ms (au-delà : conclusion forcée sans outils, puis repli déterministe) | `45000` |
 | `EMBEDDINGS_*` | Embeddings distants facultatifs. Sans configuration : BM25 + vecteurs lexicaux locaux, aucun appel réseau | — |
 
 Tout endpoint compatible OpenAI convient (OpenAI, OpenRouter, Groq, Ollama, LM Studio…). En cas d'erreur ou de timeout du LLM, la réponse bascule automatiquement sur le moteur déterministe.

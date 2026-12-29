@@ -10,6 +10,12 @@ export interface AppConfig {
     model: string;
     temperature: number;
     timeoutMs: number;
+    /** Modèles de repli (séparés par des virgules dans LLM_FALLBACK_MODELS) essayés en cas de 429/5xx. */
+    fallbackModels: string[];
+    /** Nombre maximal de tours de l'agent LLM (outils + réponse finale). */
+    maxSteps: number;
+    /** Budget total d'une réponse LLM en ms (au-delà : réponse forcée sans outil ou repli déterministe). */
+    loopTimeoutMs: number;
   };
   embeddings: {
     baseUrl: string;
@@ -52,6 +58,12 @@ export function getConfig(): AppConfig {
       model: process.env.LLM_MODEL || "gpt-4.1-mini",
       temperature: num(process.env.LLM_TEMPERATURE, 0.2),
       timeoutMs: num(process.env.LLM_TIMEOUT_MS, 45000),
+      fallbackModels: (process.env.LLM_FALLBACK_MODELS || "")
+        .split(",")
+        .map((m) => m.trim())
+        .filter(Boolean),
+      maxSteps: Math.max(2, num(process.env.LLM_MAX_STEPS, 12)),
+      loopTimeoutMs: Math.max(8000, num(process.env.LLM_LOOP_TIMEOUT_MS, 45000)),
     },
     embeddings: {
       baseUrl: (process.env.EMBEDDINGS_BASE_URL || "").replace(/\/+$/, ""),

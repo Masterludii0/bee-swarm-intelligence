@@ -158,7 +158,7 @@ export const AGENT_TOOLS: LlmToolDef[] = [
     function: {
       name: "optimize_hive",
       description:
-      "Propose une ruche améliorée par recherche locale multi-départ (montée gloutonne, échanges de positions 2-opt, amorces par Hive Combos compatibles ; estimation heuristique, pas un optimum global).",
+      "Propose une ruche améliorée par recherche locale multi-départ (montée gloutonne, échanges de positions 2-opt, amorces par Hive Combos compatibles ; estimation heuristique, pas un optimum global). Pour une ruche méta réaliste : passe currentHive (ids de la ruche du joueur), level réel, slots 50, maxPerType 4 à 6 (sinon le modèle empile un seul type d'abeille) et allowEvents=false si le joueur n'a pas les abeilles event.",
       parameters: {
         type: "object",
         properties: {

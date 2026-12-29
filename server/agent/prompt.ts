@@ -28,6 +28,8 @@ export function buildSystemPrompt(services: AppServices, req: ChatRequest, langu
     "5. Si la base ne couvre pas la question ou si une source est obsolète/incertaine, dis-le et signale l'incertitude. Faits vérifiés à connaître : la collecte par niveau est +5 % (Bond 17 déc. 2026, BSSwiki 28 déc. 2026 ; la page Stats du 5 déc. 2026 qui indique +10 % est obsolète) ; Critical Power de base = 200 %, Super-Crit = ×2 pollen et ×1,33 dégâts à 100 % de Super-Crit Power ; la défense est plafonnée à 60 % hors Emergency Coconut Shield. Les incertitudes restantes (plafond du 4e stack de Field Boost, maxima de critiques variables selon les pages, valeurs divergentes du Super Smoothie, interpolation linéaire de la capacité de champ) doivent être mentionnées quand elles sont pertinentes.",
     "6. Structure tes réponses en français clair avec des listes courtes et des chiffres formatés ; termine par les sources utilisées (titre + URL) quand des connaissances sont citées.",
     "7. Pour les calculs de ruche, appelle calculate_hive avec la ruche complète (dans l'ordre de la grille, 5 colonnes) et le stuff ; ne refais pas les calculs toi-même.",
+    "8. Recherche approfondie / ruche méta (ex. « fais une grosse recherche », « donne-moi une vraie ruche méta rouge avec combos et stats ») — procède dans cet ordre, en regroupant les appels : (a) 2 à 3 search_knowledge ciblés (ex. « red hive meta », « hive meta red », « hive combos red pollen », « gifted hive bonus ») et lookup_entity sur les combos ou abeilles clés ; (b) optimize_hive avec la couleur demandée, l'objectif (honey/pollen/attack/balanced), slots = 50, level = niveau réel de la ruche, currentHive = ids des cellules fournies, maxPerType = 4 à 6 (pour éviter qu'un seul type soit empilé), allowEvents et giftedAll selon les contraintes réelles du joueur ; (c) calculate_hive sur la composition proposée (avec le loadout et le fieldId du contexte) pour toutes les stats ; (d) rédige : composition finale (ids d'abeilles valides uniquement), Hive Combos actifs (statut expérimental) et leurs effets, statistiques calculées, limites (mutations non chiffrées, amulettes/beequips non modélisés), sources. Maximum ~8 appels d'outils au total, puis conclus TOUJOURS par une réponse en texte.",
+    "9. Respecte les contraintes de déblocage énoncées par le joueur (ex. « je n'ai pas débloqué X », pas d'abeille event, pas de Gifted) : n'inclus pas ce qu'il ne peut pas utiliser, indique l'hypothèse retenue et ne prétends jamais qu'il possède une abeille absente de sa ruche ou du snapshot.",
     `Date du jour : ${today}.`,
     "",
     "OUTILS DISPONIBLES :",
@@ -40,6 +42,11 @@ export function buildSystemPrompt(services: AppServices, req: ChatRequest, langu
     "- find_quests(npc?, stage?, search?, field?, limit?)",
     "- plan_combat(mob, bees?, targetHealth?, fieldId?)",
     "- calculate_nectar(nectar, hours, planter?)",
+  );
+  lines.push(
+    "",
+    `ABEILLES EXISTANTES — ids valides uniquement (n'invente JAMAIS d'autre nom d'abeille ; « Annie », « Petal » ou « Gifted Bee » n'existent pas) : ${services.seeds.bees.map((b) => b.id).join(", ")}.`,
+    "Pour citer un Hive Combo, un équipement, une amulette ou un champ, appuie-toi sur search_knowledge, lookup_entity ou les données du joueur : jamais de mémoire.",
   );
   lines.push("", "CONTEXTE DE LA SESSION :");
   lines.push(`- Langue détectée du joueur : ${language === "fr" ? "français" : "anglais"}.`);

@@ -25023,7 +25023,10 @@ function getConfig() {
       apiKey: process.env.LLM_API_KEY || "",
       model: process.env.LLM_MODEL || "gpt-4.1-mini",
       temperature: num(process.env.LLM_TEMPERATURE, 0.2),
-      timeoutMs: num(process.env.LLM_TIMEOUT_MS, 45e3)
+      timeoutMs: num(process.env.LLM_TIMEOUT_MS, 45e3),
+      fallbackModels: (process.env.LLM_FALLBACK_MODELS || "").split(",").map((m) => m.trim()).filter(Boolean),
+      maxSteps: Math.max(2, num(process.env.LLM_MAX_STEPS, 12)),
+      loopTimeoutMs: Math.max(8e3, num(process.env.LLM_LOOP_TIMEOUT_MS, 45e3))
     },
     embeddings: {
       baseUrl: (process.env.EMBEDDINGS_BASE_URL || "").replace(/\/+$/, ""),
@@ -47651,7 +47654,7 @@ var AGENT_TOOLS = [
     type: "function",
     function: {
       name: "optimize_hive",
-      description: "Propose une ruche am\xE9lior\xE9e par recherche locale multi-d\xE9part (mont\xE9e gloutonne, \xE9changes de positions 2-opt, amorces par Hive Combos compatibles ; estimation heuristique, pas un optimum global).",
+      description: "Propose une ruche am\xE9lior\xE9e par recherche locale multi-d\xE9part (mont\xE9e gloutonne, \xE9changes de positions 2-opt, amorces par Hive Combos compatibles ; estimation heuristique, pas un optimum global). Pour une ruche m\xE9ta r\xE9aliste : passe currentHive (ids de la ruche du joueur), level r\xE9el, slots 50, maxPerType 4 \xE0 6 (sinon le mod\xE8le empile un seul type d'abeille) et allowEvents=false si le joueur n'a pas les abeilles event.",
       parameters: {
         type: "object",
         properties: {
@@ -48491,6 +48494,8 @@ function buildSystemPrompt(services, req, language) {
     "5. Si la base ne couvre pas la question ou si une source est obsol\xE8te/incertaine, dis-le et signale l'incertitude. Faits v\xE9rifi\xE9s \xE0 conna\xEEtre : la collecte par niveau est +5 % (Bond 17 d\xE9c. 2026, BSSwiki 28 d\xE9c. 2026 ; la page Stats du 5 d\xE9c. 2026 qui indique +10 % est obsol\xE8te) ; Critical Power de base = 200 %, Super-Crit = \xD72 pollen et \xD71,33 d\xE9g\xE2ts \xE0 100 % de Super-Crit Power ; la d\xE9fense est plafonn\xE9e \xE0 60 % hors Emergency Coconut Shield. Les incertitudes restantes (plafond du 4e stack de Field Boost, maxima de critiques variables selon les pages, valeurs divergentes du Super Smoothie, interpolation lin\xE9aire de la capacit\xE9 de champ) doivent \xEAtre mentionn\xE9es quand elles sont pertinentes.",
     "6. Structure tes r\xE9ponses en fran\xE7ais clair avec des listes courtes et des chiffres format\xE9s ; termine par les sources utilis\xE9es (titre + URL) quand des connaissances sont cit\xE9es.",
     "7. Pour les calculs de ruche, appelle calculate_hive avec la ruche compl\xE8te (dans l'ordre de la grille, 5 colonnes) et le stuff ; ne refais pas les calculs toi-m\xEAme.",
+    "8. Recherche approfondie / ruche m\xE9ta (ex. \xAB fais une grosse recherche \xBB, \xAB donne-moi une vraie ruche m\xE9ta rouge avec combos et stats \xBB) \u2014 proc\xE8de dans cet ordre, en regroupant les appels : (a) 2 \xE0 3 search_knowledge cibl\xE9s (ex. \xAB red hive meta \xBB, \xAB hive meta red \xBB, \xAB hive combos red pollen \xBB, \xAB gifted hive bonus \xBB) et lookup_entity sur les combos ou abeilles cl\xE9s ; (b) optimize_hive avec la couleur demand\xE9e, l'objectif (honey/pollen/attack/balanced), slots = 50, level = niveau r\xE9el de la ruche, currentHive = ids des cellules fournies, maxPerType = 4 \xE0 6 (pour \xE9viter qu'un seul type soit empil\xE9), allowEvents et giftedAll selon les contraintes r\xE9elles du joueur ; (c) calculate_hive sur la composition propos\xE9e (avec le loadout et le fieldId du contexte) pour toutes les stats ; (d) r\xE9dige : composition finale (ids d'abeilles valides uniquement), Hive Combos actifs (statut exp\xE9rimental) et leurs effets, statistiques calcul\xE9es, limites (mutations non chiffr\xE9es, amulettes/beequips non mod\xE9lis\xE9s), sources. Maximum ~8 appels d'outils au total, puis conclus TOUJOURS par une r\xE9ponse en texte.",
+    "9. Respecte les contraintes de d\xE9blocage \xE9nonc\xE9es par le joueur (ex. \xAB je n'ai pas d\xE9bloqu\xE9 X \xBB, pas d'abeille event, pas de Gifted) : n'inclus pas ce qu'il ne peut pas utiliser, indique l'hypoth\xE8se retenue et ne pr\xE9tends jamais qu'il poss\xE8de une abeille absente de sa ruche ou du snapshot.",
     `Date du jour : ${today}.`,
     "",
     "OUTILS DISPONIBLES :",
@@ -48503,6 +48508,11 @@ function buildSystemPrompt(services, req, language) {
     "- find_quests(npc?, stage?, search?, field?, limit?)",
     "- plan_combat(mob, bees?, targetHealth?, fieldId?)",
     "- calculate_nectar(nectar, hours, planter?)"
+  );
+  lines.push(
+    "",
+    `ABEILLES EXISTANTES \u2014 ids valides uniquement (n'invente JAMAIS d'autre nom d'abeille ; \xAB Annie \xBB, \xAB Petal \xBB ou \xAB Gifted Bee \xBB n'existent pas) : ${services.seeds.bees.map((b) => b.id).join(", ")}.`,
+    "Pour citer un Hive Combo, un \xE9quipement, une amulette ou un champ, appuie-toi sur search_knowledge, lookup_entity ou les donn\xE9es du joueur : jamais de m\xE9moire."
   );
   lines.push("", "CONTEXTE DE LA SESSION :");
   lines.push(`- Langue d\xE9tect\xE9e du joueur : ${language === "fr" ? "fran\xE7ais" : "anglais"}.`);
@@ -48610,9 +48620,14 @@ function isLlmConfigured(config2) {
   if (config2.apiKey.trim()) return true;
   return /^https?:\/\/([a-z0-9-]+\.)*pollinations\.ai(:\d+)?(\/|$)/i.test(config2.baseUrl);
 }
-async function chatCompletion(config2, messages, tools) {
+function shouldTryNextModel(status, body) {
+  if (status === 429 || status === 402 || status >= 500) return true;
+  if (status === 400 && /provider returned error|rate.?limit|temporarily unavailable/i.test(body)) return true;
+  return false;
+}
+async function requestOnce(config2, model, messages, tools, timeoutMs) {
   const body = {
-    model: config2.model,
+    model,
     messages,
     temperature: config2.temperature
   };
@@ -48621,7 +48636,7 @@ async function chatCompletion(config2, messages, tools) {
     body.tool_choice = "auto";
   }
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), config2.timeoutMs);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const headers = { "Content-Type": "application/json" };
     if (config2.apiKey.trim()) headers.Authorization = `Bearer ${config2.apiKey}`;
@@ -48635,14 +48650,14 @@ async function chatCompletion(config2, messages, tools) {
       const text = await res.text().catch(() => "");
       if (res.status === 402 && text.includes("FREE_LIMIT")) {
         const wait = /Retry after (\d+)s/i.exec(text)?.[1];
-        throw new Error(`limite gratuite du fournisseur LLM atteinte${wait ? ` (r\xE9essayer dans ${wait} s)` : ""}`);
+        throw new LlmHttpError(`limite gratuite du fournisseur LLM atteinte${wait ? ` (r\xE9essayer dans ${wait} s)` : ""}`, res.status, text);
       }
-      throw new Error(`LLM HTTP ${res.status}: ${text.slice(0, 300)}`);
+      throw new LlmHttpError(`LLM HTTP ${res.status} (${model}): ${text.slice(0, 300)}`, res.status, text);
     }
     const json2 = await res.json();
-    if (json2.error) throw new Error(json2.error.message ?? "Erreur LLM");
+    if (json2.error) throw new LlmHttpError(json2.error.message ?? "Erreur LLM", 500, "");
     const msg = json2.choices?.[0]?.message;
-    if (!msg) throw new Error("R\xE9ponse LLM vide");
+    if (!msg) throw new LlmHttpError("R\xE9ponse LLM vide", 502, "");
     return {
       role: "assistant",
       content: msg.content ?? null,
@@ -48651,6 +48666,39 @@ async function chatCompletion(config2, messages, tools) {
   } finally {
     clearTimeout(timer);
   }
+}
+var LlmHttpError = class extends Error {
+  status;
+  body;
+  constructor(message, status, body) {
+    super(message);
+    this.name = "LlmHttpError";
+    this.status = status;
+    this.body = body;
+  }
+};
+async function chatCompletion(config2, messages, tools, opts) {
+  const models = [config2.model, ...config2.fallbackModels ?? []].filter((m, i, arr) => m && arr.indexOf(m) === i);
+  const timeoutMs = Math.max(2e3, Math.min(opts?.timeoutMs ?? config2.timeoutMs, config2.timeoutMs));
+  let lastErr = null;
+  for (let i = 0; i < models.length; i++) {
+    const model = models[i];
+    try {
+      return await requestOnce(config2, model, messages, tools, timeoutMs);
+    } catch (err) {
+      lastErr = err;
+      const isAbort = err instanceof Error && err.name === "AbortError";
+      const isHttp = err instanceof LlmHttpError;
+      const hasNext = i < models.length - 1;
+      if (!hasNext) break;
+      if (isAbort) continue;
+      if (isHttp && shouldTryNextModel(err.status, err.body)) continue;
+      if (isHttp && err.status === 401) break;
+      continue;
+    }
+  }
+  if (lastErr instanceof Error) throw lastErr;
+  throw new Error("Erreur LLM inconnue");
 }
 
 // server/agent/agent.ts
@@ -49126,22 +49174,32 @@ function routeDeterministic(services, req, lang) {
   const ctxEntries = contextEntries(services, req);
   const ctxField = req.context?.fieldId ?? null;
   const ctxLoadout = req.context?.loadout ?? DEFAULT_LOADOUT;
-  if (/\b(optimis\w*|optimize\w*|optimizing|meilleure ruche|best hive|ameliore\w* (?:ma|my) (?:ruche|hive)|upgrade (?:my )?hive)\b/.test(text)) {
+  if (/\b(optimis\w*|optimize\w*|optimizing|meilleure ruche|best hive|ameliore\w* (?:ma|my) (?:ruche|hive)|upgrade (?:my )?hive|(?:vraie|true|best|meilleure)\s+(?:ruche|hive)\s+meta|(?:ruche|hive)\s+meta|meta\s+(?:ruche|hive|rouge|red|bleue|blue|blanche|white|mixte|mixed))\b/.test(
+    text
+  )) {
     const color = parseColor(message) ?? "Mixed";
     const objective = parseObjective(message) ?? "honey";
     const slotsMatch = text.match(/(\d{1,2})\s*(?:emplacements?|slots?|abeilles?|bees?)/);
     const contextSlots = req.context?.slots && req.context.slots >= 1 ? req.context.slots : 0;
     const slots = slotsMatch ? Number(slotsMatch[1]) : Math.max(25, contextSlots || 0, ctxEntries.length || 0);
-    const level = parseLevel(message, 15);
+    const ctxLevels = ctxEntries.map((c) => c.level).filter((x) => typeof x === "number" && x >= 1);
+    const fallbackLevel = ctxLevels.length > 0 ? Math.round(ctxLevels.reduce((a, b) => a + b, 0) / ctxLevels.length) : 15;
+    const level = parseLevel(message, fallbackLevel);
     const gifted = !/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text);
     const currentRaw = ctxEntries.length > 0 ? contextToRawBees(ctxEntries) : void 0;
     const currentHive = ctxEntries.length > 0 ? ctxEntries.map((c) => c.beeId) : void 0;
+    const isMetaRequest = /\b(meta|vraie ruche|true hive|realiste|realistic)\b/.test(text);
+    const maxPerTypeMatch = text.match(/(\d{1,2})\s*(?:max(?:imum)?\s*)?(?:par type|per type|exemplaires?\s*max)/);
+    const maxPerType = maxPerTypeMatch ? Math.max(1, Math.min(50, Number(maxPerTypeMatch[1]))) : isMetaRequest ? 4 : void 0;
+    const noEvents = /\b(?:pas|sans|no)\s*(?:de\s+|d[' ]?|des?\s+)?(?:abeilles?\s+)?events?\b|\bpas debloque[^\n]{0,30}\bevents?\b/.test(text);
     const args = {
       color,
       objective,
       slots: Math.max(1, Math.min(50, slots)),
       level,
       giftedAll: gifted,
+      ...maxPerType !== void 0 ? { maxPerType } : {},
+      ...noEvents ? { allowEvents: false } : {},
       ...Array.isArray(currentHive) && currentHive.length > 0 ? { currentHive } : {}
     };
     void currentRaw;
@@ -50029,11 +50087,18 @@ async function runLlmAgent(services, req, config2, lang) {
   messages.push({ role: "user", content: req.message });
   const toolCalls = [];
   let finalContent = null;
-  let iterations = 0;
-  for (let i = 0; i < 6; i++) {
-    iterations++;
-    const reply = await chatCompletion(config2.llm, messages, AGENT_TOOLS);
-    if (reply.tool_calls && reply.tool_calls.length > 0) {
+  const maxSteps = Math.max(2, config2.llm.maxSteps ?? 12);
+  const deadline = Date.now() + (config2.llm.loopTimeoutMs ?? 45e3);
+  let steps = 0;
+  for (let i = 0; i < maxSteps; i++) {
+    const remaining = deadline - Date.now();
+    if (remaining < 3500) break;
+    const lastChance = i === maxSteps - 1 || remaining < 12e3;
+    const reply = await chatCompletion(config2.llm, messages, lastChance ? void 0 : AGENT_TOOLS, {
+      timeoutMs: Math.min(config2.llm.timeoutMs, remaining)
+    });
+    steps++;
+    if (!lastChance && reply.tool_calls && reply.tool_calls.length > 0) {
       messages.push({ role: "assistant", content: reply.content ?? null, tool_calls: reply.tool_calls });
       for (const tc of reply.tool_calls) {
         const name = tc.function.name;
@@ -50049,10 +50114,25 @@ async function runLlmAgent(services, req, config2, lang) {
       continue;
     }
     finalContent = reply.content ?? "";
-    break;
+    if (finalContent.trim()) break;
+    messages.push({
+      role: "user",
+      content: lang === "fr" ? "R\xE9ponds maintenant en texte, sans appel d'outil." : "Now answer in text, without calling tools."
+    });
   }
-  if (finalContent === null) {
-    finalContent = lang === "fr" ? "Je n'ai pas pu terminer la r\xE9ponse dans le nombre d'\xE9tapes imparti. Reformulez ou pr\xE9cisez votre demande." : "I could not finish the answer within the allowed steps. Please rephrase or clarify your request.";
+  if ((!finalContent || !finalContent.trim()) && Date.now() < deadline - 2500) {
+    try {
+      const reply = await chatCompletion(config2.llm, messages, void 0, {
+        timeoutMs: Math.min(config2.llm.timeoutMs, deadline - Date.now())
+      });
+      if (reply.content && reply.content.trim()) finalContent = reply.content;
+    } catch {
+    }
+  }
+  if (!finalContent || !finalContent.trim()) {
+    throw new Error(
+      lang === "fr" ? `le mod\xE8le n'a pas conclu dans le budget imparti (${steps} \xE9tape(s), ${toolCalls.length} outil(s))` : `the model did not conclude within the budget (${steps} step(s), ${toolCalls.length} tool(s))`
+    );
   }
   const retrieved = toolCalls.some((c) => c.tool === "search_knowledge") ? [] : retrieveKnowledge(services.db, req.message, 4).slice(0, 4);
   const sources = collectSources(services, toolCalls, retrieved);

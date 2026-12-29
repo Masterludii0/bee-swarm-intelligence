@@ -330,6 +330,25 @@ describe("BSS Player Snapshot — utilisation par l'agent", () => {
     expect(withoutAmulets).toContain("N'invente jamais");
   });
 
+  it("une « vraie ruche meta rouge » déclenche l'optimiseur déterministe avec le niveau réel du snapshot", async () => {
+    const r = await ask(`${makeBlock(SAMPLE_LINES)}\nDonne-moi une vraie ruche meta rouge avec tous les combos et toutes les stats`);
+    expect(r.intent).toBe("optimize");
+    expect(r.toolCalls[0].tool).toBe("optimize_hive");
+    // Niveau moyen des cellules du snapshot (12) quand le joueur n'en précise pas.
+    expect(r.answer).toContain("niveau 12");
+    expect(r.answer).toContain("ruche Red");
+    expect(r.answer).not.toContain("Aucune ruche du joueur");
+  });
+
+  it("le prompt LLM liste les abeilles valides et la procédure de recherche approfondie", () => {
+    const prompt = buildSystemPrompt(ctx.services, { message: "x" }, "fr");
+    expect(prompt).toContain("ABEILLES EXISTANTES");
+    expect(prompt).toContain("tabby");
+    expect(prompt).toContain("Recherche approfondie / ruche méta");
+    expect(prompt).toContain("n'invente JAMAIS d'autre nom d'abeille");
+    expect(prompt).toContain("Maximum ~8 appels d'outils");
+  });
+
   it("le prompt système du mode LLM contient les données du snapshot", () => {
     const parsed = parsePlayerSnapshot(makeBlock(SAMPLE_LINES), ctx.seeds);
     const req: ChatRequest = {

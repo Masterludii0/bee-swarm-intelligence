@@ -441,22 +441,37 @@ function routeDeterministic(services: AppServices, req: ChatRequest, lang: Lang)
   const ctxLoadout: Loadout = req.context?.loadout ?? DEFAULT_LOADOUT;
 
   // 1. Optimisation
-  if (/\b(optimis\w*|optimize\w*|optimizing|meilleure ruche|best hive|ameliore\w* (?:ma|my) (?:ruche|hive)|upgrade (?:my )?hive)\b/.test(text)) {
+  if (
+    /\b(optimis\w*|optimize\w*|optimizing|meilleure ruche|best hive|ameliore\w* (?:ma|my) (?:ruche|hive)|upgrade (?:my )?hive|(?:vraie|true|best|meilleure)\s+(?:ruche|hive)\s+meta|(?:ruche|hive)\s+meta|meta\s+(?:ruche|hive|rouge|red|bleue|blue|blanche|white|mixte|mixed))\b/.test(
+      text,
+    )
+  ) {
     const color = parseColor(message) ?? "Mixed";
     const objective = parseObjective(message) ?? "honey";
     const slotsMatch = text.match(/(\d{1,2})\s*(?:emplacements?|slots?|abeilles?|bees?)/);
     const contextSlots = req.context?.slots && req.context.slots >= 1 ? req.context.slots : 0;
     const slots = slotsMatch ? Number(slotsMatch[1]) : Math.max(25, contextSlots || 0, ctxEntries.length || 0);
-    const level = parseLevel(message, 15);
+    // Niveau réel de la ruche fournie (snapshot / Hive Builder) quand le joueur ne précise rien.
+    const ctxLevels = ctxEntries.map((c) => c.level).filter((x): x is number => typeof x === "number" && x >= 1);
+    const fallbackLevel = ctxLevels.length > 0 ? Math.round(ctxLevels.reduce((a, b) => a + b, 0) / ctxLevels.length) : 15;
+    const level = parseLevel(message, fallbackLevel);
     const gifted = !/\b(non[- ]?gifted|not gifted|sans gifted|sans etre gifted)\b/.test(text);
     const currentRaw = ctxEntries.length > 0 ? contextToRawBees(ctxEntries) : undefined;
     const currentHive = ctxEntries.length > 0 ? ctxEntries.map((c) => c.beeId) : undefined;
+    // Demande de « vraie ruche méta » : on plafonne les doublons par type (sinon l'optimiseur
+    // empile un seul type d'abeille, ex. 36× Festive) sauf si le joueur fixe lui-même la limite.
+    const isMetaRequest = /\b(meta|vraie ruche|true hive|realiste|realistic)\b/.test(text);
+    const maxPerTypeMatch = text.match(/(\d{1,2})\s*(?:max(?:imum)?\s*)?(?:par type|per type|exemplaires?\s*max)/);
+    const maxPerType = maxPerTypeMatch ? Math.max(1, Math.min(50, Number(maxPerTypeMatch[1]))) : isMetaRequest ? 4 : undefined;
+    const noEvents = /\b(?:pas|sans|no)\s*(?:de\s+|d[' ]?|des?\s+)?(?:abeilles?\s+)?events?\b|\bpas debloque[^\n]{0,30}\bevents?\b/.test(text);
     const args = {
       color,
       objective,
       slots: Math.max(1, Math.min(50, slots)),
       level,
       giftedAll: gifted,
+      ...(maxPerType !== undefined ? { maxPerType } : {}),
+      ...(noEvents ? { allowEvents: false } : {}),
       ...(Array.isArray(currentHive) && currentHive.length > 0 ? { currentHive } : {}),
     };
     void currentRaw;
@@ -1491,11 +1506,20 @@ async function runLlmAgent(services: AppServices, req: ChatRequest, config: AppC
 
   const toolCalls: ChatToolCall[] = [];
   let finalContent: string | null = null;
-  let iterations = 0;
-  for (let i = 0; i < 6; i++) {
-    iterations++;
-    const reply = await chatCompletion(config.llm, messages, AGENT_TOOLS);
-    if (reply.tool_calls && reply.tool_calls.length > 0) {
+  const maxSteps = Math.max(2, config.llm.maxSteps ?? 12);
+  const deadline = Date.now() + (config.llm.loopTimeoutMs ?? 45000);
+  let steps = 0;
+
+  for (let i = 0; i < maxSteps; i++) {
+    const remaining = deadline - Date.now();
+    if (remaining < 3500) break;
+    // Dernier tour ou peu de temps restant : on retire les outils pour forcer une réponse en texte.
+    const lastChance = i === maxSteps - 1 || remaining < 12000;
+    const reply = await chatCompletion(config.llm, messages, lastChance ? undefined : AGENT_TOOLS, {
+      timeoutMs: Math.min(config.llm.timeoutMs, remaining),
+    });
+    steps++;
+    if (!lastChance && reply.tool_calls && reply.tool_calls.length > 0) {
       messages.push({ role: "assistant", content: reply.content ?? null, tool_calls: reply.tool_calls });
       for (const tc of reply.tool_calls) {
         const name = tc.function.name;
@@ -1511,10 +1535,30 @@ async function runLlmAgent(services: AppServices, req: ChatRequest, config: AppC
       continue;
     }
     finalContent = reply.content ?? "";
-    break;
+    if (finalContent.trim()) break;
+    messages.push({
+      role: "user",
+      content: lang === "fr" ? "Réponds maintenant en texte, sans appel d'outil." : "Now answer in text, without calling tools.",
+    });
   }
-  if (finalContent === null) {
-    finalContent = lang === "fr" ? "Je n'ai pas pu terminer la réponse dans le nombre d'étapes imparti. Reformulez ou précisez votre demande." : "I could not finish the answer within the allowed steps. Please rephrase or clarify your request.";
+
+  // Budget épuisé ou réponse vide : on force une dernière conclusion en texte sans outils.
+  if ((!finalContent || !finalContent.trim()) && Date.now() < deadline - 2500) {
+    try {
+      const reply = await chatCompletion(config.llm, messages, undefined, {
+        timeoutMs: Math.min(config.llm.timeoutMs, deadline - Date.now()),
+      });
+      if (reply.content && reply.content.trim()) finalContent = reply.content;
+    } catch {
+      /* le repli déterministe prendra le relais */
+    }
+  }
+  if (!finalContent || !finalContent.trim()) {
+    throw new Error(
+      lang === "fr"
+        ? `le modèle n'a pas conclu dans le budget imparti (${steps} étape(s), ${toolCalls.length} outil(s))`
+        : `the model did not conclude within the budget (${steps} step(s), ${toolCalls.length} tool(s))`,
+    );
   }
 
   // Récupération de connaissances pour la traçabilité des sources, même si le LLM n'a pas appelé search_knowledge.
